@@ -1,1649 +1,317 @@
 <!DOCTYPE html>
 <html lang="sk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porovnávací nástroj tenisových hráčok</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            color: #333;
-        }
-
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        .header {
-            background: rgba(255, 255, 255, 0.95);
-            border-radius: 20px;
-            padding: 30px;
-            margin-bottom: 30px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-            text-align: center;
-        }
-
-        .header h1 {
-            color: #5a3e7f;
-            font-size: 2.5em;
-            margin-bottom: 10px;
-        }
-
-        .tennis-ball {
-            display: inline-block;
-            width: 30px;
-            height: 30px;
-            background: #ccff00;
-            border-radius: 50%;
-            margin: 0 10px;
-            position: relative;
-            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
-        }
-
-        .upload-section {
-            background: white;
-            border-radius: 15px;
-            padding: 30px;
-            margin-bottom: 30px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-            transition: all 0.3s;
-        }
-
-        .upload-section.has-data {
-            padding: 20px;
-            background: #e8f5e9;
-        }
-
-        .file-input-wrapper {
-            position: relative;
-            overflow: hidden;
-            display: inline-block;
-        }
-
-        .file-input-wrapper input[type=file] {
-            position: absolute;
-            left: -9999px;
-        }
-
-        .file-input-label {
-            display: inline-block;
-            padding: 15px 30px;
-            background: #5a3e7f;
-            color: white;
-            border-radius: 10px;
-            cursor: pointer;
-            transition: all 0.3s;
-            font-size: 16px;
-            font-weight: 500;
-        }
-
-        .file-input-label:hover {
-            background: #764ba2;
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-        }
-
-        .file-status {
-            margin-top: 15px;
-            padding: 10px;
-            border-radius: 8px;
-            font-size: 14px;
-        }
-
-        .file-status.success {
-            background: #c8e6c9;
-            color: #2e7d32;
-        }
-
-        .file-status.error {
-            background: #ffcdd2;
-            color: #c62828;
-        }
-
-        .selection-section {
-            background: white;
-            border-radius: 15px;
-            padding: 30px;
-            margin-bottom: 30px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-            display: none;
-        }
-
-        .player-selectors {
-            display: grid;
-            grid-template-columns: 1fr auto 1fr;
-            gap: 30px;
-            align-items: center;
-            margin-bottom: 30px;
-        }
-
-        .player-selector {
-            position: relative;
-        }
-
-        .player-selector label {
-            display: block;
-            font-weight: 600;
-            color: #5a3e7f;
-            margin-bottom: 10px;
-            font-size: 18px;
-        }
-
-        .search-input {
-            width: 100%;
-            padding: 15px;
-            font-size: 16px;
-            border: 2px solid #ddd;
-            border-radius: 10px;
-            transition: all 0.3s;
-        }
-
-        .search-input:focus {
-            outline: none;
-            border-color: #5a3e7f;
-            box-shadow: 0 0 0 3px rgba(90, 62, 127, 0.1);
-        }
-
-        .vs-divider {
-            font-size: 24px;
-            font-weight: bold;
-            color: #5a3e7f;
-            text-align: center;
-            padding-top: 30px;
-        }
-
-        .suggestions {
-            position: absolute;
-            top: 100%;
-            left: 0;
-            right: 0;
-            background: white;
-            border: 1px solid #ddd;
-            border-radius: 10px;
-            margin-top: 5px;
-            max-height: 300px;
-            overflow-y: auto;
-            display: none;
-            z-index: 1000;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-        }
-
-        .suggestion-item {
-            padding: 12px 20px;
-            cursor: pointer;
-            border-bottom: 1px solid #f0f0f0;
-            transition: background 0.2s;
-        }
-
-        .suggestion-item:hover {
-            background: #f5f5f5;
-        }
-
-        .suggestion-item strong {
-            color: #5a3e7f;
-        }
-
-        .compare-button {
-            display: block;
-            width: 300px;
-            margin: 0 auto;
-            padding: 15px 30px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            border: none;
-            border-radius: 50px;
-            font-size: 18px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-        }
-
-        .compare-button:hover:not(:disabled) {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
-        }
-
-        .compare-button:disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-        }
-
-        .results-section {
-            display: none;
-        }
-
-        .player-cards-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 30px;
-            margin-bottom: 30px;
-        }
-
-        .player-card {
-            background: white;
-            border-radius: 15px;
-            padding: 25px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s;
-        }
-
-        .player-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .player-card.player1 {
-            border-top: 5px solid #667eea;
-        }
-
-        .player-card.player2 {
-            border-top: 5px solid #764ba2;
-        }
-
-        .player-name {
-            font-size: 24px;
-            font-weight: bold;
-            margin-bottom: 15px;
-        }
-
-        .player1 .player-name {
-            color: #667eea;
-        }
-
-        .player2 .player-name {
-            color: #764ba2;
-        }
-
-        .info-row {
-            display: flex;
-            justify-content: space-between;
-            padding: 8px 0;
-            border-bottom: 1px solid #f0f0f0;
-        }
-
-        .info-label {
-            color: #666;
-        }
-
-        .info-value {
-            font-weight: 600;
-        }
-
-        .comparison-section {
-            background: white;
-            border-radius: 15px;
-            padding: 25px;
-            margin-bottom: 30px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-        }
-
-        .section-title {
-            font-size: 22px;
-            color: #5a3e7f;
-            margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #e0e0e0;
-        }
-
-        .direct-matches {
-            display: grid;
-            gap: 15px;
-        }
-
-        .match-card {
-            background: #f8f9fa;
-            border-radius: 10px;
-            padding: 15px;
-            border-left: 4px solid #5a3e7f;
-        }
-
-        .match-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 10px;
-        }
-
-        .match-result {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-size: 16px;
-        }
-
-        .winner {
-            color: #28a745;
-            font-weight: bold;
-        }
-
-        .loser {
-            color: #dc3545;
-        }
-
-        .score {
-            background: #e9ecef;
-            padding: 4px 8px;
-            border-radius: 5px;
-            font-family: monospace;
-        }
-
-        .stats-comparison {
-            display: grid;
-            grid-template-columns: 1fr auto 1fr;
-            gap: 30px;
-            text-align: center;
-            margin: 30px 0;
-        }
-
-        .stat-column h3 {
-            margin-bottom: 20px;
-            font-size: 20px;
-        }
-
-        .stat-item {
-            margin: 15px 0;
-            padding: 15px;
-            background: #f8f9fa;
-            border-radius: 10px;
-        }
-
-        .stat-value {
-            font-size: 36px;
-            font-weight: bold;
-            margin-bottom: 5px;
-        }
-
-        .stat-label {
-            color: #666;
-            font-size: 14px;
-        }
-
-        .player1 .stat-value {
-            color: #667eea;
-        }
-
-        .player2 .stat-value {
-            color: #764ba2;
-        }
-
-        .vs-stat {
-            padding-top: 50px;
-            font-size: 20px;
-            color: #999;
-        }
-
-        .common-opponents {
-            margin-top: 20px;
-        }
-
-        .opponent-row {
-            display: grid;
-            grid-template-columns: 2fr 1fr auto 1fr 2fr;
-            gap: 20px;
-            align-items: center;
-            padding: 15px;
-            margin: 10px 0;
-            background: #f8f9fa;
-            border-radius: 10px;
-        }
-
-        .opponent-name {
-            font-weight: 600;
-            text-align: center;
-        }
-
-        .opponent-score {
-            text-align: center;
-            font-size: 18px;
-        }
-
-        .win-loss {
-            color: #28a745;
-        }
-
-        .win-loss.loss {
-            color: #dc3545;
-        }
-
-        .loading {
-            text-align: center;
-            padding: 40px;
-            color: white;
-            font-size: 18px;
-        }
-
-        .error-message {
-            background: #f8d7da;
-            color: #721c24;
-            padding: 15px;
-            border-radius: 10px;
-            margin: 20px 0;
-            border: 1px solid #f5c6cb;
-        }
-
-        .age-context {
-            background: #e7f3ff;
-            border-radius: 10px;
-            padding: 20px;
-            margin-top: 20px;
-            border-left: 4px solid #2196F3;
-        }
-
-        .debug-info {
-            background: #f0f0f0;
-            border-radius: 10px;
-            padding: 15px;
-            margin: 20px 0;
-            font-family: monospace;
-            font-size: 12px;
-            max-height: 200px;
-            overflow-y: auto;
-            white-space: pre-wrap;
-        }
-
-        @media (max-width: 768px) {
-            .player-selectors {
-                grid-template-columns: 1fr;
-                gap: 20px;
-            }
-            
-            .vs-divider {
-                padding: 10px 0;
-            }
-            
-            .player-cards-container {
-                grid-template-columns: 1fr;
-            }
-            
-            .stats-comparison {
-                grid-template-columns: 1fr;
-                gap: 20px;
-            }
-            
-            .opponent-row {
-                grid-template-columns: 1fr;
-                text-align: center;
-                gap: 10px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porovnanie hráčok</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ef; --card:#ffffff; --ink:#1d2421; --muted:#6b736f; --line:#e4e0d6;
+  --clay:#c4572b; --clay-soft:#f6e1d6; --court:#1f5a43; --court-soft:#dcebe3;
+  --win:#1f7a4d; --loss:#b3412a; --p1:#c4572b; --p2:#1f5a43;
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 2px 10px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141816; --card:#1c211f; --ink:#e8ebe9; --muted:#97a19c; --line:#2c3330;
+  --clay:#e07a4c; --clay-soft:#3a2419; --court:#5fb58d; --court-soft:#1d3329;
+  --win:#5fc28d; --loss:#ee7d61; --p1:#e07a4c; --p2:#5fb58d; --shadow:none;}}
+:root[data-theme="dark"]{
+  --bg:#141816; --card:#1c211f; --ink:#e8ebe9; --muted:#97a19c; --line:#2c3330;
+  --clay:#e07a4c; --clay-soft:#3a2419; --court:#5fb58d; --court-soft:#1d3329;
+  --win:#5fc28d; --loss:#ee7d61; --p1:#e07a4c; --p2:#5fb58d; --shadow:none;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 60px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:18px}
+h1{font-size:26px;margin:0;letter-spacing:-.02em}
+h1 span{color:var(--clay)}
+.sub{color:var(--muted);font-size:13px}
+.controls{display:flex;gap:8px;flex-wrap:wrap}
+select,input{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+input:focus,select:focus{outline:2px solid var(--clay);outline-offset:1px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:18px;overflow-x:auto}
+.tabs button{font:inherit;font-weight:600;background:none;border:0;color:var(--muted);padding:10px 14px;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button.on{color:var(--ink);border-color:var(--clay)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:var(--shadow);margin-bottom:16px}
+.card h2{font-size:16px;margin:0 0 12px}
+.muted{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.mono{font-family:"JetBrains Mono",monospace;font-size:13px}
+.up{color:var(--win)}.down{color:var(--loss)}
+.pick{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
+.pick .vs{font-weight:700;color:var(--muted)}
+.pick input{width:100%}
+.p1{color:var(--p1)}.p2{color:var(--p2)}
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pcard{border-top:4px solid var(--p1)}
+.pcard.two{border-top-color:var(--p2)}
+.pname{font-size:19px;font-weight:700;margin:0}
+.meta{color:var(--muted);font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.stat{background:var(--bg);border-radius:8px;padding:8px 10px}
+.stat b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.h2h{display:flex;align-items:center;justify-content:center;gap:18px;font-size:34px;font-weight:700;margin:4px 0 10px}
+.h2h small{font-size:13px;color:var(--muted);font-weight:500}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:99px}
+.pill.w{background:var(--court-soft);color:var(--win)}
+.pill.l{background:var(--clay-soft);color:var(--loss)}
+.pill.c{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.empty{color:var(--muted);font-style:italic}
+.list-match{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.list-match:last-child{border-bottom:0}
+a{color:var(--clay)}
+.chart svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:14px;font-size:13px;margin-bottom:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.hidden{display:none}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+@media (max-width:720px){.duel{grid-template-columns:1fr}.pick{grid-template-columns:1fr}.pick .vs{text-align:center}
+  .hide-sm{display:none}}
+</style>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <h1>
-                <span class="tennis-ball"></span>
-                Porovnávací nástroj tenisových hráčok
-                <span class="tennis-ball"></span>
-            </h1>
-            <p>Univerzálne porovnanie výkonnosti dorasteniek</p>
-        </div>
-
-        <div class="upload-section" id="uploadSection">
-            <h2>📁 Nahrajte Excel súbor s dátami</h2>
-            <div class="file-input-wrapper">
-                <input type="file" id="fileInput" accept=".xlsx,.xls">
-                <label for="fileInput" class="file-input-label">
-                    Vybrať Excel súbor
-                </label>
-            </div>
-            <div id="fileStatus"></div>
-            <div id="debugInfo" class="debug-info" style="display: none;"></div>
-            <p style="color: #666; font-size: 14px; margin-top: 15px;">
-                Súbor musí obsahovať: Sheet "Rebríček725", Sheet "Zoznam Turnajov" a turnajové sheety<br>
-                <small>💡 Dáta sa automaticky uložia a budú dostupné aj po obnovení stránky</small>
-            </p>
-            
-            <!-- Tlačidlo na vymazanie uložených dát -->
-            <div style="margin-top: 15px;">
-                <button id="clearDataButton" onclick="clearStoredDataAndReset()" 
-                        style="padding: 8px 16px; background: #dc3545; color: white; border: none; border-radius: 5px; font-size: 12px; cursor: pointer; display: none;">
-                    🗑️ Vymazať uložené dáta
-                </button>
-            </div>
-        </div>
-
-        <div class="selection-section" id="selectionSection">
-            <h2 style="text-align: center; margin-bottom: 30px; color: #5a3e7f;">
-                Vyberte dve hráčky na porovnanie
-            </h2>
-            
-            <div class="player-selectors">
-                <div class="player-selector">
-                    <label for="player1Input">Hráčka 1</label>
-                    <input 
-                        type="text" 
-                        id="player1Input" 
-                        class="search-input" 
-                        placeholder="Začnite písať meno..."
-                        autocomplete="off"
-                    >
-                    <div id="suggestions1" class="suggestions"></div>
-                </div>
-                
-                <div class="vs-divider">VS</div>
-                
-                <div class="player-selector">
-                    <label for="player2Input">Hráčka 2</label>
-                    <input 
-                        type="text" 
-                        id="player2Input" 
-                        class="search-input" 
-                        placeholder="Začnite písať meno..."
-                        autocomplete="off"
-                    >
-                    <div id="suggestions2" class="suggestions"></div>
-                </div>
-            </div>
-            
-            <button id="compareButton" class="compare-button" disabled>
-                Porovnať hráčky
-            </button>
-        </div>
-
-        <div id="loadingMessage" class="loading" style="display: none;">
-            Analyzujem dáta...
-        </div>
-
-        <div id="errorMessage" class="error-message" style="display: none;"></div>
-
-        <div class="results-section" id="resultsSection">
-            <div class="player-cards-container" id="playerCards"></div>
-            <div id="comparisonResults"></div>
-        </div>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Porovnanie <span>hráčok</span></h1>
+      <div class="sub" id="updated">Načítavam dáta…</div>
     </div>
+    <div class="controls">
+      <select id="kat" aria-label="Kategória"><option value="dorastenky">Dorastenky</option><option value="ženy">Ženy</option></select>
+      <select id="season" aria-label="Sezóna"></select>
+    </div>
+  </header>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
-    <script>
-        // Globálne premenné
-        let allPlayers = [];
-        let allMatches = [];
-        let tournaments = [];
-        let selectedPlayer1 = null;
-        let selectedPlayer2 = null;
-        let dataLoaded = false;
+  <nav class="tabs" role="tablist">
+    <button class="on" data-tab="compare">Porovnanie</button>
+    <button data-tab="ranking">Rebríček</button>
+    <button data-tab="tournaments">Turnaje</button>
+  </nav>
 
-        // Kľúče pre localStorage
-        const STORAGE_KEYS = {
-            players: 'tennis_app_players',
-            matches: 'tennis_app_matches',
-            tournaments: 'tennis_app_tournaments',
-            lastUpdated: 'tennis_app_last_updated'
-        };
+  <!-- POROVNANIE -->
+  <section id="tab-compare">
+    <div class="card">
+      <div class="pick">
+        <input id="in1" list="plist" placeholder="Hráčka 1 – začni písať priezvisko" autocomplete="off">
+        <div class="vs">VS</div>
+        <input id="in2" list="plist" placeholder="Hráčka 2" autocomplete="off">
+      </div>
+      <datalist id="plist"></datalist>
+      <div class="note">Údaje: dvojhra zo všetkých načítaných sezón v kategórii. Rebríček: predbežný rebríček STZ z etenisu.</div>
+    </div>
+    <div id="cmp"></div>
+  </section>
 
-        // Debug funkcia
-        function debugLog(message, data = null) {
-            console.log(message, data);
-            const debugDiv = document.getElementById('debugInfo');
-            if (debugDiv) {
-                debugDiv.style.display = 'block';
-                debugDiv.textContent += new Date().toLocaleTimeString() + ': ' + message + '\n';
-                if (data) {
-                    debugDiv.textContent += JSON.stringify(data, null, 2) + '\n';
-                }
-                debugDiv.scrollTop = debugDiv.scrollHeight;
-            }
-        }
+  <!-- REBRÍČEK -->
+  <section id="tab-ranking" class="hidden">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
+        <h2 style="margin:0" id="rk-title">Predbežný rebríček</h2>
+        <input id="rk-filter" placeholder="Hľadať hráčku alebo klub">
+      </div>
+      <div style="overflow-x:auto"><table id="rk"></table></div>
+      <div class="note">Šípky ukazujú posun oproti predchádzajúcej týždennej snímke. Hráčky s ITF/WTA/TE umiestnením sú zaradené pred bodovými podľa Klasifikačného poriadku STZ.</div>
+    </div>
+  </section>
 
-        // Event listeners
-        document.addEventListener('DOMContentLoaded', function() {
-            // Pokús sa načítať uložené dáta
-            loadStoredData();
-            
-            document.getElementById('fileInput').addEventListener('change', handleFileUpload);
-            document.getElementById('player1Input').addEventListener('input', (e) => handlePlayerSearch(e, 1));
-            document.getElementById('player2Input').addEventListener('input', (e) => handlePlayerSearch(e, 2));
-            document.getElementById('compareButton').addEventListener('click', compareSelectedPlayers);
+  <!-- TURNAJE -->
+  <section id="tab-tournaments" class="hidden">
+    <div class="card"><h2>Spracované turnaje</h2><div style="overflow-x:auto"><table id="tt"></table></div></div>
+  </section>
+</div>
 
-            // Skrytie návrhov pri kliknutí mimo
-            document.addEventListener('click', (e) => {
-                if (!e.target.classList.contains('search-input')) {
-                    document.getElementById('suggestions1').style.display = 'none';
-                    document.getElementById('suggestions2').style.display = 'none';
-                }
-            });
-        });
+<script>
+const ROUND_LABEL={F:'finále',SF:'semifinále',QF:'štvrťfinále',R16:'osemfinále',R32:'1/16',R64:'1/32',R128:'1/64'};
+const ROUND_ORDER={R128:1,R64:2,R32:3,R16:4,QF:5,SF:6,F:7};
+const D={tournaments:[],matches:[],players:{},rankings:{},meta:{}};
+const S={kat:'dorastenky',season:null,tab:'compare'};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmtDate=iso=>iso?iso.split('-').reverse().map((x,i)=>i<2?+x:x).join('. '):'';
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 
-        // Načítanie uložených dát z localStorage
-        function loadStoredData() {
-            try {
-                const storedPlayers = localStorage.getItem(STORAGE_KEYS.players);
-                const storedMatches = localStorage.getItem(STORAGE_KEYS.matches);
-                const storedTournaments = localStorage.getItem(STORAGE_KEYS.tournaments);
-                const lastUpdated = localStorage.getItem(STORAGE_KEYS.lastUpdated);
+async function load(){
+  const get=async f=>{try{const r=await fetch('data/'+f+'?v='+Date.now());return r.ok?r.json():null}catch(e){return null}};
+  const [t,m,p,r,meta]=await Promise.all(['tournaments.json','matches.json','players.json','rankings.json','meta.json'].map(get));
+  Object.assign(D,{tournaments:t||[],matches:m||[],players:p||{},rankings:r||{},meta:meta||{}});
+  D.tById=Object.fromEntries(D.tournaments.map(t=>[t.key,t]));
+  const seasons=[...new Set(Object.keys(D.rankings).map(k=>+k.split('-').pop()).concat(D.tournaments.map(t=>t.season)))].sort((a,b)=>b-a);
+  $('#season').innerHTML=seasons.map(s=>`<option>${s}</option>`).join('');
+  S.kat=store.get('kat')||'dorastenky'; $('#kat').value=S.kat;
+  S.season=seasons[0]; $('#season').value=S.season;
+  $('#updated').textContent=D.meta.updated?`Aktualizované ${new Date(D.meta.updated).toLocaleString('sk-SK',{dateStyle:'medium',timeStyle:'short'})} · zdroj etenis.sk`:'Zatiaľ žiadne dáta – spusti robota (GitHub Actions).';
+  const [a,b]=[store.get('p1'),store.get('p2')];
+  refresh(); if(a) $('#in1').value=a; if(b) $('#in2').value=b; renderCompare();
+}
 
-                if (storedPlayers && storedMatches && storedTournaments) {
-                    allPlayers = JSON.parse(storedPlayers);
-                    allMatches = JSON.parse(storedMatches);
-                    tournaments = JSON.parse(storedTournaments);
-                    dataLoaded = true;
+/* ------- pomocné výpočty ------- */
+const catMatches=()=>D.matches.filter(m=>m.kat===S.kat);
+function snaps(){return D.rankings[`${S.kat}-${S.season}`]||[]}
+function rankRow(id){const s=snaps();if(!s.length)return null;const r=s[s.length-1].rows.find(r=>r[1]===id);return r?{rank:r[0],points:r[2],events:r[3],intl:r[4]}:null}
+function prevRank(id){const s=snaps();if(s.length<2)return null;const r=s[s.length-2].rows.find(r=>r[1]===id);return r?r[0]:null}
+function playersInCat(){
+  const ids=new Set();catMatches().forEach(m=>{ids.add(m.p1.id);ids.add(m.p2.id)});
+  snaps().forEach(s=>s.rows.forEach(r=>ids.add(r[1])));
+  return [...ids].filter(id=>D.players[id]).map(id=>({id,...D.players[id]})).sort((a,b)=>a.name.localeCompare(b.name,'sk'));
+}
+function findPlayer(txt){
+  txt=(txt||'').trim().toLowerCase(); if(!txt) return null;
+  const list=playersInCat();
+  return list.find(p=>label(p).toLowerCase()===txt)||list.find(p=>p.name.toLowerCase()===txt)||null;
+}
+const label=p=>`${p.name}${p.year?` (${p.year})`:''}${p.club?` – ${p.club}`:''}`;
+const opp=(m,id)=>m.p1.id===id?m.p2:m.p1;
+const won=(m,id)=>m.winner_id===id;
+function record(ms,id){const real=ms.filter(m=>!m.walkover);const w=real.filter(m=>won(m,id)).length;return {w,l:real.length-w,n:real.length}}
 
-                    debugLog(`Načítané uložené dáta z ${lastUpdated}`);
-                    debugLog(`Hráčok: ${allPlayers.length}, Zápasov: ${allMatches.length}`);
+function playerStats(id){
+  const ms=catMatches().filter(m=>m.p1.id===id||m.p2.id===id).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||ROUND_ORDER[b.round]-ROUND_ORDER[a.round]);
+  const rec=record(ms,id);
+  const tours=[...new Set(ms.map(m=>m.tournament))];
+  const titles=ms.filter(m=>m.round==='F'&&won(m,id)).length;
+  const finals=ms.filter(m=>m.round==='F').length;
+  const sets=ms.filter(m=>!m.walkover).reduce((a,m)=>{const sc=parseScore(m.score);
+     // skóre na etenise je z pohľadu víťazky
+     const iWon=won(m,id);sc.forEach(([x,y])=>{const [wg,lg]=[x,y];if(iWon){a.g+=wg;a.o+=lg}else{a.g+=lg;a.o+=wg}});return a},{g:0,o:0});
+  return {ms,rec,tours,titles,finals,sets};
+}
+function parseScore(s){return (s||'').split(/\s+/).map(x=>x.match(/^(\d+):(\d+)/)).filter(Boolean).map(m=>[+m[1],+m[2]]).filter(([a,b])=>a<=7&&b<=7)}
 
-                    // Aktualizuj UI
-                    const fileStatus = document.getElementById('fileStatus');
-                    fileStatus.innerHTML = `
-                        <div class="file-status success">
-                            ✓ Používajú sa uložené dáta z ${formatDate(new Date(lastUpdated))}<br>
-                            Hráčok: ${allPlayers.length} | Zápasov: ${allMatches.length}<br>
-                            <small style="color: #666;">Nahrajte nový Excel súbor pre aktualizáciu dát</small>
-                        </div>
-                    `;
-                    
-                    document.getElementById('uploadSection').classList.add('has-data');
-                    document.getElementById('selectionSection').style.display = 'block';
-                    updateClearButtonVisibility();
-                } else {
-                    debugLog('Žiadne uložené dáta nenájdené');
-                }
-            } catch (error) {
-                debugLog('Chyba pri načítaní uložených dát:', error.message);
-                // Vymaž poškodené dáta
-                clearStoredData();
-            }
-        }
+/* ------- POROVNANIE ------- */
+function renderCompare(){
+  const a=findPlayer($('#in1').value), b=findPlayer($('#in2').value);
+  if(a) store.set('p1',$('#in1').value); if(b) store.set('p2',$('#in2').value);
+  const el=$('#cmp');
+  if(!a&&!b){el.innerHTML=`<div class="card empty">Vyber dve hráčky – vyhľadávanie podľa priezviska.</div>`;return}
+  const pa=a&&playerStats(a.id), pb=b&&playerStats(b.id);
+  let h=`<div class="duel">${a?pcard(a,pa,''):'<div></div>'}${b?pcard(b,pb,'two'):'<div></div>'}</div>`;
+  if(a&&b){
+    h+=h2hCard(a,b)+chartCard(a,b)+commonCard(a,b,pa,pb);
+  }
+  h+=`<div class="duel">${a?matchesCard(a,pa,''):'<div></div>'}${b?matchesCard(b,pb,'two'):'<div></div>'}</div>`;
+  el.innerHTML=h;
+}
+function pcard(p,st,cls){
+  const r=rankRow(p.id), pr=prevRank(p.id);
+  const move=r&&pr?pr-r.rank:0;
+  const mv=move>0?`<span class="up">▲${move}</span>`:move<0?`<span class="down">▼${-move}</span>`:'';
+  const pct=st.rec.n?Math.round(100*st.rec.w/st.rec.n):0;
+  return `<div class="card pcard ${cls}">
+    <p class="pname">${esc(p.name)}</p>
+    <div class="meta">${esc([p.year&&('ročník '+p.year),p.club,p.region&&('región '+p.region)].filter(Boolean).join(' · '))}</div>
+    <div class="stats">
+      <div class="stat"><b>${r?r.rank+'.':'–'} ${mv}</b><span>miesto v rebríčku</span></div>
+      <div class="stat"><b>${r?(r.intl?esc(r.intl):r.points):'–'}</b><span>${r&&r.intl?'medzinár. rebríček':`bodov${r?' / '+r.events+' turn.':''}`}</span></div>
+      <div class="stat"><b>${st.rec.w}–${st.rec.l}</b><span>zápasy (${pct} %)</span></div>
+      <div class="stat"><b>${st.tours.length}</b><span>turnajov</span></div>
+      <div class="stat"><b>${st.titles}</b><span>tituly (${st.finals} finále)</span></div>
+      <div class="stat"><b>${st.sets.g}:${st.sets.o}</b><span>gemy</span></div>
+    </div></div>`;
+}
+function h2hCard(a,b){
+  const ms=catMatches().filter(m=>(m.p1.id===a.id&&m.p2.id===b.id)||(m.p1.id===b.id&&m.p2.id===a.id)).sort((x,y)=>(y.date||'').localeCompare(x.date||''));
+  const wa=ms.filter(m=>won(m,a.id)&&!m.walkover).length, wb=ms.filter(m=>won(m,b.id)&&!m.walkover).length;
+  return `<div class="card"><h2>Vzájomné zápasy</h2>
+   <div class="h2h"><span class="p1">${wa}</span><small>:</small><span class="p2">${wb}</span></div>
+   ${ms.length?ms.map(m=>matchLine(m,a.id,true)).join(''):'<div class="empty">Zatiaľ spolu nehrali.</div>'}</div>`;
+}
+// etenis píše skóre z pohľadu víťazky – pri prehre ho otočíme na pohľad hráčky
+const myScore=(m,id)=>won(m,id)?m.score:(m.score||'').replace(/(\d+):(\d+)/g,'$2:$1');
+function matchLine(m,id,withNames,short){
+  const t=D.tById[m.tournament]||{}; const w=won(m,id); const o=opp(m,id);
+  const res=m.walkover?'<span class="pill c">w.o.</span>':`<span class="pill ${w?'w':'l'}">${w?'V':'P'}</span>`;
+  const who=withNames?`<b class="${w?'p1':'p2'}">${esc((m.winner_id===m.p1.id?m.p1:m.p2).name)}</b> vyhrala <span class="mono">${esc(m.score)}</span>`
+                     :`vs ${esc(o.name)} <span class="mono">${esc(myScore(m,id))}</span>`;
+  const meta=short?(ROUND_LABEL[m.round]||m.round):`${esc(t.name||t.organizer||'')} · ${t.class?'trieda '+esc(t.class)+' · ':''}${ROUND_LABEL[m.round]||m.round} · ${fmtDate(m.date)}`;
+  return `<div class="list-match"><div>${res} ${who}<div class="meta">${meta}</div></div></div>`;
+}
+function commonCard(a,b,pa,pb){
+  const byOpp=(st,id)=>{const o={};st.ms.forEach(m=>{const x=opp(m,id);if(x.id===a.id||x.id===b.id)return;(o[x.id]=o[x.id]||{p:x,ms:[]}).ms.push(m)});return o};
+  const oa=byOpp(pa,a.id), ob=byOpp(pb,b.id);
+  const ids=Object.keys(oa).filter(k=>ob[k]);
+  if(!ids.length) return `<div class="card"><h2>Spoločné súperky</h2><div class="empty">Žiadne spoločné súperky.</div></div>`;
+  const cell=(list,id)=>list.map(m=>m.walkover?'<span class="pill c">w.o.</span>':`<span class="pill ${won(m,id)?'w':'l'}" title="${esc((D.tById[m.tournament]||{}).name||'')} · ${fmtDate(m.date)}">${won(m,id)?'V':'P'} <span class="mono">${esc(myScore(m,id))}</span></span>`).join(' ');
+  let sa=0,sb=0;
+  const rows=ids.map(k=>{const ra=record(oa[k].ms,a.id), rb=record(ob[k].ms,b.id); sa+=ra.w; sb+=rb.w;
+    const r=rankRow(+k);
+    return `<tr><td>${esc(oa[k].p.name)}<div class="meta">${r?r.rank+'. v rebríčku':''}</div></td><td>${cell(oa[k].ms,a.id)}</td><td>${cell(ob[k].ms,b.id)}</td></tr>`}).join('');
+  return `<div class="card"><h2>Spoločné súperky (${ids.length})</h2>
+    <div class="meta" style="margin-bottom:8px">Výhry proti spoločným súperkám: <b class="p1">${esc(a.name)} ${sa}</b> · <b class="p2">${esc(b.name)} ${sb}</b></div>
+    <div style="overflow-x:auto"><table><tr><th>Súperka</th><th class="p1">${esc(a.name)}</th><th class="p2">${esc(b.name)}</th></tr>${rows}</table></div></div>`;
+}
+function matchesCard(p,st,cls){
+  const byT={};st.ms.forEach(m=>(byT[m.tournament]=byT[m.tournament]||[]).push(m));
+  const blocks=Object.entries(byT).map(([k,ms])=>{const t=D.tById[k]||{};
+    const best=ms.reduce((a,m)=>ROUND_ORDER[m.round]>ROUND_ORDER[a.round]?m:a,ms[0]);
+    const res=best.round==='F'&&won(best,p.id)?'víťazka':(ROUND_LABEL[best.round]||best.round);
+    return `<div style="margin-bottom:10px"><div><b>${esc(t.name||t.organizer)}</b> <span class="meta">· ${esc(t.class||'')} · ${fmtDate(t.end)} · ${res}</span></div>
+      ${ms.map(m=>matchLine(m,p.id,false,true)).join('')}</div>`}).join('');
+  return `<div class="card pcard ${cls}"><h2>Zápasy – ${esc(p.name)}</h2>${blocks||'<div class="empty">Žiadne zápasy v načítaných dátach.</div>'}</div>`;
+}
+function chartCard(a,b){
+  const s=snaps(); if(s.length<2) return `<div class="card"><h2>Vývoj v rebríčku</h2><div class="empty">Graf sa zobrazí, keď budú aspoň dve týždenné snímky rebríčka (po ďalšom spustení robota).</div></div>`;
+  const series=[a,b].map(p=>s.map(x=>{const r=x.rows.find(r=>r[1]===p.id);return r?r[0]:null}));
+  const max=Math.max(5,...series.flat().filter(Boolean)), W=700,H=220,L=36,R=12,T=12,B=28;
+  const x=i=>L+(W-L-R)*(s.length===1?0:i/(s.length-1)), y=v=>T+(H-T-B)*((v-1)/(max-1||1));
+  const path=arr=>arr.map((v,i)=>v==null?'':`${(i&&arr[i-1]!=null)?'L':'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
+  const ticks=[1,Math.round(max/2),max];
+  const svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Vývoj miesta v rebríčku">
+    ${ticks.map(t=>`<line x1="${L}" x2="${W-R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L-6}" y="${y(t)+4}" text-anchor="end" font-size="11" fill="var(--muted)">${t}.</text>`).join('')}
+    ${s.map((d,i)=>(i===0||i===s.length-1||s.length<8)?`<text x="${x(i)}" y="${H-8}" text-anchor="middle" font-size="11" fill="var(--muted)">${fmtDate(d.date).replace(/ \d{4}$/,'')}</text>`:'').join('')}
+    <path d="${path(series[0])}" fill="none" stroke="var(--p1)" stroke-width="2.5"/>
+    <path d="${path(series[1])}" fill="none" stroke="var(--p2)" stroke-width="2.5"/>
+    ${series.map((ser,k)=>ser.map((v,i)=>v==null?'':`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="var(--p${k+1})"><title>${fmtDate(s[i].date)}: ${v}.</title></circle>`).join('')).join('')}
+  </svg>`;
+  return `<div class="card chart"><h2>Vývoj v rebríčku (miesto)</h2><div class="legend"><span><i style="background:var(--p1)"></i>${esc(a.name)}</span><span><i style="background:var(--p2)"></i>${esc(b.name)}</span></div>${svg}</div>`;
+}
 
-        // Uloženie dát do localStorage
-        function saveDataToStorage() {
-            try {
-                localStorage.setItem(STORAGE_KEYS.players, JSON.stringify(allPlayers));
-                localStorage.setItem(STORAGE_KEYS.matches, JSON.stringify(allMatches));
-                localStorage.setItem(STORAGE_KEYS.tournaments, JSON.stringify(tournaments));
-                localStorage.setItem(STORAGE_KEYS.lastUpdated, new Date().toISOString());
-                
-                debugLog('Dáta úspešne uložené do localStorage');
-            } catch (error) {
-                debugLog('Chyba pri ukladaní dát:', error.message);
-                // Ak je localStorage plný, skús vymazať staré dáta a skús znova
-                if (error.name === 'QuotaExceededError') {
-                    clearStoredData();
-                    try {
-                        localStorage.setItem(STORAGE_KEYS.players, JSON.stringify(allPlayers));
-                        localStorage.setItem(STORAGE_KEYS.matches, JSON.stringify(allMatches));
-                        localStorage.setItem(STORAGE_KEYS.tournaments, JSON.stringify(tournaments));
-                        localStorage.setItem(STORAGE_KEYS.lastUpdated, new Date().toISOString());
-                        debugLog('Dáta uložené po vymazaní starých dát');
-                    } catch (retryError) {
-                        debugLog('Nepodarilo sa uložiť dáta ani po vymazaní:', retryError.message);
-                    }
-                }
-            }
-        }
+/* ------- REBRÍČEK ------- */
+function renderRanking(){
+  const s=snaps(); const q=($('#rk-filter').value||'').toLowerCase();
+  $('#rk-title').textContent=`Predbežný rebríček ${S.kat} – sezóna ${S.season}`+(s.length?` (snímka ${fmtDate(s[s.length-1].date)})`:'');
+  if(!s.length){$('#rk').innerHTML='<tr><td class="empty">Rebríček zatiaľ nie je stiahnutý.</td></tr>';return}
+  const titles={};catMatches().filter(m=>m.round==='F'&&m.season===S.season).forEach(m=>titles[m.winner_id]=(titles[m.winner_id]||0)+1);
+  const rows=s[s.length-1].rows.map(r=>({r,p:D.players[r[1]]||{name:'?'}})).filter(({p})=>!q||(p.name+' '+(p.club||'')).toLowerCase().includes(q));
+  $('#rk').innerHTML=`<tr><th class="num">#</th><th></th><th>Hráčka</th><th class="hide-sm">Klub</th><th class="num">Body</th><th class="num hide-sm">Turn.</th><th class="num hide-sm">Tituly</th><th></th></tr>`+
+   rows.map(({r,p})=>{const pr=prevRank(r[1]);const mv=pr==null?(s.length>1?'<span class="pill c">nová</span>':''):pr>r[0]?`<span class="up">▲${pr-r[0]}</span>`:pr<r[0]?`<span class="down">▼${r[0]-pr}</span>`:'';
+    return `<tr><td class="num">${r[0]}.</td><td>${mv}</td><td><b>${esc(p.name)}</b> <span class="meta">${esc(p.year||'')}</span></td><td class="hide-sm meta">${esc(p.club||'')}</td>
+     <td class="num">${r[4]?`<span class="pill c">${esc(r[4])}</span>`:r[2]}</td><td class="num hide-sm">${r[3]??''}</td><td class="num hide-sm">${titles[r[1]]||''}</td>
+     <td><a href="#" data-pick="${r[1]}" title="Porovnať">porovnať</a></td></tr>`}).join('');
+}
 
-        // Vymazanie uložených dát
-        function clearStoredData() {
-            Object.values(STORAGE_KEYS).forEach(key => {
-                localStorage.removeItem(key);
-            });
-            debugLog('Uložené dáta vymazané');
-        }
+/* ------- TURNAJE ------- */
+function renderTournaments(){
+  const ts=D.tournaments.filter(t=>t.kat===S.kat&&t.season===S.season).sort((a,b)=>(b.start||'').localeCompare(a.start||''));
+  if(!ts.length){$('#tt').innerHTML='<tr><td class="empty">Žiadne turnaje v tejto sezóne.</td></tr>';return}
+  const finalist=t=>{const f=D.matches.find(m=>m.tournament===t.key&&m.round==='F');return f?(f.winner_id===f.p1.id?f.p2:f.p1).name:''};
+  $('#tt').innerHTML=`<tr><th>Termín</th><th>Turnaj</th><th>Tr.</th><th>Víťazka</th><th class="hide-sm">Finalistka</th><th class="num hide-sm">Zápasy</th></tr>`+
+   ts.map(t=>`<tr><td class="meta">${fmtDate(t.start)}–${fmtDate(t.end)}</td><td><a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name||t.organizer)}</a><div class="meta">${esc(t.organizer_full||t.organizer)}</div></td>
+    <td>${esc(t.class)}</td><td>${t.champion?`<b>${esc(t.champion)}</b>`:'<span class="pill c">prebieha</span>'}</td><td class="hide-sm">${esc(finalist(t))}</td><td class="num hide-sm">${t.matches}</td></tr>`).join('');
+}
 
-        // Formátovanie dátumu
-        function formatDate(date) {
-            return date.toLocaleDateString('sk-SK', {
-                year: 'numeric',
-                month: 'long',
-                day: 'numeric',
-                hour: '2-digit',
-                minute: '2-digit'
-            });
-        }
-
-        // Načítanie súboru
-        async function handleFileUpload(event) {
-            const file = event.target.files[0];
-            if (!file) return;
-
-            const fileStatus = document.getElementById('fileStatus');
-            fileStatus.innerHTML = '<div class="file-status">Načítavam súbor...</div>';
-            
-            debugLog(`Načítavam súbor: ${file.name}, veľkosť: ${file.size} bytes`);
-
-            try {
-                const data = await file.arrayBuffer();
-                debugLog('Súbor načítaný do pamäte');
-                
-                const workbook = XLSX.read(data, { type: 'array' });
-                debugLog('Excel súbor parsovaný', workbook.SheetNames);
-                
-                // Resetovanie dát
-                allPlayers = [];
-                allMatches = [];
-                tournaments = [];
-                
-                // Kontrola existencie potrebných sheetov
-                const requiredSheets = ['Rebríček725', 'Zoznam Turnajov'];
-                const missingSheets = requiredSheets.filter(sheet => !workbook.SheetNames.includes(sheet));
-                
-                if (missingSheets.length > 0) {
-                    throw new Error(`Chýbajú sheety: ${missingSheets.join(', ')}`);
-                }
-                
-                // Načítanie rebríčka
-                debugLog('Načítavam rebríček...');
-                const rankingSheet = workbook.Sheets['Rebríček725'];
-                allPlayers = XLSX.utils.sheet_to_json(rankingSheet);
-                debugLog(`Načítaných ${allPlayers.length} hráčok`);
-                
-                // Kontrola štruktúry rebríčka
-                if (allPlayers.length > 0) {
-                    debugLog('Prvá hráčka v rebríčku:', allPlayers[0]);
-                    debugLog('Dostupné stĺpce:', Object.keys(allPlayers[0]));
-                }
-                
-                // Normalizácia názvov hráčok
-                allPlayers.forEach((player, index) => {
-                    // Skúsime nájsť správny stĺpec pre meno
-                    const nameField = player['meno a priezvisko'] || 
-                                     player['meno'] || 
-                                     player['Meno'] || 
-                                     player['Meno a priezvisko'] ||
-                                     player['Hráčka'] ||
-                                     '';
-                    if (!nameField) {
-                        debugLog(`Hráčka ${index} nemá meno:`, player);
-                    }
-                    player.normalizedName = normalizePlayerName(nameField);
-                    player.displayName = nameField; // Uložíme aj originálne meno pre zobrazenie
-                });
-                
-                // Načítanie turnajov
-                debugLog('Načítavam turnaje...');
-                const tournamentsSheet = workbook.Sheets['Zoznam Turnajov'];
-                tournaments = XLSX.utils.sheet_to_json(tournamentsSheet);
-                debugLog(`Načítaných ${tournaments.length} turnajov`);
-                
-                if (tournaments.length > 0) {
-                    debugLog('Prvý turnaj:', tournaments[0]);
-                    debugLog('Dostupné stĺpce turnajov:', Object.keys(tournaments[0]));
-                }
-                
-                // Mapovanie kategórií
-                const categoryMap = {};
-                tournaments.forEach(t => {
-                    const keys = Object.keys(t);
-                    const nameKey = keys.find(k => k.toLowerCase().includes('turnaj')) || keys[0];
-                    const categoryKey = keys.find(k => k.toLowerCase().includes('kateg')) || keys[1];
-                    
-                    if (t[nameKey] && t[categoryKey]) {
-                        categoryMap[t[nameKey]] = t[categoryKey];
-                    }
-                });
-                
-                debugLog('Mapa kategórií:', categoryMap);
-                
-                // Načítanie všetkých zápasov
-                debugLog('Načítavam zápasy...');
-                allMatches = [];
-                const tournamentSheets = workbook.SheetNames.filter(name => 
-                    name !== 'Zoznam Turnajov' && name !== 'Rebríček725'
-                );
-                
-                debugLog(`Nájdených ${tournamentSheets.length} turnajových sheetov:`, tournamentSheets);
-                
-                tournamentSheets.forEach((sheetName) => {
-                    try {
-                        const sheet = workbook.Sheets[sheetName];
-                        if (!sheet) {
-                            debugLog(`Sheet "${sheetName}" nie je dostupný`);
-                            return;
-                        }
-                        
-                        const matches = XLSX.utils.sheet_to_json(sheet);
-                        debugLog(`Sheet "${sheetName}": ${matches.length} záznamov`);
-                        
-                        if (matches.length > 0) {
-                            debugLog(`Prvý záznam v "${sheetName}":`, matches[0]);
-                            debugLog(`Dostupné stĺpce v "${sheetName}":`, Object.keys(matches[0]));
-                        }
-                        
-                        const validMatches = matches.filter(match => {
-                            // Skúsime rôzne možné názvy stĺpcov
-                            const player1 = match['Hráčka 1'] || 
-                                           match['Hrácka 1'] || 
-                                           match['Player 1'] || 
-                                           match['Hráč 1'] ||
-                                           '';
-                            const player2 = match['Hráčka 2'] || 
-                                           match['Hrácka 2'] || 
-                                           match['Player 2'] || 
-                                           match['Hráč 2'] ||
-                                           '';
-                            const winner = match['Víťazka'] || 
-                                          match['Vitazka'] || 
-                                          match['Winner'] || 
-                                          match['Víťaz'] ||
-                                          '';
-                            
-                            return player1 && 
-                                   player2 && 
-                                   player1 !== 'BYE' && 
-                                   player2 !== 'BYE' &&
-                                   winner &&
-                                   player1.trim().length > 0 &&
-                                   player2.trim().length > 0;
-                        });
-                        
-                        debugLog(`Platných zápasov v "${sheetName}": ${validMatches.length}`);
-                        
-                        validMatches.forEach(match => {
-                            match.tournament = sheetName;
-                            match.category = findCategory(sheetName, categoryMap);
-                        });
-                        
-                        allMatches = allMatches.concat(validMatches);
-                    } catch (error) {
-                        debugLog(`Chyba pri načítaní sheetu "${sheetName}":`, error.message);
-                    }
-                });
-                
-                dataLoaded = true;
-                
-                debugLog(`Celkovo načítaných ${allMatches.length} zápasov`);
-                
-                // Ulož dáta do localStorage
-                saveDataToStorage();
-                
-                // Update UI
-                fileStatus.innerHTML = `
-                    <div class="file-status success">
-                        ✓ Súbor úspešne načítaný a uložený<br>
-                        Hráčok: ${allPlayers.length} | Zápasov: ${allMatches.length}<br>
-                        <small style="color: #666;">Dáta sa automaticky uložili pre ďalšie použitie</small>
-                    </div>
-                `;
-                
-                document.getElementById('uploadSection').classList.add('has-data');
-                document.getElementById('selectionSection').style.display = 'block';
-                updateClearButtonVisibility();
-                
-            } catch (error) {
-                console.error('Chyba pri načítaní súboru:', error);
-                debugLog('CHYBA:', error.message);
-                fileStatus.innerHTML = `
-                    <div class="file-status error">
-                        ✗ Chyba: ${error.message}
-                    </div>
-                `;
-            }
-        }
-
-        // Normalizácia mena
-        function normalizePlayerName(name) {
-            if (!name) return '';
-            let normalized = String(name).replace(/\(\d+\)/g, '').replace(/🌟/g, '').trim();
-            normalized = normalized.replace(/^(Ing\.|Mgr\.|Bc\.|PhD\.|Dr\.|JUDr\.|MUDr\.)\s*/i, '');
-            return normalized.toLowerCase().trim();
-        }
-
-        // Vyhľadávanie hráčok
-        function handlePlayerSearch(event, playerNumber) {
-            const query = event.target.value.trim();
-            const suggestionsDiv = document.getElementById(`suggestions${playerNumber}`);
-            
-            if (query.length < 2) {
-                suggestionsDiv.style.display = 'none';
-                return;
-            }
-            
-            const suggestions = findPlayers(query);
-            displaySuggestions(suggestions, playerNumber);
-        }
-
-        // Nájdenie hráčok
-        function findPlayers(query) {
-            const normalizedQuery = query.toLowerCase();
-            
-            return allPlayers.filter(player => {
-                const name = player.displayName || '';
-                return name.toLowerCase().includes(normalizedQuery);
-            }).slice(0, 10);
-        }
-
-        // Zobrazenie návrhov
-        function displaySuggestions(suggestions, playerNumber) {
-            const suggestionsDiv = document.getElementById(`suggestions${playerNumber}`);
-            
-            if (suggestions.length === 0) {
-                suggestionsDiv.style.display = 'none';
-                return;
-            }
-            
-            suggestionsDiv.innerHTML = suggestions.map(player => {
-                const name = player.displayName || 'Neznáme meno';
-                const ranking = player['Poradie v rebríčku'] || player['Poradie'] || '?';
-                const year = player['Rok narodenia'] || player['Rok'] || 2000;
-                const age = 2025 - year;
-                
-                return `
-                    <div class="suggestion-item" onclick="selectPlayer(${playerNumber}, '${name.replace(/'/g, "\\'")}')">
-                        <strong>${name}</strong> 
-                        (${ranking}. miesto, ${age} rokov)
-                    </div>
-                `;
-            }).join('');
-            
-            suggestionsDiv.style.display = 'block';
-        }
-
-        // Výber hráčky
-        function selectPlayer(playerNumber, playerName) {
-            const input = document.getElementById(`player${playerNumber}Input`);
-            const suggestionsDiv = document.getElementById(`suggestions${playerNumber}`);
-            
-            input.value = playerName;
-            suggestionsDiv.style.display = 'none';
-            
-            const player = allPlayers.find(p => p.displayName === playerName);
-            
-            if (playerNumber === 1) {
-                selectedPlayer1 = player;
-            } else {
-                selectedPlayer2 = player;
-            }
-            
-            debugLog(`Vybraná hráčka ${playerNumber}:`, player);
-            
-            // Aktivovať tlačidlo ak sú vybrané obe hráčky
-            if (selectedPlayer1 && selectedPlayer2) {
-                document.getElementById('compareButton').disabled = false;
-            }
-        }
-
-        // Porovnanie hráčok
-        function compareSelectedPlayers() {
-            if (!selectedPlayer1 || !selectedPlayer2) return;
-            
-            document.getElementById('loadingMessage').style.display = 'block';
-            document.getElementById('resultsSection').style.display = 'none';
-            
-            setTimeout(() => {
-                performComparison();
-                document.getElementById('loadingMessage').style.display = 'none';
-                document.getElementById('resultsSection').style.display = 'block';
-            }, 500);
-        }
-
-        // Vykonanie porovnania
-        function performComparison() {
-            displayPlayerCards();
-            const comparisonResults = analyzeComparison();
-            displayComparisonResults(comparisonResults);
-            displayAllMatches();
-        }
-
-        // Zobrazenie všetkých zápasov oboch hráčok
-        function displayAllMatches() {
-            const player1Name = selectedPlayer1.displayName;
-            const player2Name = selectedPlayer2.displayName;
-            const player1Surname = player1Name.split(' ')[0];
-            const player2Surname = player2Name.split(' ')[0];
-
-            const player1Matches = findPlayerMatches(player1Name, player1Surname);
-            const player2Matches = findPlayerMatches(player2Name, player2Surname);
-
-            // Kombinujeme zápasy a označíme, ktorej hráčke patria
-            const combinedMatches = [];
-            
-            player1Matches.forEach(match => {
-                combinedMatches.push({
-                    ...match,
-                    belongsTo: 'player1'
-                });
-            });
-
-            player2Matches.forEach(match => {
-                // Kontrolujeme, či zápas už neexistuje (aby sme nemali duplikáty)
-                const exists = combinedMatches.some(existing => 
-                    existing.tournament === match.tournament &&
-                    existing['Hráčka 1'] === match['Hráčka 1'] &&
-                    existing['Hráčka 2'] === match['Hráčka 2']
-                );
-                
-                if (!exists) {
-                    combinedMatches.push({
-                        ...match,
-                        belongsTo: 'player2'
-                    });
-                }
-            });
-
-            // Zoradíme podľa dátumu (najnovšie prvé)
-            combinedMatches.sort((a, b) => {
-                const dateA = new Date(a['Dátum zápasu'] || a['Dátum'] || '1900-01-01');
-                const dateB = new Date(b['Dátum zápasu'] || b['Dátum'] || '1900-01-01');
-                return dateB - dateA;
-            });
-
-            // Vytvoríme HTML pre sekciu všetkých zápasov
-            const allMatchesDiv = document.createElement('div');
-            allMatchesDiv.className = 'comparison-section';
-            allMatchesDiv.innerHTML = `<h2 class="section-title">📅 Všetky zápasy oboch hráčok (${combinedMatches.length})</h2>`;
-
-            const allMatchesList = document.createElement('div');
-            allMatchesList.className = 'direct-matches';
-
-            if (combinedMatches.length === 0) {
-                allMatchesList.innerHTML = `
-                    <p style="text-align: center; color: #666; padding: 20px;">
-                        Neboli nájdené žiadne zápasy pre tieto hráčky.
-                    </p>
-                `;
-            } else {
-                combinedMatches.forEach(match => {
-                    const h1 = match['Hráčka 1'] || match['Hrácka 1'] || '';
-                    const h2 = match['Hráčka 2'] || match['Hrácka 2'] || '';
-                    const winner = match['Víťazka'] || match['Vitazka'] || '';
-                    const score = match['Výsledok'] || match['Vysledok'] || '';
-                    const tournament = match.tournament || '';
-                    const category = match.category || '';
-                    const date = match['Dátum zápasu'] || match['Dátum'] || '';
-
-                    // Určíme, kto vyhral
-                    let winnerClass1 = '';
-                    let winnerClass2 = '';
-                    
-                    if (winner.includes(player1Surname) || winner.includes(h1.split(' ')[0])) {
-                        winnerClass1 = winner.includes(player1Surname) ? 'winner' : (h1.includes(player1Surname) ? 'winner' : 'loser');
-                        winnerClass2 = winner.includes(player2Surname) ? 'winner' : (h2.includes(player2Surname) ? 'winner' : 'loser');
-                    } else {
-                        winnerClass1 = winner.includes(h1.split(' ')[0]) ? 'winner' : 'loser';
-                        winnerClass2 = winner.includes(h2.split(' ')[0]) ? 'winner' : 'loser';
-                    }
-
-                    // Zvýrazníme naše hráčky
-                    let player1Style = '';
-                    let player2Style = '';
-                    
-                    if (h1.includes(player1Surname) || h1.includes(player2Surname)) {
-                        if (h1.includes(player1Surname)) {
-                            player1Style = 'style="background-color: rgba(102, 126, 234, 0.1); font-weight: bold;"';
-                        } else {
-                            player1Style = 'style="background-color: rgba(118, 75, 162, 0.1); font-weight: bold;"';
-                        }
-                    }
-                    
-                    if (h2.includes(player1Surname) || h2.includes(player2Surname)) {
-                        if (h2.includes(player1Surname)) {
-                            player2Style = 'style="background-color: rgba(102, 126, 234, 0.1); font-weight: bold;"';
-                        } else {
-                            player2Style = 'style="background-color: rgba(118, 75, 162, 0.1); font-weight: bold;"';
-                        }
-                    }
-
-                    const matchCard = document.createElement('div');
-                    matchCard.className = 'match-card';
-                    matchCard.innerHTML = `
-                        <div class="match-header">
-                            <span class="tournament-name">${tournament} (${category})</span>
-                            <div>
-                                ${date ? `<span style="color: #666; font-size: 12px; margin-right: 10px;">${date}</span>` : ''}
-                                <span class="score">${score}</span>
-                            </div>
-                        </div>
-                        <div class="match-result">
-                            <span class="${winnerClass1}" ${player1Style}>${h1}</span>
-                            <span style="margin: 0 10px;">vs</span>
-                            <span class="${winnerClass2}" ${player2Style}>${h2}</span>
-                        </div>
-                    `;
-                    allMatchesList.appendChild(matchCard);
-                });
-            }
-
-            allMatchesDiv.appendChild(allMatchesList);
-            
-            // Pridáme sekciu na koniec comparison results
-            document.getElementById('comparisonResults').appendChild(allMatchesDiv);
-        }
-
-        // Zobrazenie kariet hráčok
-        function displayPlayerCards() {
-            const playerCardsDiv = document.getElementById('playerCards');
-            
-            const card1 = createPlayerCard(selectedPlayer1, 'player1');
-            const card2 = createPlayerCard(selectedPlayer2, 'player2');
-            
-            playerCardsDiv.innerHTML = card1 + card2;
-        }
-
-        // Vytvorenie karty hráčky
-        function createPlayerCard(player, className) {
-            const name = player.displayName;
-            const ranking = player['Poradie v rebríčku'] || player['Poradie'] || '?';
-            const year = player['Rok narodenia'] || player['Rok'] || 2000;
-            const age = 2025 - year;
-            const club = player['reg.'] || player['Klub'] || '?';
-            const region = player['__EMPTY'] || player['Región'] || '?';
-            const totalPoints = player['Body Spolu'] || player['Body celkom'] || 0;
-            const singlesPoints = player['Body dvojhra'] || 0;
-            const singlesTournaments = player['Počet turnajov dvojhra'] || 0;
-            const doublesPoints = player['Body štvorhra'] || 0;
-            const doublesTournaments = player['Počet turnajov štvorhra'] || 0;
-            
-            const singlesEfficiency = singlesTournaments > 0 ? 
-                Math.round(singlesPoints / singlesTournaments) : 0;
-            
-            return `
-                <div class="player-card ${className}">
-                    <div class="player-name">${name}</div>
-                    <div class="player-info">
-                        <div class="info-row">
-                            <span class="info-label">Pozícia v rebríčku:</span>
-                            <span class="info-value">${ranking}. miesto</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="info-label">Vek:</span>
-                            <span class="info-value">${age} rokov (${year})</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="info-label">Klub:</span>
-                            <span class="info-value">${club}</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="info-label">Región:</span>
-                            <span class="info-value">${getRegionName(region)}</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="info-label">Body spolu:</span>
-                            <span class="info-value">${formatPoints(totalPoints)}</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="info-label">Body dvojhra:</span>
-                            <span class="info-value">${formatPoints(singlesPoints)}</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="info-label">Počet turnajov:</span>
-                            <span class="info-value">${singlesTournaments}</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="info-label">Efektivita:</span>
-                            <span class="info-value">${singlesEfficiency} bodov/turnaj</span>
-                        </div>
-                    </div>
-                </div>
-            `;
-        }
-
-        // Analýza porovnania
-        function analyzeComparison() {
-            const player1Name = selectedPlayer1.displayName;
-            const player2Name = selectedPlayer2.displayName;
-            const player1Surname = player1Name.split(' ')[0];
-            const player2Surname = player2Name.split(' ')[0];
-            
-            // Zápasy hráčok
-            const player1Matches = findPlayerMatches(player1Name, player1Surname);
-            const player2Matches = findPlayerMatches(player2Name, player2Surname);
-            
-            // Priame zápasy
-            const directMatches = findDirectMatches(player1Matches, player2Matches, player1Surname, player2Surname);
-            
-            // Spoločné súperky
-            const commonOpponents = findCommonOpponents(player1Matches, player2Matches, player1Name, player2Name);
-            
-            // Štatistiky
-            const player1Stats = calculateStats(player1Matches, player1Surname);
-            const player2Stats = calculateStats(player2Matches, player2Surname);
-            
-            return {
-                directMatches,
-                commonOpponents,
-                player1Stats,
-                player2Stats
-            };
-        }
-
-        // Nájdenie zápasov hráčky
-        function findPlayerMatches(playerName, playerSurname) {
-            return allMatches.filter(match => {
-                const h1 = match['Hráčka 1'] || match['Hrácka 1'] || '';
-                const h2 = match['Hráčka 2'] || match['Hrácka 2'] || '';
-                
-                return h1.includes(playerSurname) || h2.includes(playerSurname) ||
-                       namesMatch(h1, playerName) || namesMatch(h2, playerName);
-            });
-        }
-
-        // Porovnanie mien
-        function namesMatch(name1, name2) {
-            if (!name1 || !name2) return false;
-            
-            const norm1 = normalizePlayerName(name1);
-            const norm2 = normalizePlayerName(name2);
-            
-            if (norm1 === norm2) return true;
-            
-            const parts1 = norm1.split(/\s+/);
-            const parts2 = norm2.split(/\s+/);
-            
-            if (parts1.length >= 2 && parts2.length >= 2) {
-                const surname1 = parts1[0];
-                const surname2 = parts2[0];
-                
-                if (surname1 === surname2) {
-                    const firstName1 = parts1[1];
-                    const firstName2 = parts2[1];
-                    
-                    if (firstName1[0] === firstName2[0]) return true;
-                }
-            }
-            
-            if (norm1.includes(norm2) || norm2.includes(norm1)) return true;
-            
-            return false;
-        }
-
-        // Nájdenie priamych zápasov
-        function findDirectMatches(player1Matches, player2Matches, player1Surname, player2Surname) {
-            return allMatches.filter(match => {
-                const h1 = match['Hráčka 1'] || match['Hrácka 1'] || '';
-                const h2 = match['Hráčka 2'] || match['Hrácka 2'] || '';
-                
-                return (h1.includes(player1Surname) && h2.includes(player2Surname)) ||
-                       (h2.includes(player1Surname) && h1.includes(player2Surname));
-            });
-        }
-
-        // Nájdenie spoločných súperiek
-        function findCommonOpponents(player1Matches, player2Matches, player1Name, player2Name) {
-            const player1Opponents = new Map();
-            const player2Opponents = new Map();
-            const player1Surname = player1Name.split(' ')[0];
-            const player2Surname = player2Name.split(' ')[0];
-            
-            // Zbieranie súperiek hráčky 1
-            player1Matches.forEach(match => {
-                const h1 = match['Hráčka 1'] || match['Hrácka 1'] || '';
-                const h2 = match['Hráčka 2'] || match['Hrácka 2'] || '';
-                let opponent = '';
-                
-                if (h1.includes(player1Surname) || namesMatch(h1, player1Name)) {
-                    opponent = h2;
-                } else if (h2.includes(player1Surname) || namesMatch(h2, player1Name)) {
-                    opponent = h1;
-                }
-                
-                if (opponent && !opponent.includes(player2Surname)) {
-                    const opponentSurname = opponent.split(' ')[0];
-                    if (!player1Opponents.has(opponentSurname)) {
-                        player1Opponents.set(opponentSurname, { name: opponent, matches: [] });
-                    }
-                    player1Opponents.get(opponentSurname).matches.push(match);
-                }
-            });
-            
-            // Zbieranie súperiek hráčky 2
-            player2Matches.forEach(match => {
-                const h1 = match['Hráčka 1'] || match['Hrácka 1'] || '';
-                const h2 = match['Hráčka 2'] || match['Hrácka 2'] || '';
-                let opponent = '';
-                
-                if (h1.includes(player2Surname) || namesMatch(h1, player2Name)) {
-                    opponent = h2;
-                } else if (h2.includes(player2Surname) || namesMatch(h2, player2Name)) {
-                    opponent = h1;
-                }
-                
-                if (opponent && !opponent.includes(player1Surname)) {
-                    const opponentSurname = opponent.split(' ')[0];
-                    if (!player2Opponents.has(opponentSurname)) {
-                        player2Opponents.set(opponentSurname, { name: opponent, matches: [] });
-                    }
-                    player2Opponents.get(opponentSurname).matches.push(match);
-                }
-            });
-            
-            // Nájdenie spoločných
-            const common = [];
-            player1Opponents.forEach((data, opponentSurname) => {
-                if (player2Opponents.has(opponentSurname)) {
-                    common.push({
-                        opponent: data.name,
-                        player1Matches: data.matches,
-                        player2Matches: player2Opponents.get(opponentSurname).matches
-                    });
-                }
-            });
-            
-            return common;
-        }
-
-        // Výpočet štatistík
-        function calculateStats(matches, playerSurname) {
-            const stats = {
-                totalMatches: matches.length,
-                wins: 0,
-                losses: 0,
-                winRate: 0,
-                byCategory: {}
-            };
-            
-            matches.forEach(match => {
-                const winner = match['Víťazka'] || match['Vitazka'] || '';
-                const h1 = match['Hráčka 1'] || match['Hrácka 1'] || '';
-                const h2 = match['Hráčka 2'] || match['Hrácka 2'] || '';
-                
-                let isWinner = false;
-                
-                if (winner.includes(playerSurname)) {
-                    isWinner = true;
-                } else if (h1.includes(playerSurname) && winner.includes(h1.split(' ')[0])) {
-                    isWinner = true;
-                } else if (h2.includes(playerSurname) && winner.includes(h2.split(' ')[0])) {
-                    isWinner = true;
-                }
-                
-                if (isWinner) {
-                    stats.wins++;
-                } else {
-                    stats.losses++;
-                }
-                
-                // Štatistiky podľa kategórií
-                const category = match.category || 'Neznáma';
-                if (!stats.byCategory[category]) {
-                    stats.byCategory[category] = { wins: 0, losses: 0, total: 0 };
-                }
-                
-                stats.byCategory[category].total++;
-                if (isWinner) {
-                    stats.byCategory[category].wins++;
-                } else {
-                    stats.byCategory[category].losses++;
-                }
-            });
-            
-            stats.winRate = stats.totalMatches > 0 ? 
-                Math.round((stats.wins / stats.totalMatches) * 100) : 0;
-            
-            return stats;
-        }
-
-        // Zobrazenie výsledkov porovnania
-        function displayComparisonResults(results) {
-            const comparisonDiv = document.getElementById('comparisonResults');
-            let html = '';
-            
-            // Priame zápasy
-            if (results.directMatches.length > 0) {
-                html += `
-                    <div class="comparison-section">
-                        <h2 class="section-title">🎾 Priame zápasy</h2>
-                        <div class="direct-matches">
-                            ${results.directMatches.map(match => createMatchCard(match)).join('')}
-                        </div>
-                    </div>
-                `;
-            } else {
-                html += `
-                    <div class="comparison-section">
-                        <h2 class="section-title">🎾 Priame zápasy</h2>
-                        <p style="text-align: center; color: #666; padding: 20px;">
-                            Tieto hráčky sa zatiaľ nestretli v priamom súboji.
-                        </p>
-                    </div>
-                `;
-            }
-            
-            // Štatistiky
-            html += `
-                <div class="comparison-section">
-                    <h2 class="section-title">📊 Porovnanie štatistík</h2>
-                    <div class="stats-comparison">
-                        <div class="stat-column player1">
-                            <h3>${selectedPlayer1.displayName}</h3>
-                            <div class="stat-item">
-                                <div class="stat-value">${results.player1Stats.totalMatches}</div>
-                                <div class="stat-label">Počet zápasov</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-value">${results.player1Stats.wins}-${results.player1Stats.losses}</div>
-                                <div class="stat-label">Výhry - Prehry</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-value">${results.player1Stats.winRate}%</div>
-                                <div class="stat-label">Úspešnosť</div>
-                            </div>
-                        </div>
-                        
-                        <div class="vs-stat">VS</div>
-                        
-                        <div class="stat-column player2">
-                            <h3>${selectedPlayer2.displayName}</h3>
-                            <div class="stat-item">
-                                <div class="stat-value">${results.player2Stats.totalMatches}</div>
-                                <div class="stat-label">Počet zápasov</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-value">${results.player2Stats.wins}-${results.player2Stats.losses}</div>
-                                <div class="stat-label">Výhry - Prehry</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-value">${results.player2Stats.winRate}%</div>
-                                <div class="stat-label">Úspešnosť</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            `;
-            
-            // Spoločné súperky
-            if (results.commonOpponents.length > 0) {
-                html += `
-                    <div class="comparison-section">
-                        <h2 class="section-title">🤝 Spoločné súperky (${results.commonOpponents.length})</h2>
-                        <div class="common-opponents">
-                            ${results.commonOpponents.slice(0, 10).map(opp => createCommonOpponentRow(opp)).join('')}
-                        </div>
-                        ${results.commonOpponents.length > 10 ? 
-                            `<p style="text-align: center; color: #666; margin-top: 10px;">
-                                ... a ďalších ${results.commonOpponents.length - 10} spoločných súperiek
-                            </p>` : ''
-                        }
-                    </div>
-                `;
-            }
-            
-            // Vekový kontext
-            const ageDiff = (2025 - selectedPlayer1['Rok narodenia']) - (2025 - selectedPlayer2['Rok narodenia']);
-            if (ageDiff !== 0) {
-                html += `
-                    <div class="comparison-section">
-                        <h2 class="section-title">👶 Vekový kontext</h2>
-                        <div class="age-context">
-                            <p style="font-size: 16px; line-height: 1.6;">
-                                ${selectedPlayer1.displayName} je o <strong>${Math.abs(ageDiff)} 
-                                ${Math.abs(ageDiff) === 1 ? 'rok' : 'roky'}</strong> 
-                                ${ageDiff > 0 ? 'starší' : 'mladší'} ako ${selectedPlayer2.displayName}.
-                                ${ageDiff > 0 ? 
-                                    'To znamená viac skúseností a fyzickú výhodu, čo je v dorasteneckom tenise významný faktor.' :
-                                    'V tomto veku je to významná nevýhoda, ale zároveň ukazuje väčší potenciál do budúcnosti.'
-                                }
-                            </p>
-                        </div>
-                    </div>
-                `;
-            }
-            
-            comparisonDiv.innerHTML = html;
-        }
-
-        // Vytvorenie karty zápasu
-        function createMatchCard(match) {
-            const player1Surname = selectedPlayer1.displayName.split(' ')[0];
-            const player2Surname = selectedPlayer2.displayName.split(' ')[0];
-            const winner = match['Víťazka'] || match['Vitazka'] || '';
-            
-            let winner1 = false;
-            let winner2 = false;
-            
-            if (winner.includes(player1Surname)) {
-                winner1 = true;
-            } else if (winner.includes(player2Surname)) {
-                winner2 = true;
-            }
-            
-            return `
-                <div class="match-card">
-                    <div class="match-header">
-                        <span class="tournament-name">${match.tournament} (${match.category})</span>
-                        <span class="score">${match['Výsledok'] || match['Vysledok'] || ''}</span>
-                    </div>
-                    <div class="match-result">
-                        <span class="${winner1 ? 'winner' : 'loser'}">${match['Hráčka 1'] || match['Hrácka 1']}</span>
-                        <span style="margin: 0 10px;">vs</span>
-                        <span class="${winner2 ? 'winner' : 'loser'}">${match['Hráčka 2'] || match['Hrácka 2']}</span>
-                    </div>
-                </div>
-            `;
-        }
-
-        // Vytvorenie riadku spoločnej súperky
-        function createCommonOpponentRow(data) {
-            const player1Name = selectedPlayer1.displayName;
-            const player2Name = selectedPlayer2.displayName;
-            const player1Surname = player1Name.split(' ')[0];
-            const player2Surname = player2Name.split(' ')[0];
-            
-            // Výsledky hráčky 1
-            let player1Wins = 0, player1Losses = 0;
-            data.player1Matches.forEach(match => {
-                const winner = match['Víťazka'] || match['Vitazka'] || '';
-                if (winner.includes(player1Surname)) {
-                    player1Wins++;
-                } else {
-                    player1Losses++;
-                }
-            });
-            
-            // Výsledky hráčky 2
-            let player2Wins = 0, player2Losses = 0;
-            data.player2Matches.forEach(match => {
-                const winner = match['Víťazka'] || match['Vitazka'] || '';
-                if (winner.includes(player2Surname)) {
-                    player2Wins++;
-                } else {
-                    player2Losses++;
-                }
-            });
-            
-            return `
-                <div class="opponent-row">
-                    <div class="opponent-score">
-                        <span class="${player1Wins > player1Losses ? 'win-loss' : 'win-loss loss'}">
-                            ${player1Wins}-${player1Losses}
-                        </span>
-                    </div>
-                    <div style="text-align: right; color: #667eea; font-weight: 600;">
-                        ${player1Name.split(' ')[1] || player1Name}
-                    </div>
-                    <div class="opponent-name">
-                        vs ${data.opponent}
-                    </div>
-                    <div style="text-align: left; color: #764ba2; font-weight: 600;">
-                        ${player2Name.split(' ')[1] || player2Name}
-                    </div>
-                    <div class="opponent-score">
-                        <span class="${player2Wins > player2Losses ? 'win-loss' : 'win-loss loss'}">
-                            ${player2Wins}-${player2Losses}
-                        </span>
-                    </div>
-                </div>
-            `;
-        }
-
-        // Helper funkcie
-        function getRegionName(code) {
-            const regions = {
-                'B': 'Bratislava',
-                'Z': 'Západ',
-                'S': 'Stred',
-                'V': 'Východ'
-            };
-            return regions[code] || code;
-        }
-
-        function formatPoints(points) {
-            if (typeof points === 'string' && points.includes('ITF')) {
-                return points;
-            }
-            return points || 0;
-        }
-
-        function findCategory(sheetName, categoryMap) {
-            if (categoryMap[sheetName]) return categoryMap[sheetName];
-            
-            const normalizedSheet = sheetName.toLowerCase().replace(/\s+/g, '');
-            
-            for (const [tournamentName, category] of Object.entries(categoryMap)) {
-                const normalizedTournament = tournamentName.toLowerCase().replace(/\s+/g, '');
-                if (normalizedSheet.includes(normalizedTournament) || 
-                    normalizedTournament.includes(normalizedSheet)) {
-                    return category;
-                }
-            }
-            
-            if (sheetName.toLowerCase().includes('msr')) return 'MSR';
-            if (sheetName.toLowerCase().includes('mr')) return 'MR';
-            
-            return 'Neznáma';
-        }
-
-        function showError(message) {
-            const errorDiv = document.getElementById('errorMessage');
-            errorDiv.textContent = message;
-            errorDiv.style.display = 'block';
-            setTimeout(() => {
-                errorDiv.style.display = 'none';
-            }, 5000);
-        }
-
-        // Vymazanie uložených dát a reset aplikácie
-        function clearStoredDataAndReset() {
-            if (confirm('Naozaj chcete vymazať všetky uložené dáta? Budete musieť znova nahrať Excel súbor.')) {
-                clearStoredData();
-                
-                // Reset premenných
-                allPlayers = [];
-                allMatches = [];
-                tournaments = [];
-                selectedPlayer1 = null;
-                selectedPlayer2 = null;
-                dataLoaded = false;
-                
-                // Reset UI
-                document.getElementById('fileStatus').innerHTML = '';
-                document.getElementById('uploadSection').classList.remove('has-data');
-                document.getElementById('selectionSection').style.display = 'none';
-                document.getElementById('resultsSection').style.display = 'none';
-                document.getElementById('player1Input').value = '';
-                document.getElementById('player2Input').value = '';
-                document.getElementById('compareButton').disabled = true;
-                document.getElementById('clearDataButton').style.display = 'none';
-                
-                debugLog('Aplikácia resetovaná');
-            }
-        }
-        
-        // Aktualizuj viditeľnosť tlačidla na vymazanie dát
-        function updateClearButtonVisibility() {
-            const clearButton = document.getElementById('clearDataButton');
-            if (clearButton) {
-                clearButton.style.display = dataLoaded ? 'inline-block' : 'none';
-            }
-        }
-    </script>
+/* ------- ovládanie ------- */
+function refresh(){
+  $('#plist').innerHTML=playersInCat().map(p=>`<option value="${esc(label(p))}">`).join('');
+  renderCompare();renderRanking();renderTournaments();
+}
+$('#kat').onchange=e=>{S.kat=e.target.value;store.set('kat',S.kat);$('#in1').value='';$('#in2').value='';refresh()};
+$('#season').onchange=e=>{S.season=+e.target.value;refresh()};
+$('#in1').oninput=$('#in2').oninput=()=>renderCompare();
+$('#rk-filter').oninput=renderRanking;
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+function showTab(t){S.tab=t;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.tab===t));
+  ['compare','ranking','tournaments'].forEach(k=>$('#tab-'+k).classList.toggle('hidden',k!==t))}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pick]');if(!a)return;e.preventDefault();
+  const p=D.players[a.dataset.pick];const v=label({id:+a.dataset.pick,...p});
+  if(!findPlayer($('#in1').value)) $('#in1').value=v; else $('#in2').value=v; showTab('compare');renderCompare();window.scrollTo(0,0)});
+load();
+</script>
 </body>
 </html>

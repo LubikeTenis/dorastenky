@@ -8,6 +8,7 @@ Výstup (priečinok data/):
   matches.json       – všetky zápasy dvojhry (bez BYE)
   players.json       – hráčky podľa id z etenisu (meno, ročník, klub, región)
   rankings.json      – týždenné snímky predbežného rebríčka (história)
+  upcoming.json      – nadchádzajúce turnaje: prihlásené hráčky, žreb a časy zápasov
   meta.json          – čas poslednej aktualizácie a súhrn zmien
 """
 from __future__ import annotations
@@ -56,18 +57,21 @@ class Etenis:
         base = dict(nav="vysledky", nav1="vysledky", send="1", filtr_sezona=season,
                     filtr_vek_kat=kat, filtr_kraj="", filtr_trida="", filtr_obdobi="",
                     filtr_den_zacatek="", filtr_mes_zacatek="", filtr_rok_zacatek="")
+        return self._paged(base, parse_tournament_list)
+
+    def _paged(self, base: dict, parser) -> list[dict]:
+        """Stránkovanie etenisu: požiada o 100 riadkov na stranu, ale funguje aj s predvolenými 15 –
+        ďalšia strana začína za posledným načítaným riadkom, až kým neprídu žiadne nové."""
         html = self.post({**base, "send_step": "100", "from": "0"})
-        out, seen, start = [], set(), 0
-        while True:
-            rows = parse_tournament_list(html)
-            new = [r for r in rows if r["id"] not in seen]
+        out, seen = [], set()
+        for _ in range(200):
+            new = [r for r in parser(html) if r["id"] not in seen]
             if not new:
                 break
             for r in new:
                 seen.add(r["id"])
                 out.append(r)
-            start += 100
-            html = self.get(**{**base, "from": start})
+            html = self.get(**{**base, "send": "1", "from": len(out)})
         return out
 
     # -- pavúk: všetky kolá
@@ -84,24 +88,25 @@ class Etenis:
         info["draw_size"] = blocks[0] if blocks else None
         return info, matches
 
+    # -- termínová listina a detail nadchádzajúceho turnaja
+    def terminovka(self, kat: int) -> list[dict]:
+        return self._paged(dict(nav="terminovka", nav1="oficialni", send="1", filtr_vek_kat=kat,
+                                filtr_kraj="", filtr_trida="", filtr_obdobi=""), parse_terminovka)
+
+    def upcoming_detail(self, tid: int, kat: int) -> dict:
+        html = self.get(nav="terminovka", nav1="oficialni_detail", id_terminovka=tid,
+                        filtr_vek_kat=kat)
+        kind, entries = parse_entries(html)
+        info = parse_tournament_header(html)
+        return {**info, "entries_kind": kind, "entries": entries,
+                "draw": parse_scheduled_draw(html)}
+
     # -- predbežný rebríček (dvojhra)
     def ranking(self, season: int, kat: int) -> list[dict]:
         base = dict(nav="zebricky", nav1="neoficialni", filtr_id_klub="", filtr_kraj="",
                     filtr_fulltext="", filtr_poradi="2", filtr_sezona=season,
                     filtr_vek_kat=kat, filtr_redukce="2", old_VK="")
-        html = self.post({**base, "send_step": "100"})
-        out, seen, start = [], set(), 0
-        while True:
-            rows = parse_ranking(html)
-            new = [r for r in rows if r["id"] not in seen]
-            if not new:
-                break
-            for r in new:
-                seen.add(r["id"])
-                out.append(r)
-            start += 100
-            html = self.get(**{**base, "send": "1", "from": start})
-        return out
+        return self._paged(base, parse_ranking)
 
 
 # --------------------------------------------------------------------------- parsery
@@ -260,6 +265,89 @@ def parse_ranking(html: str) -> list[dict]:
     return out
 
 
+UPCOMING_STATUSES = ("akceptácia", "vyžrebované", "hrá sa", "detail")
+
+
+def parse_terminovka(html: str) -> list[dict]:
+    """Termínová listina: turnaje sezóny so stavom (detail / akceptácia / vyžrebované / hrá sa / výsledok / zrušené)."""
+    soup = BeautifulSoup(html, "html.parser")
+    out = []
+    for tr in soup.find_all("tr"):
+        a = tr.find("a", href=re.compile(r"nav1=oficialni_detail.*id_terminovka=\d+"))
+        tds = tr.find_all("td", recursive=False)
+        if not a or len(tds) < 7:
+            continue
+        out.append({
+            "id": int(re.search(r"id_terminovka=(\d+)", a["href"]).group(1)),
+            "start": _date(_txt(tds[0])), "end": _date(_txt(tds[1])),
+            "category": _txt(tds[2]), "class": _txt(tds[3]),
+            "organizer": _txt(tds[4]), "region": _txt(tds[5]),
+            "status": _txt(tds[-1]).lower(),
+        })
+    return out
+
+
+def _table_after(soup, pattern: str):
+    """Tabuľka, ktorej prvý riadok (nadpis sekcie) zodpovedá vzoru, napr. „Hlavná súťaž“."""
+    for strong in soup.find_all("strong", string=re.compile(pattern)):
+        table = strong.find_parent("table")
+        if table:
+            return table
+    return None
+
+
+def parse_entries(html: str) -> tuple[str | None, list[dict]]:
+    """Zoznam hráčok turnaja: po akceptácii „Hlavná súťaž“, pred ňou „Prihlásení hráči v termíne“."""
+    soup = BeautifulSoup(html, "html.parser")
+    for kind, pattern in (("akceptácia", r"Hlavná súťaž"), ("prihlášky", r"Prihlásení hráči v termíne")):
+        table = _table_after(soup, pattern)
+        if not table:
+            continue
+        head = table.find("tr", class_="show-nadpis")
+        cols = [_txt(td).lower() for td in head.find_all("td")] if head else []
+        idx = lambda name: cols.index(name) if name in cols else None  # noqa: E731
+        out = []
+        for tr in table.find_all("tr"):
+            a = tr.find("a", href=re.compile(r"id_hrac=\d+"))
+            if not a:
+                continue
+            tds = tr.find_all("td", recursive=False)
+            cell = lambda name: _txt(tds[idx(name)]) if idx(name) is not None and idx(name) < len(tds) else ""  # noqa: E731
+            sr = cell("sr")
+            out.append({"id": _player_id(a), "name": _txt(a), "year": cell("rok nar."),
+                        "club": cell("klub"), "sr": int(sr) if sr.isdigit() else None,
+                        "wc": bool(cell("wc"))})
+        return kind, out
+    return None, []
+
+
+def parse_scheduled_draw(html: str) -> dict | None:
+    """Vyžrebovaný pavúk z detailu turnaja: pozície 1. kola a plánované časy zápasov."""
+    soup = BeautifulSoup(html, "html.parser")
+    table = soup.find("table", class_="pavouk-table")
+    if not table:
+        return None
+    slots, times = [], []
+    for tr in table.find_all("tr"):
+        pos = tr.find("td", class_="pavouk-poradi")
+        res = tr.find("td", class_="pavouk-right-vysledek")
+        if pos:
+            name_td = tr.find("td", class_="pavouk-left-jmeno")
+            a = name_td.find("a") if name_td else None
+            name = _txt(a) if a else _txt(name_td)
+            seed = re.sub(r"[()\s\xa0]", "", _txt(tr.find("td", class_="pavouk-nasazeni"))) or None
+            pid = _player_id(a)
+            slots.append({"id": None if is_placeholder(name) else pid,
+                          "name": "BYE" if name.upper() == "BYE" else name, "seed": seed})
+        elif res:
+            t = re.search(r"(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})\s+(\d{1,2}:\d{2})", _txt(res))
+            times.append(f"{t.group(3)}-{int(t.group(2)):02d}-{int(t.group(1)):02d} {t.group(4)}" if t else None)
+    size = 1
+    while size < len(slots):
+        size *= 2
+    return {"size": size, "slots": slots, "times": times}
+
+
 # --------------------------------------------------------------------------- úložisko
 def load(name: str, default):
     p = DATA_DIR / name
@@ -271,7 +359,7 @@ def save(name: str, obj) -> None:
     (DATA_DIR / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1), "utf-8")
 
 
-def run(seasons: list[int], refresh_days: int) -> None:
+def run(seasons: list[int], refresh_days: int, days_ahead: int = 28) -> None:
     et = Etenis()
     tournaments = {t["key"]: t for t in load("tournaments.json", [])}
     matches = {m["key"]: m for m in load("matches.json", [])}
@@ -310,9 +398,13 @@ def run(seasons: list[int], refresh_days: int) -> None:
                 }
                 if not old:
                     summary["new_tournaments"].append(f"{tournaments[key].get('name', t['organizer'])} ({kat_name})")
-                for i, m in enumerate(ms):
-                    mkey = f"{key}-{m['round']}-{i}"
-                    if mkey not in matches:
+                # turnaj sa načítal celý znova – staré zápasy z neho zahodíme (prebiehajúce turnaje)
+                before = {k for k, m in matches.items() if m["tournament"] == key}
+                for k in before:
+                    del matches[k]
+                for m in ms:
+                    mkey = f"{key}-{m['round']}-{m['p1']['id']}-{m['p2']['id']}"
+                    if mkey not in before:
                         summary["new_matches"] += 1
                     matches[mkey] = {
                         "key": mkey, "tournament": key, "kat": kat_name, "season": season,
@@ -333,10 +425,44 @@ def run(seasons: list[int], refresh_days: int) -> None:
                         players[r["id"]]["categories"].append(kat_name)
             hist = rankings.setdefault(f"{kat_name}-{season}", [])
             compact = [[r["rank"], r["id"], r["points"], r["events"], r["intl"]] for r in rows]
-            if not hist or hist[-1]["rows"] != compact:
-                hist.append({"date": today.isoformat(), "rows": compact})
+            # robot beží denne, ale históriu držíme po týždňoch: novšia snímka v tom istom
+            # týždni prepíše poslednú, nová sa pridá až po 7 dňoch
+            snap = {"date": today.isoformat(), "rows": compact}
+            if hist and hist[-1]["rows"] == compact:
+                pass
+            elif len(hist) >= 2 and (today - dt.date.fromisoformat(hist[-2]["date"])).days < 7:
+                hist[-1] = snap
+            else:
+                hist.append(snap)
             print(f"   rebríček: {len(rows)} hráčok")
 
+    # nadchádzajúce a prebiehajúce turnaje (prihlášky, akceptácia, žreb s časmi)
+    upcoming = []
+    for kat, kat_name in CATEGORIES.items():
+        for t in et.terminovka(kat):
+            if t["status"] not in UPCOMING_STATUSES or not t["start"] or not t["end"]:
+                continue
+            start, end = dt.date.fromisoformat(t["start"]), dt.date.fromisoformat(t["end"])
+            if end < today or (start - today).days > days_ahead:
+                continue
+            d = et.upcoming_detail(t["id"], kat)
+            for e in d["entries"]:
+                if e["id"] and not is_placeholder(e["name"]):
+                    p = players.setdefault(e["id"], {"name": e["name"], "categories": []})
+                    p.setdefault("year", e["year"][-2:] if e["year"] else None)
+                    p.setdefault("club", e["club"])
+                    if kat_name not in p["categories"]:
+                        p["categories"].append(kat_name)
+            key = f"{t['id']}-{kat}"
+            upcoming.append({
+                **t, **{k: v for k, v in d.items() if v not in (None, "", [])},
+                "entries": d["entries"], "key": key, "kat": kat_name,
+                "url": f"{BASE}?nav=terminovka&nav1=oficialni_detail&id_terminovka={t['id']}&filtr_vek_kat={kat}",
+            })
+            drawn = "žreb" if d["draw"] else (d["entries_kind"] or "bez prihlášok")
+            print(f"   ⇢ {t['start']} {kat_name} {t['class']} {t['organizer']}: {len(d['entries'])} hráčok, {drawn}")
+
+    save("upcoming.json", sorted(upcoming, key=lambda t: (t["start"], t["key"])))
     save("tournaments.json", sorted(tournaments.values(), key=lambda t: (t["start"] or "", t["key"])))
     save("matches.json", sorted(matches.values(), key=lambda m: (m["date"] or "", m["key"])))
     save("players.json", {str(k): v for k, v in sorted(players.items())})
@@ -357,5 +483,7 @@ if __name__ == "__main__":
     ap.add_argument("--season", type=int, nargs="*", help="sezóny, napr. 2026 2027 (predvolene aktuálna)")
     ap.add_argument("--refresh-days", type=int, default=14,
                     help="koľko dní po skončení sa turnaj ešte znova kontroluje (default 14)")
+    ap.add_argument("--days-ahead", type=int, default=28,
+                    help="koľko dní dopredu sledovať nadchádzajúce turnaje (default 28)")
     a = ap.parse_args()
-    run(a.season or [default_season()], a.refresh_days)
+    run(a.season or [default_season()], a.refresh_days, a.days_ahead)

@@ -56,6 +56,58 @@ def test_tournament_list():
                      "organizer": "MŠK Poprad-Tatry", "region": "V"}]
 
 
+def test_scheduled_draw_and_acceptance():
+    html = (FIX / "detail_drawn.html").read_text("utf-8")
+    d = etenis.parse_scheduled_draw(html)
+    assert d["size"] == 4
+    assert [s["id"] for s in d["slots"]] == [16144, None, 14657, 17919]
+    assert d["slots"][0]["seed"] == "1" and d["slots"][1]["name"] == "BYE"
+    assert d["times"] == ["2026-12-12 10:15", "2026-12-12 09:00"]
+    kind, entries = etenis.parse_entries(html)
+    assert kind == "akceptácia"
+    assert [(e["id"], e["sr"], e["year"]) for e in entries] == [(16144, 47, "2011"), (14657, 176, "2009")]
+    info = etenis.parse_tournament_header(html)
+    assert info["class"] == "Halové regionálne majstrovstvá" and info["start"] == "2026-12-12"
+
+
+def test_entries_before_acceptance():
+    kind, entries = etenis.parse_entries((FIX / "detail_entries.html").read_text("utf-8"))
+    assert kind == "prihlášky"
+    assert entries[0] == {"id": 14657, "name": "Banová Kristina", "year": "2009",
+                          "club": "TK Kysucké Nové Mesto", "sr": 154, "wc": False}
+    assert entries[1]["sr"] is None
+    assert etenis.parse_scheduled_draw((FIX / "detail_entries.html").read_text("utf-8")) is None
+
+
+def test_terminovka():
+    html = """<table><tr><td>19.12.2026</td><td>22.12.2026</td><td>dorastenky</td><td>HMR</td>
+    <td>Lieskovský TK-LTC</td><td>S</td><td><a href="index.php?nav=terminovka&amp;nav1=oficialni_detail&amp;id_terminovka=11289&amp;filtr_vek_kat=10">akceptácia</a></td></tr></table>"""
+    assert etenis.parse_terminovka(html) == [{"id": 11289, "start": "2026-12-19", "end": "2026-12-22",
+        "category": "dorastenky", "class": "HMR", "organizer": "Lieskovský TK-LTC", "region": "S",
+        "status": "akceptácia"}]
+
+
+def test_paging_with_default_page_size():
+    """Etenis v novej relácii vráti len 15 riadkov – robot musí stránkovať po načítaných riadkoch."""
+    rows = [{"id": i} for i in range(70)]
+
+    class Fake(etenis.Etenis):
+        def __init__(self):
+            self.calls = []
+
+        def post(self, data):
+            return 0
+
+        def get(self, **params):
+            self.calls.append(params["from"])
+            return params["from"]
+
+    et = Fake()
+    out = et._paged({}, lambda start: rows[start:start + 15])
+    assert [r["id"] for r in out] == list(range(70))
+    assert et.calls == [15, 30, 45, 60, 70]
+
+
 def test_placeholders():
     assert etenis.is_placeholder("BYE")
     assert etenis.is_placeholder("odhlásený 1 po vyžrebovaní")

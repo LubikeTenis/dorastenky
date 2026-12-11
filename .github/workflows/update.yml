@@ -1,0 +1,56 @@
+name: Aktualizácia výsledkov z etenisu
+
+on:
+  schedule:
+    # každý pondelok o 6:17 UTC (7:17 v zime / 8:17 v lete na Slovensku)
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      seasons:
+        description: "Sezóny oddelené medzerou (prázdne = aktuálna), napr. 2026 2027"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etenis-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Inštalácia
+        run: pip install -r scraper/requirements.txt
+
+      - name: Testy parsera
+        run: python -m pytest -q scraper/tests
+
+      - name: Stiahnutie turnajov a rebríčka
+        run: |
+          if [ -n "${{ github.event.inputs.seasons }}" ]; then
+            python scraper/etenis.py --season ${{ github.event.inputs.seasons }}
+          else
+            python scraper/etenis.py
+          fi
+
+      - name: Uloženie dát
+        run: |
+          git config user.name "etenis-robot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Žiadne zmeny."
+          else
+            git commit -m "Aktualizácia výsledkov $(date +%Y-%m-%d)"
+            git push
+          fi

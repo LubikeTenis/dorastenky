@@ -3,7 +3,7 @@ name: Aktualizácia výsledkov z etenisu
 on:
   schedule:
     # každý pondelok o 6:17 UTC (7:17 v zime / 8:17 v lete na Slovensku)
-    - cron: "17 6 * * 1"
+    - cron: "17 11 * * *"
   workflow_dispatch:
     inputs:
       seasons:

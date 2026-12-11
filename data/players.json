@@ -33,7 +33,9 @@
   "name": "Jánošíková Jana",
   "categories": [
    "ženy"
-  ]
+  ],
+  "year": "97",
+  "club": "JH Tenis Akadémia Bratislava"
  },
  "6026": {
   "name": "Hrunčáková Viktória",
@@ -301,7 +303,8 @@
  "11564": {
   "name": "Šupová Kali",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ],
   "year": "09",
   "club": "ŠK HSC Piešťany",
@@ -337,7 +340,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "08",
+  "club": "TK Žilina"
  },
  "11825": {
   "name": "Weiss Ema",
@@ -350,6 +355,18 @@
   "name": "Burašová Eva Charlotte",
   "categories": [
    "ženy"
+  ]
+ },
+ "11939": {
+  "name": "Klieštencová Klára",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "11964": {
+  "name": "Sevald Nikol",
+  "categories": [
+   "dorastenky"
   ]
  },
  "11986": {
@@ -400,7 +417,8 @@
  "12236": {
   "name": "Pindúrová Vivien",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "12251": {
@@ -426,7 +444,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "08",
+  "club": "TA Prešov"
  },
  "12417": {
   "name": "Kováčová Emília",
@@ -440,12 +460,15 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "08",
+  "club": "TK Slovan Bratislava"
  },
  "12487": {
   "name": "Pecníková Jana",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "12544": {
@@ -478,7 +501,9 @@
   "name": "Tužinská Nela",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "10",
+  "club": "Lieskovský TK-LTC"
  },
  "12859": {
   "name": "Jakubcová Katarína",
@@ -510,13 +535,21 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "09",
+  "club": "Detvianska TA"
  },
  "12946": {
   "name": "Košútová Lara",
   "categories": [
    "dorastenky",
    "ženy"
+  ]
+ },
+ "12961": {
+  "name": "Hrustičová Anett",
+  "categories": [
+   "dorastenky"
   ]
  },
  "12981": {
@@ -544,13 +577,15 @@
  "13042": {
   "name": "Vargová Nina",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "13084": {
   "name": "Suchanová Tereza",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "13087": {
@@ -558,12 +593,20 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "09",
+  "club": "Lieskovský TK-LTC"
  },
  "13091": {
   "name": "Fedorová Nikola",
   "categories": [
    "ženy"
+  ]
+ },
+ "13108": {
+  "name": "Orinčáková Ester",
+  "categories": [
+   "dorastenky"
   ]
  },
  "13118": {
@@ -640,17 +683,26 @@
    "ženy"
   ]
  },
+ "13525": {
+  "name": "Ifailova Oleksandra",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "13528": {
   "name": "Sedláková Sofia",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "09",
+  "club": "TK Sereď"
  },
  "13562": {
   "name": "Zathurecká Zoja",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "13581": {
@@ -673,10 +725,18 @@
   "name": "Novotná Simona",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "10",
+  "club": "TK Žilina"
  },
  "13616": {
   "name": "Čaplovičová Nina",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "13630": {
+  "name": "Sorokačová Sofia",
   "categories": [
    "dorastenky"
   ]
@@ -689,6 +749,12 @@
   "year": "09",
   "club": "Tenis team Nové Zámky",
   "region": "Z"
+ },
+ "13643": {
+  "name": "Drengubiaková Adela",
+  "categories": [
+   "dorastenky"
+  ]
  },
  "13731": {
   "name": "Pauková Sofia",
@@ -708,6 +774,12 @@
   "categories": [
    "dorastenky",
    "ženy"
+  ]
+ },
+ "13764": {
+  "name": "Kamenská Simona",
+  "categories": [
+   "dorastenky"
   ]
  },
  "13833": {
@@ -748,7 +820,8 @@
  "13970": {
   "name": "Adamcová Petra",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "13973": {
@@ -756,14 +829,18 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "11",
+  "club": "TK Slávia UPJŠ Košice"
  },
  "13988": {
   "name": "Vallová Karin",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "08",
+  "club": "TK Slávia STU Bratislava"
  },
  "13996": {
   "name": "Gabrielová Ema",
@@ -785,7 +862,9 @@
   "name": "Benderová Ela",
   "categories": [
    "ženy"
-  ]
+  ],
+  "year": "07",
+  "club": "TK Akademik Košice"
  },
  "14013": {
   "name": "Cimmermannová Natália",
@@ -843,24 +922,42 @@
   "club": "ŠK HSC Piešťany",
   "region": "Z"
  },
+ "14157": {
+  "name": "Hlavajová Tamara",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "14161": {
   "name": "Forgáčová Nela",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "11",
+  "club": "Tenis team Nové Zámky"
  },
  "14198": {
   "name": "Hlucháňová Nela",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "10",
+  "club": "TK Petržalka"
  },
  "14232": {
   "name": "Rešovská Daniela",
   "categories": [
    "dorastenky",
    "ženy"
+  ],
+  "year": "10",
+  "club": "TK Kysucké Nové Mesto"
+ },
+ "14236": {
+  "name": "Šviríková Rebeka",
+  "categories": [
+   "dorastenky"
   ]
  },
  "14244": {
@@ -872,6 +969,12 @@
   "year": "11",
   "club": "TC EMPIRE Trnava",
   "region": "Z"
+ },
+ "14246": {
+  "name": "Geršlová Mia",
+  "categories": [
+   "dorastenky"
+  ]
  },
  "14247": {
   "name": "Lenártová Lara",
@@ -888,14 +991,18 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "11",
+  "club": "TK Slovan Bratislava"
  },
  "14267": {
   "name": "Szőllősy Ella",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "11",
+  "club": "Tenis team Nové Zámky"
  },
  "14272": {
   "name": "Mihalovičová Sofia",
@@ -920,7 +1027,8 @@
  "14296": {
   "name": "Michalcová Klaudia",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "14327": {
@@ -943,12 +1051,26 @@
    "dorastenky"
   ]
  },
+ "14347": {
+  "name": "Grešová Nina",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "14353": {
+  "name": "Klimentová Lucia",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "14359": {
   "name": "Stanková Sophia Laura",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "11",
+  "club": "TK Mladosť Košice"
  },
  "14371": {
   "name": "Tóthová Lenka",
@@ -960,13 +1082,15 @@
  "14380": {
   "name": "Palenčíková Petra",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "14431": {
   "name": "Markošová Tereza",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "14433": {
@@ -996,7 +1120,9 @@
   "name": "Tomášová Lea Olívia",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "Profitennis Academy Prešov"
  },
  "14505": {
   "name": "Štefanovičová Nela",
@@ -1041,8 +1167,11 @@
  "14581": {
   "name": "Filová Michaela",
   "categories": [
-   "dorastenky"
-  ]
+   "dorastenky",
+   "ženy"
+  ],
+  "year": "12",
+  "club": "TK Slovan Bratislava"
  },
  "14584": {
   "name": "Neštická Viktória",
@@ -1078,7 +1207,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "09",
+  "club": "TK Kysucké Nové Mesto"
  },
  "14679": {
   "name": "Blaškovičová Maruschka",
@@ -1123,7 +1254,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "11",
+  "club": "Lieskovský TK-LTC"
  },
  "14794": {
   "name": "Masaryková Simona",
@@ -1150,12 +1283,20 @@
    "dorastenky"
   ]
  },
+ "14826": {
+  "name": "Paučeková Natália",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "14855": {
   "name": "Grigeľová Emma",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "10",
+  "club": "1. TC Humenné"
  },
  "14870": {
   "name": "Kissová Ema",
@@ -1169,10 +1310,24 @@
   "categories": [
    "dorastenky",
    "ženy"
+  ],
+  "year": "09",
+  "club": "TK DRANaM Košice"
+ },
+ "14908": {
+  "name": "Röthlingová Timea",
+  "categories": [
+   "dorastenky"
   ]
  },
  "14910": {
   "name": "Böhmová Emma",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "14939": {
+  "name": "Molnárová Nela",
   "categories": [
    "dorastenky"
   ]
@@ -1182,7 +1337,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "10",
+  "club": "TK Spartak Komárno"
  },
  "15072": {
   "name": "Capandová Alexandra",
@@ -1196,20 +1353,26 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "09",
+  "club": "TK Slávia STU Bratislava"
  },
  "15083": {
   "name": "Zemanová Natália",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "10",
+  "club": "ŠK HSC Piešťany"
  },
  "15084": {
   "name": "Tarasovičová Tamara",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "ŠK HSC Piešťany"
  },
  "15107": {
   "name": "Brestovičová Daniela",
@@ -1229,6 +1392,14 @@
    "dorastenky",
    "ženy"
   ]
+ },
+ "15141": {
+  "name": "Jedináková Nina",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TK Mladosť Košice"
  },
  "15201": {
   "name": "Chovancová Laura",
@@ -1251,6 +1422,18 @@
   "club": "TK Slovan Bratislava",
   "region": "B"
  },
+ "15254": {
+  "name": "Dzurillová Barbora",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "15258": {
+  "name": "Munk Melisa",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "15259": {
   "name": "Úradniková Natália",
   "categories": [
@@ -1269,27 +1452,41 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "10",
+  "club": "TK Slávia STU Bratislava"
  },
  "15271": {
   "name": "Ščibranová Nela",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "11",
+  "club": "TK Slávia STU Bratislava"
  },
  "15274": {
   "name": "Pribulová Vanessa",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "11",
+  "club": "TA Prešov"
  },
  "15275": {
   "name": "Saloky Scarlett",
   "categories": [
    "dorastenky"
   ]
+ },
+ "15276": {
+  "name": "Minichová Natália Megan",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TK Mladosť Košice"
  },
  "15317": {
   "name": "Floreková Dana",
@@ -1307,7 +1504,9 @@
   "name": "Gróf Isabella",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "13",
+  "club": "TK Love 4 Tennis Bratislava"
  },
  "15362": {
   "name": "Romanová Natália",
@@ -1315,30 +1514,70 @@
    "dorastenky"
   ]
  },
- "15396": {
-  "name": "Fialová Tamara",
+ "15365": {
+  "name": "Gajdošechová Karin Júlia",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TK Slávia STU Bratislava"
+ },
+ "15379": {
+  "name": "Holovičová Tamara",
   "categories": [
    "dorastenky"
   ]
+ },
+ "15383": {
+  "name": "Polláková Timea",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "15385": {
+  "name": "Minarovičová Lea",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "15396": {
+  "name": "Fialová Tamara",
+  "categories": [
+   "dorastenky",
+   "ženy"
+  ],
+  "year": "12",
+  "club": "TK Mladosť Košice"
  },
  "15404": {
   "name": "Rožičová Monika",
   "categories": [
    "dorastenky",
    "ženy"
+  ],
+  "year": "11",
+  "club": "LTK Leopoldov LTC"
+ },
+ "15426": {
+  "name": "Mesíková Kristína",
+  "categories": [
+   "dorastenky"
   ]
  },
  "15437": {
   "name": "Demidenko Kristina",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "15440": {
   "name": "Tajtáková Izabela",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "Tenis Komplex Košice"
  },
  "15442": {
   "name": "Lišková Nina",
@@ -1373,7 +1612,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "09",
+  "club": "TK Slovan Galanta"
  },
  "15489": {
   "name": "Bohunčáková Stela",
@@ -1381,6 +1622,15 @@
    "dorastenky",
    "ženy"
   ]
+ },
+ "15491": {
+  "name": "Zajacová Zara",
+  "categories": [
+   "dorastenky",
+   "ženy"
+  ],
+  "year": "10",
+  "club": "Profitennis Academy Prešov"
  },
  "15493": {
   "name": "Gašparíková Sofia",
@@ -1396,7 +1646,9 @@
   "name": "Janošková Alexandra",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TK Slovan Bratislava"
  },
  "15511": {
   "name": "Hargašová Sofia",
@@ -1436,6 +1688,12 @@
    "dorastenky"
   ]
  },
+ "15553": {
+  "name": "Sekáčová Patrícia",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "15580": {
   "name": "Michaláková Tamara",
   "categories": [
@@ -1456,6 +1714,15 @@
   "year": "11",
   "club": "ŠK HSC Piešťany",
   "region": "Z"
+ },
+ "15615": {
+  "name": "Černická Ella",
+  "categories": [
+   "dorastenky",
+   "ženy"
+  ],
+  "year": "09",
+  "club": "TK Tennis Classic Bratislava"
  },
  "15617": {
   "name": "Bojkunová Martina",
@@ -1493,6 +1760,12 @@
   "club": "TK Slovan Bratislava",
   "region": "B"
  },
+ "15691": {
+  "name": "Kukosová Alžbeta",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "15727": {
   "name": "Sabovčíková Lea",
   "categories": [
@@ -1510,6 +1783,12 @@
   "club": "TK Slávia UPJŠ Košice",
   "region": "V"
  },
+ "15733": {
+  "name": "Lichvárová Lilla",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "15740": {
   "name": "Bartáková Ella",
   "categories": [
@@ -1519,8 +1798,11 @@
  "15741": {
   "name": "Nemec Timea Tara",
   "categories": [
-   "ženy"
-  ]
+   "ženy",
+   "dorastenky"
+  ],
+  "year": "10",
+  "club": "TK Slovan Bratislava"
  },
  "15757": {
   "name": "Kapráliková Laura",
@@ -1545,7 +1827,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "12",
+  "club": "TC Stupava"
  },
  "15799": {
   "name": "Kováčiková Soňa",
@@ -1557,6 +1841,14 @@
   "club": "Cassovia TA Košice",
   "region": "V"
  },
+ "15803": {
+  "name": "Turoňová Tamara",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "12",
+  "club": "TK Elán Veľký Krtíš"
+ },
  "15848": {
   "name": "Neslušanová Vanesa",
   "categories": [
@@ -1566,13 +1858,21 @@
  "15860": {
   "name": "Šuvarová Sofia",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "15882": {
   "name": "Rudzíková Sofia Elizabeth",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
+  ]
+ },
+ "15884": {
+  "name": "Zubercová Alica",
+  "categories": [
+   "dorastenky"
   ]
  },
  "15904": {
@@ -1599,24 +1899,46 @@
    "ženy"
   ]
  },
+ "16028": {
+  "name": "Klimentová Nela",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "16035": {
+  "name": "Bzdilíková Veronika",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "16050": {
   "name": "Holkovičová Karolína",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "11",
+  "club": "VTC Pezinok"
  },
  "16052": {
   "name": "Švachová Eliška",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "10",
+  "club": "TK Kúpele Piešťany"
  },
  "16064": {
   "name": "Mračnová Tamara",
   "categories": [
    "ženy"
+  ]
+ },
+ "16074": {
+  "name": "Abaffyová Lujza",
+  "categories": [
+   "dorastenky"
   ]
  },
  "16089": {
@@ -1629,12 +1951,15 @@
   "name": "Semanová Sára",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "1. TC Humenné"
  },
  "16133": {
   "name": "Jablonická Nela",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "16134": {
@@ -1642,7 +1967,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "10",
+  "club": "DTŠ Nitra"
  },
  "16135": {
   "name": "Rábeková Rebeka",
@@ -1659,14 +1986,18 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "12",
+  "club": "TK Nová Dubnica"
  },
  "16144": {
   "name": "Kebísková Eliška",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "11",
+  "club": "TK Nová Dubnica"
  },
  "16159": {
   "name": "Chamillová Karolína",
@@ -1692,6 +2023,14 @@
   "year": "10",
   "club": "TK Petržalka",
   "region": "B"
+ },
+ "16214": {
+  "name": "Kutejová Natália",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "ŠK HSC Piešťany"
  },
  "16259": {
   "name": "Kukučková Ema",
@@ -1719,10 +2058,18 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "09",
+  "club": "TKM Betliar"
  },
  "16313": {
   "name": "Tokošová Sára",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "16336": {
+  "name": "Mináriková Lucia",
   "categories": [
    "dorastenky"
   ]
@@ -1757,6 +2104,12 @@
    "dorastenky"
   ]
  },
+ "16519": {
+  "name": "Kočanová Lea",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "16548": {
   "name": "Ňáčiková Michaela",
   "categories": [
@@ -1766,8 +2119,25 @@
   "club": "TC Baseline Banská Bystrica",
   "region": "S"
  },
+ "16550": {
+  "name": "Mutkovičová Amia",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "14",
+  "club": "TC Baseline Banská Bystrica"
+ },
  "16585": {
   "name": "Valentová Lea",
+  "categories": [
+   "dorastenky",
+   "ženy"
+  ],
+  "year": "12",
+  "club": "Lieskovský TK-LTC"
+ },
+ "16602": {
+  "name": "Michálková Ema",
   "categories": [
    "dorastenky"
   ]
@@ -1775,11 +2145,30 @@
  "16634": {
   "name": "Houdek Vera",
   "categories": [
+   "dorastenky",
+   "ženy"
+  ],
+  "year": "12",
+  "club": "TK Love 4 Tennis Bratislava"
+ },
+ "16638": {
+  "name": "Novotná Nikol",
+  "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "14",
+  "club": "TK Žilina"
  },
  "16667": {
   "name": "Janáková Zoe",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "12",
+  "club": "Lieskovský TK-LTC"
+ },
+ "16677": {
+  "name": "Lodová Lara",
   "categories": [
    "dorastenky"
   ]
@@ -1788,7 +2177,9 @@
   "name": "Valičeková Viktória",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "Tenis team Nové Zámky"
  },
  "16701": {
   "name": "Csibrányiová Hana",
@@ -1805,6 +2196,14 @@
   "year": "10",
   "club": "TK Dúbravka",
   "region": "B"
+ },
+ "16729": {
+  "name": "Lukáčiková Lea",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "ŠK Pepas Slovenská Ľupča"
  },
  "16771": {
   "name": "Kostolanská Maya",
@@ -1826,6 +2225,24 @@
   "name": "Motolová Sofia",
   "categories": [
    "ženy"
+  ]
+ },
+ "16855": {
+  "name": "Horváthová Laura",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "16858": {
+  "name": "Dzurillová Sofia Lujza",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "16861": {
+  "name": "Sliacka Nela",
+  "categories": [
+   "dorastenky"
   ]
  },
  "16909": {
@@ -1856,10 +2273,28 @@
   "name": "Košťálová Viktória",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "ŠK HSC Piešťany"
+ },
+ "16959": {
+  "name": "Kaľavská Ema",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TJ Sokol Prešov"
  },
  "16977": {
   "name": "Luciaková Nina",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TK Kysucké Nové Mesto"
+ },
+ "16992": {
+  "name": "Pál Jázmin",
   "categories": [
    "dorastenky"
   ]
@@ -1873,17 +2308,40 @@
   "club": "ŠK HSC Piešťany",
   "region": "Z"
  },
+ "17038": {
+  "name": "Bočáková Nina",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "17064": {
   "name": "Leláková Barbora",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
+ },
+ "17071": {
+  "name": "Kondeková Liliana",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "17078": {
+  "name": "Černáková Hana",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "12",
+  "club": "TK Slávia STU Bratislava"
  },
  "17083": {
   "name": "Urbanová Adela",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "10",
+  "club": "TK Slávia STU Bratislava"
  },
  "17089": {
   "name": "Bittera Réka",
@@ -1897,6 +2355,14 @@
    "dorastenky"
   ]
  },
+ "17107": {
+  "name": "Blahutiaková Isabella",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TK Slovan Bratislava"
+ },
  "17176": {
   "name": "Vargová Vanesa",
   "categories": [
@@ -1904,11 +2370,23 @@
    "ženy"
   ]
  },
+ "17183": {
+  "name": "Židková Miroslava",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "17200": {
   "name": "Čemanová Vivien",
   "categories": [
    "dorastenky",
    "ženy"
+  ]
+ },
+ "17231": {
+  "name": "Ďurišová Nina",
+  "categories": [
+   "dorastenky"
   ]
  },
  "17264": {
@@ -1920,10 +2398,19 @@
   "club": "TKM Betliar",
   "region": "V"
  },
+ "17266": {
+  "name": "Volfová Lara",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "12",
+  "club": "TKM Betliar"
+ },
  "17268": {
   "name": "Jeric Hana Tereza",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "17270": {
@@ -1948,7 +2435,8 @@
  "17298": {
   "name": "Vozárová Anna",
   "categories": [
-   "dorastenky"
+   "dorastenky",
+   "ženy"
   ],
   "year": "12",
   "club": "TK Love 4 Tennis Bratislava",
@@ -1959,25 +2447,56 @@
   "categories": [
    "dorastenky",
    "ženy"
+  ],
+  "year": "13",
+  "club": "TA Martina Ryšavého Bojnice"
+ },
+ "17311": {
+  "name": "Mečiarová Laura",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "17312": {
+  "name": "Mečiarová Tamara",
+  "categories": [
+   "dorastenky"
   ]
  },
  "17457": {
   "name": "Erbanová Nina",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "ŠK HSC Piešťany"
  },
  "17490": {
   "name": "Shenová Isabella",
   "categories": [
    "dorastenky",
    "ženy"
+  ],
+  "year": "11",
+  "club": "TK Slovan Bratislava"
+ },
+ "17524": {
+  "name": "Jurgová Lucia",
+  "categories": [
+   "dorastenky"
   ]
  },
  "17527": {
   "name": "Planická Stella",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
+  ]
+ },
+ "17531": {
+  "name": "Krahulcová Karin",
+  "categories": [
+   "dorastenky"
   ]
  },
  "17612": {
@@ -1985,12 +2504,39 @@
   "categories": [
    "dorastenky",
    "ženy"
+  ],
+  "year": "12",
+  "club": "TK Ružomberok"
+ },
+ "17632": {
+  "name": "Černakovičová Nela",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "17640": {
+  "name": "Kárpáti Tamara",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "17660": {
+  "name": "Holečková Sára",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "17687": {
+  "name": "Bajzová Sofia",
+  "categories": [
+   "dorastenky"
   ]
  },
  "17692": {
   "name": "Mojžišová Ela",
   "categories": [
-   "dorastenky"
+   "dorastenky",
+   "ženy"
   ],
   "year": "12",
   "club": "TK Slovan Bratislava",
@@ -2005,6 +2551,20 @@
   "club": "MŠK Poprad-Tatry",
   "region": "V"
  },
+ "17727": {
+  "name": "Paulínyová Laura",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "17731": {
+  "name": "Šimová Anabela",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TK Žilina"
+ },
  "17732": {
   "name": "Ukropová Nina",
   "categories": [
@@ -2013,6 +2573,20 @@
  },
  "17756": {
   "name": "Horváthová Mária",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "17763": {
+  "name": "Škrabáková Victoria",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "14",
+  "club": "TC EMPIRE Trnava"
+ },
+ "17775": {
+  "name": "Michalíková Romana",
   "categories": [
    "dorastenky"
   ]
@@ -2032,12 +2606,28 @@
   "club": "MŠK Poprad-Tatry",
   "region": "V"
  },
+ "17891": {
+  "name": "Gőrčiová Mia",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "17896": {
+  "name": "Machavová Mia",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "14",
+  "club": "TTA Zvolen"
+ },
  "17919": {
   "name": "Huliaková Eva",
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "12",
+  "club": "Lieskovský TK-LTC"
  },
  "17946": {
   "name": "Goffová Sarah",
@@ -2053,13 +2643,37 @@
   "name": "Černá Ema",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TA Skalka Nitra"
+ },
+ "17984": {
+  "name": "Hrajnohová Michaela Halina",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "12",
+  "club": "Tenis team Nové Zámky"
  },
  "17987": {
   "name": "Škodáček Stella",
   "categories": [
    "dorastenky",
    "ženy"
+  ],
+  "year": "12",
+  "club": "TK Kúpele Piešťany"
+ },
+ "17991": {
+  "name": "Hudak Mia",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "18003": {
+  "name": "Tószegiová Mia",
+  "categories": [
+   "dorastenky"
   ]
  },
  "18044": {
@@ -2068,11 +2682,23 @@
    "ženy"
   ]
  },
+ "18077": {
+  "name": "Stachová Annamária",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "18116": {
   "name": "Cvíčelová Sofia",
   "categories": [
    "dorastenky",
    "ženy"
+  ]
+ },
+ "18152": {
+  "name": "Dávidiková Diana",
+  "categories": [
+   "dorastenky"
   ]
  },
  "18198": {
@@ -2084,11 +2710,27 @@
   "club": "TK Slávia STU Bratislava",
   "region": "B"
  },
+ "18266": {
+  "name": "Černická Nella",
+  "categories": [
+   "ženy"
+  ],
+  "year": "10",
+  "club": "TK Tennis Classic Bratislava"
+ },
+ "18281": {
+  "name": "Dedíková Nela",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "18296": {
   "name": "Kašparová Hanka",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TC Baseline Banská Bystrica"
  },
  "18382": {
   "name": "Beličáková Alica",
@@ -2105,10 +2747,17 @@
    "dorastenky"
   ]
  },
+ "18415": {
+  "name": "Morvaiová Sofia",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "18420": {
   "name": "Debnárová Lucia",
   "categories": [
-   "dorastenky"
+   "dorastenky",
+   "ženy"
   ],
   "year": "12",
   "club": "Inter Bratislava",
@@ -2117,8 +2766,11 @@
  "18463": {
   "name": "Jaškovičová Izabella",
   "categories": [
-   "ženy"
-  ]
+   "ženy",
+   "dorastenky"
+  ],
+  "year": "08",
+  "club": "TK Slávia STU Bratislava"
  },
  "18468": {
   "name": "Gregušová Marína",
@@ -2130,6 +2782,18 @@
   "club": "Inter Bratislava",
   "region": "B"
  },
+ "18515": {
+  "name": "Kabátová Tamara",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "18523": {
+  "name": "Horňáková Zara",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "18546": {
   "name": "Petrovičová Lara",
   "categories": [
@@ -2139,11 +2803,19 @@
   "club": "TK 77 Skalica",
   "region": "Z"
  },
+ "18579": {
+  "name": "Karcolová Ema",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "18636": {
   "name": "Sabóová Sofia",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TK Elán Veľký Krtíš"
  },
  "18851": {
   "name": "Riesová Tamara",
@@ -2155,11 +2827,29 @@
   "club": "TK Slávia UPJŠ Košice",
   "region": "V"
  },
+ "18906": {
+  "name": "Križanská Michaela",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "19077": {
   "name": "Mekelová Beáta",
   "categories": [
    "dorastenky",
    "ženy"
+  ]
+ },
+ "19084": {
+  "name": "Halecká Ema",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "19159": {
+  "name": "Kubincová Laura",
+  "categories": [
+   "dorastenky"
   ]
  },
  "19179": {
@@ -2171,14 +2861,27 @@
   "club": "TK Mladosť Košice",
   "region": "V"
  },
+ "19207": {
+  "name": "Chlumsky Natalia",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "19244": {
   "name": "Poľanská Andrea",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "19304": {
   "name": "Maťošková Barbora",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "19310": {
+  "name": "Lyžičiarová Radoslava",
   "categories": [
    "dorastenky"
   ]
@@ -2189,6 +2892,14 @@
    "ženy"
   ]
  },
+ "19490": {
+  "name": "Pajtášová Sára",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "ŠK Pepas Slovenská Ľupča"
+ },
  "19533": {
   "name": "Šúryová Nina",
   "categories": [
@@ -2198,10 +2909,34 @@
   "club": "ŠK HSC Piešťany",
   "region": "Z"
  },
+ "19602": {
+  "name": "Laššová Gréta",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "19714": {
+  "name": "Šimová Sandra",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "19742": {
+  "name": "Hamranová Nela",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "19766": {
   "name": "Kerndlová Kristína",
   "categories": [
    "ženy"
+  ]
+ },
+ "19931": {
+  "name": "Kvasnicová Sofia",
+  "categories": [
+   "dorastenky"
   ]
  },
  "19974": {
@@ -2234,11 +2969,24 @@
  "20518": {
   "name": "John Michaela Diane",
   "categories": [
-   "dorastenky"
+   "dorastenky",
+   "ženy"
   ],
   "year": "12",
   "club": "TK Love 4 Tennis Bratislava",
   "region": "B"
+ },
+ "20622": {
+  "name": "Hrajnohová Ria Anna",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "20625": {
+  "name": "Hlubíková Alžbeta",
+  "categories": [
+   "dorastenky"
+  ]
  },
  "20626": {
   "name": "Hlubíková Hana",
@@ -2246,8 +2994,20 @@
    "dorastenky"
   ]
  },
+ "20725": {
+  "name": "Stachová Kristína",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "20762": {
   "name": "Zemanová Tatiana",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "20839": {
+  "name": "Koščová Sofia",
   "categories": [
    "dorastenky"
   ]
@@ -2271,10 +3031,44 @@
    "dorastenky"
   ]
  },
+ "21437": {
+  "name": "Franeková Tamara",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TK Žilina"
+ },
+ "21563": {
+  "name": "Rybkowska Magdalena",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "21745": {
+  "name": "Faguľová Nela",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "21870": {
   "name": "Dzuriak Sarah Adela",
   "categories": [
    "ženy"
+  ]
+ },
+ "21906": {
+  "name": "Matiašková Eva",
+  "categories": [
+   "ženy"
+  ],
+  "year": "81",
+  "club": "Lieskovský TK-LTC"
+ },
+ "21933": {
+  "name": "Stebilová Sandra",
+  "categories": [
+   "dorastenky"
   ]
  },
  "22031": {
@@ -2293,8 +3087,50 @@
    "dorastenky"
   ]
  },
+ "22298": {
+  "name": "Jánošová Jana",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "22432": {
+  "name": "Vicianová Jessica",
+  "categories": [
+   "dorastenky"
+  ]
+ },
  "22583": {
   "name": "Hamadejová Carolyn",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "22603": {
+  "name": "Štrbová Nela",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "22969": {
+  "name": "Kocák Miroslava Anna",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "23087": {
+  "name": "Kontrová Sophia",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "23177": {
+  "name": "Jánošková Nela",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "23243": {
+  "name": "Kožárová Lucia Sarah",
   "categories": [
    "dorastenky"
   ]
@@ -2302,7 +3138,8 @@
  "23244": {
   "name": "Zhurova Anastasiia",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
   ]
  },
  "23583": {
@@ -2326,13 +3163,62 @@
  "23696": {
   "name": "Širicová Ella",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
+  ]
+ },
+ "23763": {
+  "name": "Kováčová Tereza",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "23841": {
+  "name": "Káčerová Karolína",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "23939": {
+  "name": "Mazúchová Adela",
+  "categories": [
+   "dorastenky"
   ]
  },
  "23975": {
   "name": "Olesová Sofia",
   "categories": [
    "ženy"
+  ]
+ },
+ "24133": {
+  "name": "Badžgoňová Karolína",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "24154": {
+  "name": "Poláková Barbora",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "24194": {
+  "name": "Hodges Emery",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "24212": {
+  "name": "Repa Michele",
+  "categories": [
+   "dorastenky"
+  ]
+ },
+ "24238": {
+  "name": "Čiliaková Ellisa Charlotte",
+  "categories": [
+   "dorastenky"
   ]
  },
  "24246": {
@@ -2350,7 +3236,14 @@
  "24262": {
   "name": "Maksymova Alisa",
   "categories": [
-   "ženy"
+   "ženy",
+   "dorastenky"
+  ]
+ },
+ "24281": {
+  "name": "Szabóová Natália",
+  "categories": [
+   "dorastenky"
   ]
  }
 }

@@ -383,7 +383,9 @@
   "name": "Jávorková Karin",
   "categories": [
    "ženy"
-  ]
+  ],
+  "year": "06",
+  "club": "Hi-Ten TAC Dunajská Streda"
  },
  "12115": {
   "name": "Martinková Katarína",
@@ -446,7 +448,8 @@
    "ženy"
   ],
   "year": "08",
-  "club": "TA Prešov"
+  "club": "TA Prešov",
+  "region": "V"
  },
  "12417": {
   "name": "Kováčová Emília",
@@ -831,7 +834,8 @@
    "ženy"
   ],
   "year": "11",
-  "club": "TK Slávia UPJŠ Košice"
+  "club": "TK Slávia UPJŠ Košice",
+  "region": "V"
  },
  "13988": {
   "name": "Vallová Karin",
@@ -864,7 +868,8 @@
    "ženy"
   ],
   "year": "07",
-  "club": "TK Akademik Košice"
+  "club": "TK Akademik Košice",
+  "region": "V"
  },
  "14013": {
   "name": "Cimmermannová Natália",
@@ -1070,7 +1075,8 @@
    "ženy"
   ],
   "year": "11",
-  "club": "TK Mladosť Košice"
+  "club": "TK Mladosť Košice",
+  "region": "V"
  },
  "14371": {
   "name": "Tóthová Lenka",
@@ -1281,7 +1287,9 @@
   "name": "Humajová Aneta",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TC Partizánske"
  },
  "14826": {
   "name": "Paučeková Natália",
@@ -1296,7 +1304,8 @@
    "ženy"
   ],
   "year": "10",
-  "club": "1. TC Humenné"
+  "club": "1. TC Humenné",
+  "region": "V"
  },
  "14870": {
   "name": "Kissová Ema",
@@ -1312,7 +1321,8 @@
    "ženy"
   ],
   "year": "09",
-  "club": "TK DRANaM Košice"
+  "club": "TK DRANaM Košice",
+  "region": "V"
  },
  "14908": {
   "name": "Röthlingová Timea",
@@ -1472,7 +1482,8 @@
    "ženy"
   ],
   "year": "11",
-  "club": "TA Prešov"
+  "club": "TA Prešov",
+  "region": "V"
  },
  "15275": {
   "name": "Saloky Scarlett",
@@ -1498,7 +1509,9 @@
   "name": "Diková Kristína",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "11",
+  "club": "TK Slovan Bratislava"
  },
  "15356": {
   "name": "Gróf Isabella",
@@ -1547,7 +1560,8 @@
    "ženy"
   ],
   "year": "12",
-  "club": "TK Mladosť Košice"
+  "club": "TK Mladosť Košice",
+  "region": "V"
  },
  "15404": {
   "name": "Rožičová Monika",
@@ -1591,7 +1605,8 @@
  "15449": {
   "name": "Ferková Vanesa",
   "categories": [
-   "dorastenky"
+   "dorastenky",
+   "ženy"
   ],
   "year": "11",
   "club": "TK Slávia STU Bratislava",
@@ -1630,7 +1645,8 @@
    "ženy"
   ],
   "year": "10",
-  "club": "Profitennis Academy Prešov"
+  "club": "Profitennis Academy Prešov",
+  "region": "V"
  },
  "15493": {
   "name": "Gašparíková Sofia",
@@ -1885,7 +1901,9 @@
   "name": "Balážová Lucia",
   "categories": [
    "ženy"
-  ]
+  ],
+  "year": "07",
+  "club": "TK Nová Dubnica"
  },
  "16004": {
   "name": "Podhradská Nela",
@@ -1902,8 +1920,11 @@
  "16028": {
   "name": "Klimentová Nela",
   "categories": [
-   "dorastenky"
-  ]
+   "dorastenky",
+   "ženy"
+  ],
+  "year": "08",
+  "club": "TK ARC Martin"
  },
  "16035": {
   "name": "Bzdilíková Veronika",
@@ -2288,7 +2309,8 @@
  "16977": {
   "name": "Luciaková Nina",
   "categories": [
-   "dorastenky"
+   "dorastenky",
+   "ženy"
   ],
   "year": "13",
   "club": "TK Kysucké Nové Mesto"
@@ -2389,6 +2411,14 @@
    "dorastenky"
   ]
  },
+ "17250": {
+  "name": "Bolečková Katarína",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "12",
+  "club": "TK Madunice"
+ },
  "17264": {
   "name": "Keršáková Jana",
   "categories": [
@@ -2411,7 +2441,9 @@
   "categories": [
    "ženy",
    "dorastenky"
-  ]
+  ],
+  "year": "11",
+  "club": "TK Slávia STU Bratislava"
  },
  "17270": {
   "name": "Šramková Mia",
@@ -2492,6 +2524,14 @@
    "ženy",
    "dorastenky"
   ]
+ },
+ "17528": {
+  "name": "Kučerová Martina",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "14",
+  "club": "Detvianska TA"
  },
  "17531": {
   "name": "Krahulcová Karin",
@@ -2575,7 +2615,9 @@
   "name": "Horváthová Mária",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "11",
+  "club": "TK Slovan Bratislava"
  },
  "17763": {
   "name": "Škrabáková Victoria",
@@ -2605,6 +2647,14 @@
   "year": "12",
   "club": "MŠK Poprad-Tatry",
   "region": "V"
+ },
+ "17886": {
+  "name": "Orolínová Kristína",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "14",
+  "club": "Lieskovský TK-LTC"
  },
  "17891": {
   "name": "Gőrčiová Mia",
@@ -2745,7 +2795,9 @@
   "name": "Rodinová Viktória",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "13",
+  "club": "TK Slávia STU Bratislava"
  },
  "18415": {
   "name": "Morvaiová Sofia",
@@ -2807,7 +2859,9 @@
   "name": "Karcolová Ema",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "13",
+  "club": "TA Skalka Nitra"
  },
  "18636": {
   "name": "Sabóová Sofia",
@@ -2831,7 +2885,9 @@
   "name": "Križanská Michaela",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "13",
+  "club": "TK Slovan Bratislava"
  },
  "19077": {
   "name": "Mekelová Beáta",
@@ -2992,7 +3048,9 @@
   "name": "Hlubíková Hana",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TC EMPIRE Trnava"
  },
  "20725": {
   "name": "Stachová Kristína",
@@ -3121,13 +3179,17 @@
   "name": "Kontrová Sophia",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TK Slávia STU Bratislava"
  },
  "23177": {
   "name": "Jánošková Nela",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TK Slávia STU Bratislava"
  },
  "23243": {
   "name": "Kožárová Lucia Sarah",

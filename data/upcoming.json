@@ -7,7 +7,7 @@
   "class": "Halové regionálne majstrovstvá",
   "organizer": "Lieskovský TK-LTC",
   "region": "S",
-  "status": "vyžrebované",
+  "status": "hrá sa",
   "organizer_full": "Lieskovský TK-LTC",
   "class_full": "Halové regionálne majstrovstvá",
   "surface": "Green set",
@@ -101,7 +101,7 @@
    "slots": [
     {
      "id": 16144,
-     "name": "Eliška Kebísková",
+     "name": "Kebísková Eliška",
      "seed": "1"
     },
     {
@@ -111,7 +111,7 @@
     },
     {
      "id": 21906,
-     "name": "Eva Matiašková",
+     "name": "Matiašková Eva",
      "seed": null
     },
     {
@@ -121,7 +121,7 @@
     },
     {
      "id": 11823,
-     "name": "Dominika Petríková",
+     "name": "Petríková Dominika",
      "seed": "3-4"
     },
     {
@@ -131,22 +131,22 @@
     },
     {
      "id": 14657,
-     "name": "Kristina Banová",
+     "name": "Banová Kristina",
      "seed": null
     },
     {
      "id": 17919,
-     "name": "Eva Huliaková",
+     "name": "Huliaková Eva",
      "seed": null
     },
     {
      "id": 13087,
-     "name": "Alena Uherčíková",
+     "name": "Uherčíková Alena",
      "seed": null
     },
     {
      "id": 13393,
-     "name": "Dominika Pavlovičová",
+     "name": "Pavlovičová Dominika",
      "seed": null
     },
     {
@@ -156,7 +156,7 @@
     },
     {
      "id": 13595,
-     "name": "Lilien Kubalová",
+     "name": "Kubalová Lilien",
      "seed": "3-4"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
      "id": 16585,
-     "name": "Lea Valentová",
+     "name": "Valentová Lea",
      "seed": null
     },
     {
@@ -176,7 +176,7 @@
     },
     {
      "id": 12943,
-     "name": "Sofia Červenková",
+     "name": "Červenková Sofia",
      "seed": "2"
     }
    ],
@@ -203,7 +203,7 @@
   "class": "Halové regionálne majstrovstvá",
   "organizer": "TK Love 4 Tennis Bratislava",
   "region": "B",
-  "status": "vyžrebované",
+  "status": "hrá sa",
   "organizer_full": "TK Love 4 Tennis Bratislava",
   "class_full": "Halové regionálne majstrovstvá",
   "surface": "Betónový povrch",
@@ -385,7 +385,7 @@
    "slots": [
     {
      "id": 13988,
-     "name": "Karin Vallová",
+     "name": "Vallová Karin",
      "seed": "1"
     },
     {
@@ -395,7 +395,7 @@
     },
     {
      "id": 18266,
-     "name": "Nella Černická",
+     "name": "Černická Nella",
      "seed": null
     },
     {
@@ -405,17 +405,17 @@
     },
     {
      "id": 18468,
-     "name": "Marína Gregušová",
+     "name": "Gregušová Marína",
      "seed": null
     },
     {
      "id": 17292,
-     "name": "Anabela Gažová",
+     "name": "Gažová Anabela",
      "seed": null
     },
     {
      "id": 15766,
-     "name": "Nina Juričkovičová",
+     "name": "Juričkovičová Nina",
      "seed": "5-8"
     },
     {
@@ -425,7 +425,7 @@
     },
     {
      "id": 17490,
-     "name": "Isabella Shenová",
+     "name": "Shenová Isabella",
      "seed": "3-4"
     },
     {
@@ -435,22 +435,22 @@
     },
     {
      "id": 14581,
-     "name": "Michaela Filová",
+     "name": "Filová Michaela",
      "seed": null
     },
     {
      "id": 5619,
-     "name": "Jana Jánošíková",
+     "name": "Jánošíková Jana",
      "seed": null
     },
     {
      "id": 18463,
-     "name": "Izabella Jaškovičová",
+     "name": "Jaškovičová Izabella",
      "seed": null
     },
     {
      "id": 18420,
-     "name": "Lucia Debnárová",
+     "name": "Debnárová Lucia",
      "seed": null
     },
     {
@@ -460,7 +460,7 @@
     },
     {
      "id": 14265,
-     "name": "Viktória Terézia Bab",
+     "name": "Bab Viktória Terézia",
      "seed": "5-8"
     },
     {
@@ -470,17 +470,17 @@
     },
     {
      "id": 15076,
-     "name": "Sofia Baánová",
+     "name": "Baánová Sofia",
      "seed": "5-8"
     },
     {
      "id": 15615,
-     "name": "Ella Černická",
+     "name": "Černická Ella",
      "seed": null
     },
     {
      "id": 17692,
-     "name": "Ela Mojžišová",
+     "name": "Mojžišová Ela",
      "seed": null
     },
     {
@@ -490,7 +490,7 @@
     },
     {
      "id": 16634,
-     "name": "Vera Houdek",
+     "name": "Houdek Vera",
      "seed": null
     },
     {
@@ -500,7 +500,7 @@
     },
     {
      "id": 15667,
-     "name": "Terézia Slobodníková",
+     "name": "Slobodníková Terézia",
      "seed": "3-4"
     },
     {
@@ -510,17 +510,17 @@
     },
     {
      "id": 15493,
-     "name": "Sofia Gašparíková",
+     "name": "Gašparíková Sofia",
      "seed": "5-8"
     },
     {
      "id": 20518,
-     "name": "Michaela Diane John",
+     "name": "John Michaela Diane",
      "seed": null
     },
     {
      "id": 17298,
-     "name": "Anna Vozárová",
+     "name": "Vozárová Anna",
      "seed": null
     },
     {
@@ -530,7 +530,7 @@
     },
     {
      "id": 15741,
-     "name": "Timea Tara Nemec",
+     "name": "Nemec Timea Tara",
      "seed": null
     },
     {
@@ -540,7 +540,7 @@
     },
     {
      "id": 12423,
-     "name": "Dominika Elizabeth Bab",
+     "name": "Bab Dominika Elizabeth",
      "seed": "2"
     }
    ],
@@ -1140,10 +1140,26 @@
     "wc": true
    },
    {
+    "id": 17528,
+    "name": "Kučerová Martina",
+    "year": "2014",
+    "club": "Detvianska TA",
+    "sr": null,
+    "wc": true
+   },
+   {
     "id": 21437,
     "name": "Franeková Tamara",
     "year": "2013",
     "club": "TK Žilina",
+    "sr": null,
+    "wc": true
+   },
+   {
+    "id": 17886,
+    "name": "Orolínová Kristína",
+    "year": "2014",
+    "club": "Lieskovský TK-LTC",
     "sr": null,
     "wc": true
    }
@@ -1894,5 +1910,384 @@
   "key": "11663-10",
   "kat": "dorastenky",
   "url": "https://www.etenis.sk/index.php?nav=terminovka&nav1=oficialni_detail&id_terminovka=11663&filtr_vek_kat=10"
+ },
+ {
+  "id": 11264,
+  "start": "2027-01-09",
+  "end": "2027-01-11",
+  "category": "ženy",
+  "class": "C",
+  "organizer": "TK Kysucké Nové Mesto",
+  "region": "S",
+  "status": "detail",
+  "organizer_full": "TK Kysucké Nové Mesto",
+  "class_full": "Turnaje triedy \"C\"",
+  "surface": "Antuka",
+  "referee": "Zatiaľ neurčený",
+  "contact": "Boris Drexler",
+  "entries_kind": "prihlášky",
+  "entries": [
+   {
+    "id": 15905,
+    "name": "Balážová Lucia",
+    "year": "2007",
+    "club": "TK Nová Dubnica",
+    "sr": 84,
+    "wc": false
+   },
+   {
+    "id": 15449,
+    "name": "Ferková Vanesa",
+    "year": "2011",
+    "club": "TK Slávia STU Bratislava",
+    "sr": null,
+    "wc": false
+   },
+   {
+    "id": 12004,
+    "name": "Jávorková Karin",
+    "year": "2006",
+    "club": "Hi-Ten TAC Dunajská Streda",
+    "sr": 35,
+    "wc": false
+   },
+   {
+    "id": 16028,
+    "name": "Klimentová Nela",
+    "year": "2008",
+    "club": "TK ARC Martin",
+    "sr": null,
+    "wc": false
+   },
+   {
+    "id": 16977,
+    "name": "Luciaková Nina",
+    "year": "2013",
+    "club": "TK Kysucké Nové Mesto",
+    "sr": null,
+    "wc": false
+   },
+   {
+    "id": 17612,
+    "name": "Madliaková Lenka",
+    "year": "2012",
+    "club": "TK Ružomberok",
+    "sr": 224,
+    "wc": false
+   }
+  ],
+  "key": "11264-12",
+  "kat": "ženy",
+  "url": "https://www.etenis.sk/index.php?nav=terminovka&nav1=oficialni_detail&id_terminovka=11264&filtr_vek_kat=12"
+ },
+ {
+  "id": 11591,
+  "start": "2027-01-09",
+  "end": "2027-01-11",
+  "category": "dorastenky",
+  "class": "D",
+  "organizer": "VTC Pezinok",
+  "region": "B",
+  "status": "detail",
+  "organizer_full": "VTC Pezinok",
+  "name": "LEGAS AUTO TOUR 26/27",
+  "class_full": "Turnaje triedy \"D\"",
+  "surface": "Antuka",
+  "referee": "Zatiaľ neurčený",
+  "contact": "František Nemčovič",
+  "entries_kind": "prihlášky",
+  "entries": [
+   {
+    "id": 14657,
+    "name": "Banová Kristina",
+    "year": "2009",
+    "club": "TK Kysucké Nové Mesto",
+    "sr": 154,
+    "wc": false
+   },
+   {
+    "id": 17250,
+    "name": "Bolečková Katarína",
+    "year": "2012",
+    "club": "TK Madunice",
+    "sr": null,
+    "wc": false
+   },
+   {
+    "id": 19179,
+    "name": "Boyko Viktoriia",
+    "year": "2013",
+    "club": "TK Mladosť Košice",
+    "sr": 279,
+    "wc": false
+   },
+   {
+    "id": 18420,
+    "name": "Debnárová Lucia",
+    "year": "2012",
+    "club": "Inter Bratislava",
+    "sr": 84,
+    "wc": false
+   },
+   {
+    "id": 15329,
+    "name": "Diková Kristína",
+    "year": "2011",
+    "club": "TK Slovan Bratislava",
+    "sr": 121,
+    "wc": false
+   },
+   {
+    "id": 20405,
+    "name": "Domaracká Viktória",
+    "year": "2012",
+    "club": "LTK Leopoldov LTC",
+    "sr": 157,
+    "wc": false
+   },
+   {
+    "id": 15449,
+    "name": "Ferková Vanesa",
+    "year": "2011",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 228,
+    "wc": false
+   },
+   {
+    "id": 17292,
+    "name": "Gažová Anabela",
+    "year": "2011",
+    "club": "TK Slovan Bratislava",
+    "sr": 57,
+    "wc": false
+   },
+   {
+    "id": 20626,
+    "name": "Hlubíková Hana",
+    "year": "2012",
+    "club": "TC EMPIRE Trnava",
+    "sr": 141,
+    "wc": false
+   },
+   {
+    "id": 16050,
+    "name": "Holkovičová Karolína",
+    "year": "2011",
+    "club": "VTC Pezinok",
+    "sr": 71,
+    "wc": false
+   },
+   {
+    "id": 17756,
+    "name": "Horváthová Mária",
+    "year": "2011",
+    "club": "TK Slovan Bratislava",
+    "sr": 228,
+    "wc": false
+   },
+   {
+    "id": 14797,
+    "name": "Humajová Aneta",
+    "year": "2012",
+    "club": "TC Partizánske",
+    "sr": 247,
+    "wc": false
+   },
+   {
+    "id": 16159,
+    "name": "Chamillová Karolína",
+    "year": "2012",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 109,
+    "wc": false
+   },
+   {
+    "id": 14244,
+    "name": "Chrenková Eliška",
+    "year": "2011",
+    "club": "TC EMPIRE Trnava",
+    "sr": 85,
+    "wc": false
+   },
+   {
+    "id": 23177,
+    "name": "Jánošková Nela",
+    "year": "2012",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 298,
+    "wc": false
+   },
+   {
+    "id": 17268,
+    "name": "Jeric Hana Tereza",
+    "year": "2011",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 128,
+    "wc": false
+   },
+   {
+    "id": 20518,
+    "name": "John Michaela Diane",
+    "year": "2012",
+    "club": "TK Love 4 Tennis Bratislava",
+    "sr": 145,
+    "wc": false
+   },
+   {
+    "id": 15757,
+    "name": "Kapráliková Laura",
+    "year": "2012",
+    "club": "TK 77 Skalica",
+    "sr": 97,
+    "wc": false
+   },
+   {
+    "id": 18579,
+    "name": "Karcolová Ema",
+    "year": "2013",
+    "club": "TA Skalka Nitra",
+    "sr": 214,
+    "wc": false
+   },
+   {
+    "id": 23087,
+    "name": "Kontrová Sophia",
+    "year": "2012",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 414,
+    "wc": false
+   },
+   {
+    "id": 18906,
+    "name": "Križanská Michaela",
+    "year": "2013",
+    "club": "TK Slovan Bratislava",
+    "sr": 414,
+    "wc": false
+   },
+   {
+    "id": 16259,
+    "name": "Kukučková Ema",
+    "year": "2013",
+    "club": "TK Jednotka Bratislava",
+    "sr": 381,
+    "wc": false
+   },
+   {
+    "id": 15669,
+    "name": "Libáková Kamila",
+    "year": "2011",
+    "club": "TK Slovan Bratislava",
+    "sr": 60,
+    "wc": false
+   },
+   {
+    "id": 15758,
+    "name": "Pelikánová Emma",
+    "year": "2012",
+    "club": "TK 77 Skalica",
+    "sr": 291,
+    "wc": false
+   },
+   {
+    "id": 18546,
+    "name": "Petrovičová Lara",
+    "year": "2012",
+    "club": "TK 77 Skalica",
+    "sr": 92,
+    "wc": false
+   },
+   {
+    "id": 16502,
+    "name": "Raymonds Emily Oluchi",
+    "year": "2013",
+    "club": "TK Jednotka Bratislava",
+    "sr": 264,
+    "wc": false
+   },
+   {
+    "id": 18406,
+    "name": "Rodinová Viktória",
+    "year": "2013",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 146,
+    "wc": false
+   },
+   {
+    "id": 16134,
+    "name": "Skřivanová Nina",
+    "year": "2010",
+    "club": "DTŠ Nitra",
+    "sr": 58,
+    "wc": false
+   },
+   {
+    "id": 15667,
+    "name": "Slobodníková Terézia",
+    "year": "2012",
+    "club": "TK Slovan Bratislava",
+    "sr": 113,
+    "wc": false
+   },
+   {
+    "id": 17270,
+    "name": "Šramková Mia",
+    "year": "2013",
+    "club": "TK Jednotka Bratislava",
+    "sr": 96,
+    "wc": false
+   },
+   {
+    "id": 18198,
+    "name": "Sulíková Daniela",
+    "year": "2014",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 285,
+    "wc": false
+   },
+   {
+    "id": 17023,
+    "name": "Šullová Linda",
+    "year": "2013",
+    "club": "ŠK HSC Piešťany",
+    "sr": 414,
+    "wc": false
+   },
+   {
+    "id": 19533,
+    "name": "Šúryová Nina",
+    "year": "2014",
+    "club": "ŠK HSC Piešťany",
+    "sr": null,
+    "wc": false
+   },
+   {
+    "id": 15803,
+    "name": "Turoňová Tamara",
+    "year": "2012",
+    "club": "TK Elán Veľký Krtíš",
+    "sr": 121,
+    "wc": false
+   },
+   {
+    "id": 17083,
+    "name": "Urbanová Adela",
+    "year": "2010",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 92,
+    "wc": false
+   },
+   {
+    "id": 17298,
+    "name": "Vozárová Anna",
+    "year": "2012",
+    "club": "TK Love 4 Tennis Bratislava",
+    "sr": 123,
+    "wc": false
+   }
+  ],
+  "key": "11591-10",
+  "kat": "dorastenky",
+  "url": "https://www.etenis.sk/index.php?nav=terminovka&nav1=oficialni_detail&id_terminovka=11591&filtr_vek_kat=10"
  }
 ]

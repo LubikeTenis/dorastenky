@@ -35,7 +35,8 @@
    "ženy"
   ],
   "year": "97",
-  "club": "JH Tenis Akadémia Bratislava"
+  "club": "JH Tenis Akadémia Bratislava",
+  "region": "B"
  },
  "6026": {
   "name": "Hrunčáková Viktória",
@@ -132,6 +133,15 @@
   "year": "03",
   "club": "TC EMPIRE Trnava",
   "region": "Z"
+ },
+ "9829": {
+  "name": "Kužilová Nikola",
+  "categories": [
+   "ženy"
+  ],
+  "year": "05",
+  "club": "Tenis Komplex Košice",
+  "region": "V"
  },
  "9943": {
   "name": "Pláteníková Ela",
@@ -342,7 +352,8 @@
    "ženy"
   ],
   "year": "08",
-  "club": "TK Žilina"
+  "club": "TK Žilina",
+  "region": "S"
  },
  "11825": {
   "name": "Weiss Ema",
@@ -465,7 +476,8 @@
    "ženy"
   ],
   "year": "08",
-  "club": "TK Slovan Bratislava"
+  "club": "TK Slovan Bratislava",
+  "region": "B"
  },
  "12487": {
   "name": "Pecníková Jana",
@@ -540,7 +552,8 @@
    "ženy"
   ],
   "year": "09",
-  "club": "Detvianska TA"
+  "club": "Detvianska TA",
+  "region": "S"
  },
  "12946": {
   "name": "Košútová Lara",
@@ -559,7 +572,9 @@
   "name": "Uhrínová Simona",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "10",
+  "club": "TA Prešov"
  },
  "12984": {
   "name": "Kubalová Kristína",
@@ -598,7 +613,8 @@
    "ženy"
   ],
   "year": "09",
-  "club": "Lieskovský TK-LTC"
+  "club": "Lieskovský TK-LTC",
+  "region": "S"
  },
  "13091": {
   "name": "Fedorová Nikola",
@@ -844,7 +860,8 @@
    "ženy"
   ],
   "year": "08",
-  "club": "TK Slávia STU Bratislava"
+  "club": "TK Slávia STU Bratislava",
+  "region": "B"
  },
  "13996": {
   "name": "Gabrielová Ema",
@@ -875,7 +892,9 @@
   "name": "Cimmermannová Natália",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "09",
+  "club": "TC EMPIRE Trnava"
  },
  "14034": {
   "name": "Janáčiková Petra",
@@ -998,7 +1017,8 @@
    "ženy"
   ],
   "year": "11",
-  "club": "TK Slovan Bratislava"
+  "club": "TK Slovan Bratislava",
+  "region": "B"
  },
  "14267": {
   "name": "Szőllősy Ella",
@@ -1113,7 +1133,9 @@
   "name": "Lopuchovská Michaela",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TJ Sokol Prešov"
  },
  "14467": {
   "name": "Kamenská Viktória",
@@ -1177,7 +1199,8 @@
    "ženy"
   ],
   "year": "12",
-  "club": "TK Slovan Bratislava"
+  "club": "TK Slovan Bratislava",
+  "region": "B"
  },
  "14584": {
   "name": "Neštická Viktória",
@@ -1215,7 +1238,8 @@
    "ženy"
   ],
   "year": "09",
-  "club": "TK Kysucké Nové Mesto"
+  "club": "TK Kysucké Nové Mesto",
+  "region": "S"
  },
  "14679": {
   "name": "Blaškovičová Maruschka",
@@ -1342,6 +1366,15 @@
    "dorastenky"
   ]
  },
+ "15018": {
+  "name": "Šuchterová Nikki",
+  "categories": [
+   "ženy"
+  ],
+  "year": "08",
+  "club": "TK DRANaM Košice",
+  "region": "V"
+ },
  "15029": {
   "name": "Riszdorferová Sophia",
   "categories": [
@@ -1365,7 +1398,8 @@
    "ženy"
   ],
   "year": "09",
-  "club": "TK Slávia STU Bratislava"
+  "club": "TK Slávia STU Bratislava",
+  "region": "B"
  },
  "15083": {
   "name": "Zemanová Natália",
@@ -1388,7 +1422,10 @@
   "name": "Brestovičová Daniela",
   "categories": [
    "ženy"
-  ]
+  ],
+  "year": "06",
+  "club": "JH Tenis Akadémia Bratislava",
+  "region": "B"
  },
  "15126": {
   "name": "Nováková Simona",
@@ -1738,7 +1775,8 @@
    "ženy"
   ],
   "year": "09",
-  "club": "TK Tennis Classic Bratislava"
+  "club": "TK Tennis Classic Bratislava",
+  "region": "B"
  },
  "15617": {
   "name": "Bojkunová Martina",
@@ -1809,7 +1847,9 @@
   "name": "Bartáková Ella",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TK Slávia STU Bratislava"
  },
  "15741": {
   "name": "Nemec Timea Tara",
@@ -1818,7 +1858,8 @@
    "dorastenky"
   ],
   "year": "10",
-  "club": "TK Slovan Bratislava"
+  "club": "TK Slovan Bratislava",
+  "region": "B"
  },
  "15757": {
   "name": "Kapráliková Laura",
@@ -1845,7 +1886,8 @@
    "ženy"
   ],
   "year": "12",
-  "club": "TC Stupava"
+  "club": "TC Stupava",
+  "region": "B"
  },
  "15799": {
   "name": "Kováčiková Soňa",
@@ -2018,7 +2060,8 @@
    "ženy"
   ],
   "year": "11",
-  "club": "TK Nová Dubnica"
+  "club": "TK Nová Dubnica",
+  "region": "S"
  },
  "16159": {
   "name": "Chamillová Karolína",
@@ -2155,7 +2198,8 @@
    "ženy"
   ],
   "year": "12",
-  "club": "Lieskovský TK-LTC"
+  "club": "Lieskovský TK-LTC",
+  "region": "S"
  },
  "16602": {
   "name": "Michálková Ema",
@@ -2170,7 +2214,8 @@
    "ženy"
   ],
   "year": "12",
-  "club": "TK Love 4 Tennis Bratislava"
+  "club": "TK Love 4 Tennis Bratislava",
+  "region": "B"
  },
  "16638": {
   "name": "Novotná Nikol",
@@ -2390,7 +2435,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "12",
+  "club": "TJT Michalovce"
  },
  "17183": {
   "name": "Židková Miroslava",
@@ -2510,7 +2557,8 @@
    "ženy"
   ],
   "year": "11",
-  "club": "TK Slovan Bratislava"
+  "club": "TK Slovan Bratislava",
+  "region": "B"
  },
  "17524": {
   "name": "Jurgová Lucia",
@@ -2677,7 +2725,8 @@
    "ženy"
   ],
   "year": "12",
-  "club": "Lieskovský TK-LTC"
+  "club": "Lieskovský TK-LTC",
+  "region": "S"
  },
  "17946": {
   "name": "Goffová Sarah",
@@ -2726,6 +2775,14 @@
    "dorastenky"
   ]
  },
+ "18015": {
+  "name": "Vasiľová Dorothy",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TK 1901 Spišská Nová Ves"
+ },
  "18044": {
   "name": "Velits Natalie",
   "categories": [
@@ -2766,7 +2823,8 @@
    "ženy"
   ],
   "year": "10",
-  "club": "TK Tennis Classic Bratislava"
+  "club": "TK Tennis Classic Bratislava",
+  "region": "B"
  },
  "18281": {
   "name": "Dedíková Nela",
@@ -2822,7 +2880,8 @@
    "dorastenky"
   ],
   "year": "08",
-  "club": "TK Slávia STU Bratislava"
+  "club": "TK Slávia STU Bratislava",
+  "region": "B"
  },
  "18468": {
   "name": "Gregušová Marína",
@@ -2922,6 +2981,14 @@
   "categories": [
    "dorastenky"
   ]
+ },
+ "19236": {
+  "name": "Ocilková Olívia",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TK Kúpele Piešťany"
  },
  "19244": {
   "name": "Poľanská Andrea",
@@ -3121,7 +3188,8 @@
    "ženy"
   ],
   "year": "81",
-  "club": "Lieskovský TK-LTC"
+  "club": "Lieskovský TK-LTC",
+  "region": "S"
  },
  "21933": {
   "name": "Stebilová Sandra",

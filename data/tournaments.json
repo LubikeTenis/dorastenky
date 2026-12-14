@@ -2310,9 +2310,9 @@
   "key": "11288-12",
   "kat": "ženy",
   "season": 2027,
-  "complete": false,
-  "matches": 8,
-  "champion": null,
+  "complete": true,
+  "matches": 9,
+  "champion": "Kubalová Lilien",
   "url": "https://www.etenis.sk/index.php?nav=vysledky&nav1=vysledky2&id_terminovka=11288&filtr_vek_kat=12&filtr_sezona=2027"
  },
  {
@@ -2333,7 +2333,7 @@
   "kat": "ženy",
   "season": 2027,
   "complete": false,
-  "matches": 14,
+  "matches": 19,
   "champion": null,
   "url": "https://www.etenis.sk/index.php?nav=vysledky&nav1=vysledky2&id_terminovka=11385&filtr_vek_kat=12&filtr_sezona=2027"
  },
@@ -2355,7 +2355,7 @@
   "kat": "ženy",
   "season": 2027,
   "complete": false,
-  "matches": 9,
+  "matches": 15,
   "champion": null,
   "url": "https://www.etenis.sk/index.php?nav=vysledky&nav1=vysledky2&id_terminovka=11665&filtr_vek_kat=12&filtr_sezona=2027"
  }

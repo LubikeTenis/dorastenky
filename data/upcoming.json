@@ -2254,14 +2254,6 @@
     "wc": false
    },
    {
-    "id": 19533,
-    "name": "Šúryová Nina",
-    "year": "2014",
-    "club": "ŠK HSC Piešťany",
-    "sr": null,
-    "wc": false
-   },
-   {
     "id": 15803,
     "name": "Turoňová Tamara",
     "year": "2012",
@@ -2456,6 +2448,14 @@
     "year": "2012",
     "club": "TK Mladosť Košice",
     "sr": 111,
+    "wc": false
+   },
+   {
+    "id": 14581,
+    "name": "Filová Michaela",
+    "year": "2012",
+    "club": "TK Slovan Bratislava",
+    "sr": 45,
     "wc": false
    },
    {

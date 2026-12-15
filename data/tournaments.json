@@ -2332,9 +2332,9 @@
   "key": "11385-12",
   "kat": "ženy",
   "season": 2027,
-  "complete": false,
-  "matches": 19,
-  "champion": null,
+  "complete": true,
+  "matches": 20,
+  "champion": "Filová Michaela",
   "url": "https://www.etenis.sk/index.php?nav=vysledky&nav1=vysledky2&id_terminovka=11385&filtr_vek_kat=12&filtr_sezona=2027"
  },
  {
@@ -2354,9 +2354,9 @@
   "key": "11665-12",
   "kat": "ženy",
   "season": 2027,
-  "complete": false,
-  "matches": 15,
-  "champion": null,
+  "complete": true,
+  "matches": 16,
+  "champion": "Kužilová Kristína",
   "url": "https://www.etenis.sk/index.php?nav=vysledky&nav1=vysledky2&id_terminovka=11665&filtr_vek_kat=12&filtr_sezona=2027"
  }
 ]

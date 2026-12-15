@@ -1124,6 +1124,22 @@
     "wc": true
    },
    {
+    "id": 19304,
+    "name": "Maťošková Barbora",
+    "year": "2013",
+    "club": "TK Tvrdošín",
+    "sr": 414,
+    "wc": true
+   },
+   {
+    "id": 16035,
+    "name": "Bzdilíková Veronika",
+    "year": "2012",
+    "club": "TK ZZO Čadca",
+    "sr": 414,
+    "wc": true
+   },
+   {
     "id": 16550,
     "name": "Mutkovičová Amia",
     "year": "2014",
@@ -1144,14 +1160,6 @@
     "name": "Kučerová Martina",
     "year": "2014",
     "club": "Detvianska TA",
-    "sr": null,
-    "wc": true
-   },
-   {
-    "id": 21437,
-    "name": "Franeková Tamara",
-    "year": "2013",
-    "club": "TK Žilina",
     "sr": null,
     "wc": true
    },
@@ -1377,6 +1385,14 @@
     "wc": false
    },
    {
+    "id": 15362,
+    "name": "Romanová Natália",
+    "year": "2012",
+    "club": "TK Slovan Bratislava",
+    "sr": 104,
+    "wc": true
+   },
+   {
     "id": 15766,
     "name": "Juričkovičová Nina",
     "year": "2012",
@@ -1385,11 +1401,35 @@
     "wc": true
    },
    {
+    "id": 16159,
+    "name": "Chamillová Karolína",
+    "year": "2012",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 109,
+    "wc": true
+   },
+   {
     "id": 15356,
     "name": "Gróf Isabella",
     "year": "2013",
     "club": "TK Love 4 Tennis Bratislava",
     "sr": 120,
+    "wc": true
+   },
+   {
+    "id": 19084,
+    "name": "Halecká Ema",
+    "year": "2013",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 164,
+    "wc": true
+   },
+   {
+    "id": 16457,
+    "name": "Ščibranová Adela",
+    "year": "2013",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 210,
     "wc": true
    },
    {
@@ -1470,6 +1510,14 @@
     "wc": false
    },
    {
+    "id": 13639,
+    "name": "Rablánska Flóra",
+    "year": "2009",
+    "club": "Tenis team Nové Zámky",
+    "sr": 25,
+    "wc": true
+   },
+   {
     "id": 15029,
     "name": "Riszdorferová Sophia",
     "year": "2010",
@@ -1483,14 +1531,6 @@
     "year": "2009",
     "club": "LTK Leopoldov LTC",
     "sr": 28,
-    "wc": false
-   },
-   {
-    "id": 16135,
-    "name": "Rábeková Rebeka",
-    "year": "2010",
-    "club": "TA Skalka Nitra",
-    "sr": 30,
     "wc": false
    },
    {
@@ -1539,14 +1579,6 @@
     "year": "2010",
     "club": "DTŠ Nitra",
     "sr": 58,
-    "wc": false
-   },
-   {
-    "id": 14161,
-    "name": "Forgáčová Nela",
-    "year": "2011",
-    "club": "Tenis team Nové Zámky",
-    "sr": 64,
     "wc": false
    },
    {
@@ -1622,6 +1654,30 @@
     "wc": false
    },
    {
+    "id": 11939,
+    "name": "Klieštencová Klára",
+    "year": "2009",
+    "club": "ŠK HSC Piešťany",
+    "sr": 115,
+    "wc": false
+   },
+   {
+    "id": 15379,
+    "name": "Holovičová Tamara",
+    "year": "2012",
+    "club": "ŠK Blava 1928 J. Bohunice",
+    "sr": 133,
+    "wc": false
+   },
+   {
+    "id": 14505,
+    "name": "Štefanovičová Nela",
+    "year": "2011",
+    "club": "Tenis team Nové Zámky",
+    "sr": 133,
+    "wc": true
+   },
+   {
     "id": 17966,
     "name": "Černá Ema",
     "year": "2012",
@@ -1643,6 +1699,14 @@
     "year": "2012",
     "club": "ŠK HSC Piešťany",
     "sr": 184,
+    "wc": true
+   },
+   {
+    "id": 15402,
+    "name": "Brisudová Mishel",
+    "year": "2013",
+    "club": "ŠK Blava 1928 J. Bohunice",
+    "sr": 208,
     "wc": true
    },
    {
@@ -1864,15 +1928,7 @@
     "year": "2013",
     "club": "TK Mladosť Košice",
     "sr": 135,
-    "wc": true
-   },
-   {
-    "id": 16096,
-    "name": "Semanová Sára",
-    "year": "2012",
-    "club": "1. TC Humenné",
-    "sr": 136,
-    "wc": true
+    "wc": false
    },
    {
     "id": 16959,
@@ -1904,6 +1960,14 @@
     "year": "2013",
     "club": "TK Mladosť Košice",
     "sr": 228,
+    "wc": true
+   },
+   {
+    "id": 18015,
+    "name": "Vasiľová Dorothy",
+    "year": "2013",
+    "club": "TK 1901 Spišská Nová Ves",
+    "sr": null,
     "wc": true
    }
   ],
@@ -2659,6 +2723,14 @@
     "wc": false
    },
    {
+    "id": 14713,
+    "name": "Košická Nina",
+    "year": "2010",
+    "club": "TK Slovan Bratislava",
+    "sr": 7,
+    "wc": false
+   },
+   {
     "id": 16928,
     "name": "Košťálová Viktória",
     "year": "2012",
@@ -2808,14 +2880,6 @@
     "year": "2011",
     "club": "TA Prešov",
     "sr": 110,
-    "wc": false
-   },
-   {
-    "id": 16135,
-    "name": "Rábeková Rebeka",
-    "year": "2010",
-    "club": "TA Skalka Nitra",
-    "sr": 30,
     "wc": false
    },
    {

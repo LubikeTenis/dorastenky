@@ -372,7 +372,9 @@
   "name": "Klieštencová Klára",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "09",
+  "club": "ŠK HSC Piešťany"
  },
  "11964": {
   "name": "Sevald Nikol",
@@ -1156,7 +1158,9 @@
   "name": "Štefanovičová Nela",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "11",
+  "club": "Tenis team Nové Zámky"
  },
  "14509": {
   "name": "Méryová Nina",
@@ -1255,7 +1259,9 @@
   "name": "Košická Nina",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "10",
+  "club": "TK Slovan Bratislava"
  },
  "14753": {
   "name": "Jabrocká Daniela",
@@ -1562,7 +1568,9 @@
   "name": "Romanová Natália",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TK Slovan Bratislava"
  },
  "15365": {
   "name": "Gajdošechová Karin Júlia",
@@ -1576,7 +1584,9 @@
   "name": "Holovičová Tamara",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "ŠK Blava 1928 J. Bohunice"
  },
  "15383": {
   "name": "Polláková Timea",
@@ -1599,6 +1609,14 @@
   "year": "12",
   "club": "TK Mladosť Košice",
   "region": "V"
+ },
+ "15402": {
+  "name": "Brisudová Mishel",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "ŠK Blava 1928 J. Bohunice"
  },
  "15404": {
   "name": "Rožičová Monika",
@@ -1972,7 +1990,9 @@
   "name": "Bzdilíková Veronika",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TK ZZO Čadca"
  },
  "16050": {
   "name": "Holkovičová Karolína",
@@ -2142,7 +2162,9 @@
   "name": "Ščibranová Adela",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "13",
+  "club": "TK Slávia STU Bratislava"
  },
  "16488": {
   "name": "Ráczová Nela",
@@ -2959,7 +2981,9 @@
   "name": "Halecká Ema",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "13",
+  "club": "TK Slávia STU Bratislava"
  },
  "19159": {
   "name": "Kubincová Laura",
@@ -3001,7 +3025,9 @@
   "name": "Maťošková Barbora",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "13",
+  "club": "TK Tvrdošín"
  },
  "19310": {
   "name": "Lyžičiarová Radoslava",

@@ -64,14 +64,6 @@
     "wc": false
    },
    {
-    "id": 14790,
-    "name": "Skládalová Sofia",
-    "year": "2011",
-    "club": "Lieskovský TK-LTC",
-    "sr": 55,
-    "wc": false
-   },
-   {
     "id": 16585,
     "name": "Valentová Lea",
     "year": "2012",
@@ -109,14 +101,6 @@
     "year": "2010",
     "club": "TK Kysucké Nové Mesto",
     "sr": 98,
-    "wc": false
-   },
-   {
-    "id": 16977,
-    "name": "Luciaková Nina",
-    "year": "2013",
-    "club": "TK Kysucké Nové Mesto",
-    "sr": 113,
     "wc": false
    },
    {
@@ -221,7 +205,7 @@
     "year": "2013",
     "club": "ŠK Pepas Slovenská Ľupča",
     "sr": 364,
-    "wc": true
+    "wc": false
    },
    {
     "id": 19304,
@@ -252,14 +236,6 @@
     "name": "Ňáčiková Michaela",
     "year": "2014",
     "club": "TC Baseline Banská Bystrica",
-    "sr": null,
-    "wc": true
-   },
-   {
-    "id": 17528,
-    "name": "Kučerová Martina",
-    "year": "2014",
-    "club": "Detvianska TA",
     "sr": null,
     "wc": true
    },
@@ -533,11 +509,11 @@
     "wc": true
    },
    {
-    "id": 15365,
-    "name": "Gajdošechová Karin Júlia",
-    "year": "2013",
-    "club": "TK Slávia STU Bratislava",
-    "sr": 222,
+    "id": 17853,
+    "name": "Demeterová Paulína",
+    "year": "2014",
+    "club": "TK Slovan Bratislava",
+    "sr": null,
     "wc": true
    },
    {
@@ -569,14 +545,6 @@
   "contact": "Mgr. Matúš Kráľ",
   "entries_kind": "akceptácia",
   "entries": [
-   {
-    "id": 15511,
-    "name": "Hargašová Sofia",
-    "year": "2009",
-    "club": "ŠK HSC Piešťany",
-    "sr": 8,
-    "wc": false
-   },
    {
     "id": 13967,
     "name": "Moussa Aaliyah",
@@ -647,14 +615,6 @@
     "year": "2010",
     "club": "TK Kúpele Piešťany",
     "sr": 34,
-    "wc": false
-   },
-   {
-    "id": 15604,
-    "name": "Kutejová Klára",
-    "year": "2011",
-    "club": "ŠK HSC Piešťany",
-    "sr": 51,
     "wc": false
    },
    {
@@ -775,7 +735,7 @@
     "year": "2011",
     "club": "Tenis team Nové Zámky",
     "sr": 133,
-    "wc": true
+    "wc": false
    },
    {
     "id": 20626,
@@ -783,6 +743,14 @@
     "year": "2012",
     "club": "TC EMPIRE Trnava",
     "sr": 141,
+    "wc": false
+   },
+   {
+    "id": 14327,
+    "name": "Szekérová Viktória",
+    "year": "2010",
+    "club": "MŠO Štúrovo",
+    "sr": 146,
     "wc": true
    },
    {
@@ -818,10 +786,10 @@
     "wc": true
    },
    {
-    "id": 18460,
-    "name": "Lajdová Nina",
-    "year": "2015",
-    "club": "TC EMPIRE Trnava",
+    "id": 19533,
+    "name": "Šúryová Nina",
+    "year": "2014",
+    "club": "ŠK HSC Piešťany",
     "sr": null,
     "wc": true
    }
@@ -2204,14 +2172,6 @@
     "year": "2012",
     "club": "Tenis team Nové Zámky",
     "sr": 53,
-    "wc": false
-   },
-   {
-    "id": 17176,
-    "name": "Vargová Vanesa",
-    "year": "2012",
-    "club": "TJT Michalovce",
-    "sr": 143,
     "wc": false
    },
    {

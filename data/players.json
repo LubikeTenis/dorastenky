@@ -1072,7 +1072,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "10",
+  "club": "MŠO Štúrovo"
  },
  "14336": {
   "name": "Daubnerová Ivana",
@@ -2719,6 +2721,14 @@
   "categories": [
    "dorastenky"
   ]
+ },
+ "17853": {
+  "name": "Demeterová Paulína",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "14",
+  "club": "TK Slovan Bratislava"
  },
  "17872": {
   "name": "Harabinová Maja",

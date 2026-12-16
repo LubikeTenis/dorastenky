@@ -320,6 +320,15 @@
   "club": "ŠK HSC Piešťany",
   "region": "Z"
  },
+ "11599": {
+  "name": "Kučíková Kiara Nina",
+  "categories": [
+   "ženy"
+  ],
+  "year": "07",
+  "club": "TC EMPIRE Trnava",
+  "region": "Z"
+ },
  "11618": {
   "name": "Konderlová Natália",
   "categories": [
@@ -2331,7 +2340,9 @@
   "name": "Sliacka Nela",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "13",
+  "club": "Fresh club Zvolen"
  },
  "16909": {
   "name": "Tokošová Viktória",
@@ -2797,6 +2808,14 @@
    "dorastenky"
   ]
  },
+ "18009": {
+  "name": "Malegová Lenka",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "14",
+  "club": "TK Slávia UPJŠ Košice"
+ },
  "18015": {
   "name": "Vasiľová Dorothy",
   "categories": [
@@ -2894,6 +2913,14 @@
   "year": "12",
   "club": "Inter Bratislava",
   "region": "B"
+ },
+ "18460": {
+  "name": "Lajdová Nina",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "15",
+  "club": "TC EMPIRE Trnava"
  },
  "18463": {
   "name": "Jaškovičová Izabella",

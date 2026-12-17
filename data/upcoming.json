@@ -88,14 +88,6 @@
     "wc": false
    },
    {
-    "id": 18296,
-    "name": "Kašparová Hanka",
-    "year": "2012",
-    "club": "TC Baseline Banská Bystrica",
-    "sr": 90,
-    "wc": false
-   },
-   {
     "id": 14232,
     "name": "Rešovská Daniela",
     "year": "2010",
@@ -206,14 +198,6 @@
     "club": "ŠK Pepas Slovenská Ľupča",
     "sr": 364,
     "wc": false
-   },
-   {
-    "id": 19304,
-    "name": "Maťošková Barbora",
-    "year": "2013",
-    "club": "TK Tvrdošín",
-    "sr": 414,
-    "wc": true
    },
    {
     "id": 16035,
@@ -357,27 +341,11 @@
     "wc": false
    },
    {
-    "id": 14433,
-    "name": "Sláviková Lea",
-    "year": "2010",
-    "club": "TK Petržalka",
-    "sr": 54,
-    "wc": false
-   },
-   {
     "id": 17292,
     "name": "Gažová Anabela",
     "year": "2011",
     "club": "TK Slovan Bratislava",
     "sr": 57,
-    "wc": false
-   },
-   {
-    "id": 15494,
-    "name": "Janošková Alexandra",
-    "year": "2012",
-    "club": "TK Slovan Bratislava",
-    "sr": 59,
     "wc": false
    },
    {
@@ -437,14 +405,6 @@
     "wc": false
    },
    {
-    "id": 17083,
-    "name": "Urbanová Adela",
-    "year": "2010",
-    "club": "TK Slávia STU Bratislava",
-    "sr": 92,
-    "wc": false
-   },
-   {
     "id": 17270,
     "name": "Šramková Mia",
     "year": "2013",
@@ -466,7 +426,7 @@
     "year": "2012",
     "club": "TK Slovan Bratislava",
     "sr": 104,
-    "wc": true
+    "wc": false
    },
    {
     "id": 15766,
@@ -474,7 +434,7 @@
     "year": "2012",
     "club": "TC Stupava",
     "sr": 105,
-    "wc": true
+    "wc": false
    },
    {
     "id": 16159,
@@ -482,6 +442,14 @@
     "year": "2012",
     "club": "TK Slávia STU Bratislava",
     "sr": 109,
+    "wc": false
+   },
+   {
+    "id": 15667,
+    "name": "Slobodníková Terézia",
+    "year": "2012",
+    "club": "TK Slovan Bratislava",
+    "sr": 113,
     "wc": true
    },
    {
@@ -490,6 +458,14 @@
     "year": "2013",
     "club": "TK Love 4 Tennis Bratislava",
     "sr": 120,
+    "wc": true
+   },
+   {
+    "id": 15329,
+    "name": "Diková Kristína",
+    "year": "2011",
+    "club": "TK Slovan Bratislava",
+    "sr": 121,
     "wc": true
    },
    {
@@ -506,6 +482,14 @@
     "year": "2013",
     "club": "TK Slávia STU Bratislava",
     "sr": 210,
+    "wc": true
+   },
+   {
+    "id": 23087,
+    "name": "Kontrová Sophia",
+    "year": "2012",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 414,
     "wc": true
    },
    {
@@ -650,14 +634,6 @@
     "wc": false
    },
    {
-    "id": 14244,
-    "name": "Chrenková Eliška",
-    "year": "2011",
-    "club": "TC EMPIRE Trnava",
-    "sr": 85,
-    "wc": false
-   },
-   {
     "id": 15466,
     "name": "Gajdošová Michaela",
     "year": "2009",
@@ -781,6 +757,14 @@
     "id": 17763,
     "name": "Škrabáková Victoria",
     "year": "2014",
+    "club": "TC EMPIRE Trnava",
+    "sr": null,
+    "wc": true
+   },
+   {
+    "id": 18460,
+    "name": "Lajdová Nina",
+    "year": "2015",
     "club": "TC EMPIRE Trnava",
     "sr": null,
     "wc": true
@@ -943,14 +927,6 @@
     "wc": false
    },
    {
-    "id": 13973,
-    "name": "Daňková Alexandra",
-    "year": "2011",
-    "club": "TK Slávia UPJŠ Košice",
-    "sr": 91,
-    "wc": false
-   },
-   {
     "id": 15274,
     "name": "Pribulová Vanessa",
     "year": "2011",
@@ -1012,7 +988,7 @@
     "year": "2012",
     "club": "1. TC Humenné",
     "sr": 136,
-    "wc": true
+    "wc": false
    },
    {
     "id": 14439,
@@ -1020,6 +996,14 @@
     "year": "2012",
     "club": "TJ Sokol Prešov",
     "sr": 157,
+    "wc": true
+   },
+   {
+    "id": 15491,
+    "name": "Zajacová Zara",
+    "year": "2010",
+    "club": "Profitennis Academy Prešov",
+    "sr": 162,
     "wc": true
    },
    {
@@ -1370,6 +1354,14 @@
     "wc": false
    },
    {
+    "id": 19099,
+    "name": "Remeníková Zara",
+    "year": "2014",
+    "club": "TK Love 4 Tennis Bratislava",
+    "sr": null,
+    "wc": false
+   },
+   {
     "id": 18406,
     "name": "Rodinová Viktória",
     "year": "2013",
@@ -1556,6 +1548,14 @@
     "year": "2012",
     "club": "Inter Bratislava",
     "sr": 84,
+    "wc": false
+   },
+   {
+    "id": 14575,
+    "name": "Dekanová Romana",
+    "year": "2011",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 17,
     "wc": false
    },
    {

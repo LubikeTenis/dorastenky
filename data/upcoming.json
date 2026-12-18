@@ -7,7 +7,7 @@
   "class": "Halové regionálne majstrovstvá",
   "organizer": "Lieskovský TK-LTC",
   "region": "S",
-  "status": "akceptácia",
+  "status": "vyžrebované",
   "organizer_full": "Lieskovský TK-LTC",
   "class_full": "Halové regionálne majstrovstvá",
   "surface": "Green set",
@@ -136,14 +136,6 @@
     "wc": false
    },
    {
-    "id": 16667,
-    "name": "Janáková Zoe",
-    "year": "2012",
-    "club": "Lieskovský TK-LTC",
-    "sr": 184,
-    "wc": false
-   },
-   {
     "id": 17896,
     "name": "Machavová Mia",
     "year": "2014",
@@ -232,6 +224,189 @@
     "wc": true
    }
   ],
+  "draw": {
+   "size": 32,
+   "slots": [
+    {
+     "id": 13595,
+     "name": "Lilien Kubalová",
+     "seed": "1"
+    },
+    {
+     "id": null,
+     "name": "BYE",
+     "seed": null
+    },
+    {
+     "id": 12736,
+     "name": "Nela Tužinská",
+     "seed": null
+    },
+    {
+     "id": 16861,
+     "name": "Nela Sliacka",
+     "seed": null
+    },
+    {
+     "id": 17731,
+     "name": "Anabela Šimová",
+     "seed": null
+    },
+    {
+     "id": 16548,
+     "name": "Michaela Ňáčiková",
+     "seed": null
+    },
+    {
+     "id": 15803,
+     "name": "Tamara Turoňová",
+     "seed": null
+    },
+    {
+     "id": 13610,
+     "name": "Simona Novotná",
+     "seed": "5-8"
+    },
+    {
+     "id": 12943,
+     "name": "Sofia Červenková",
+     "seed": "3-4"
+    },
+    {
+     "id": null,
+     "name": "BYE",
+     "seed": null
+    },
+    {
+     "id": 16550,
+     "name": "Amia Mutkovičová",
+     "seed": null
+    },
+    {
+     "id": 17309,
+     "name": "Chiara Holecová",
+     "seed": null
+    },
+    {
+     "id": 19490,
+     "name": "Sára Pajtášová",
+     "seed": null
+    },
+    {
+     "id": 14232,
+     "name": "Daniela Rešovská",
+     "seed": null
+    },
+    {
+     "id": null,
+     "name": "BYE",
+     "seed": null
+    },
+    {
+     "id": 13087,
+     "name": "Alena Uherčíková",
+     "seed": "5-8"
+    },
+    {
+     "id": null,
+     "name": "BYE",
+     "seed": null
+    },
+    {
+     "id": 16585,
+     "name": "Lea Valentová",
+     "seed": "5-8"
+    },
+    {
+     "id": 16035,
+     "name": "Veronika Bzdilíková",
+     "seed": null
+    },
+    {
+     "id": 16638,
+     "name": "Nikol Novotná",
+     "seed": null
+    },
+    {
+     "id": 17886,
+     "name": "Kristína Orolínová",
+     "seed": null
+    },
+    {
+     "id": 14657,
+     "name": "Kristina Banová",
+     "seed": null
+    },
+    {
+     "id": null,
+     "name": "BYE",
+     "seed": null
+    },
+    {
+     "id": 16144,
+     "name": "Eliška Kebísková",
+     "seed": "3-4"
+    },
+    {
+     "id": 13393,
+     "name": "Dominika Pavlovičová",
+     "seed": "5-8"
+    },
+    {
+     "id": 17612,
+     "name": "Lenka Madliaková",
+     "seed": null
+    },
+    {
+     "id": 16139,
+     "name": "Nikola Blašková",
+     "seed": null
+    },
+    {
+     "id": 18636,
+     "name": "Sofia Sabóová",
+     "seed": null
+    },
+    {
+     "id": 16729,
+     "name": "Lea Lukáčiková",
+     "seed": null
+    },
+    {
+     "id": 17896,
+     "name": "Mia Machavová",
+     "seed": null
+    },
+    {
+     "id": null,
+     "name": "BYE",
+     "seed": null
+    },
+    {
+     "id": 13833,
+     "name": "Adela Palanová",
+     "seed": "2"
+    }
+   ],
+   "times": [
+    "2026-12-20 08:30",
+    "2026-12-19 08:30",
+    "2026-12-19 09:30",
+    "2026-12-19 10:45",
+    "2026-12-20 08:30",
+    "2026-12-19 12:15",
+    "2026-12-19 12:15",
+    "2026-12-20 09:45",
+    "2026-12-20 09:45",
+    "2026-12-19 10:45",
+    "2026-12-19 09:30",
+    "2026-12-20 11:15",
+    "2026-12-19 13:45",
+    "2026-12-19 13:45",
+    "2026-12-19 08:30",
+    "2026-12-20 11:15"
+   ]
+  },
   "key": "11289-10",
   "kat": "dorastenky",
   "url": "https://www.etenis.sk/index.php?nav=terminovka&nav1=oficialni_detail&id_terminovka=11289&filtr_vek_kat=10"
@@ -244,7 +419,7 @@
   "class": "Halové regionálne majstrovstvá",
   "organizer": "TK Slávia STU Bratislava",
   "region": "B",
-  "status": "akceptácia",
+  "status": "vyžrebované",
   "organizer_full": "TK Slávia STU Bratislava",
   "class_full": "Halové regionálne majstrovstvá",
   "surface": "Antuka",
@@ -258,14 +433,6 @@
     "year": "2010",
     "club": "TK Slávia STU Bratislava",
     "sr": 10,
-    "wc": false
-   },
-   {
-    "id": 13410,
-    "name": "Gombáriková Lea",
-    "year": "2010",
-    "club": "TK Slovan Bratislava",
-    "sr": 14,
     "wc": false
    },
    {
@@ -450,7 +617,7 @@
     "year": "2012",
     "club": "TK Slovan Bratislava",
     "sr": 113,
-    "wc": true
+    "wc": false
    },
    {
     "id": 15356,
@@ -466,6 +633,14 @@
     "year": "2011",
     "club": "TK Slovan Bratislava",
     "sr": 121,
+    "wc": true
+   },
+   {
+    "id": 15741,
+    "name": "Nemec Timea Tara",
+    "year": "2010",
+    "club": "TK Slovan Bratislava",
+    "sr": 125,
     "wc": true
    },
    {
@@ -509,6 +684,189 @@
     "wc": true
    }
   ],
+  "draw": {
+   "size": 32,
+   "slots": [
+    {
+     "id": 15265,
+     "name": "Tereza Černáková",
+     "seed": "1"
+    },
+    {
+     "id": 15329,
+     "name": "Kristína Diková",
+     "seed": null
+    },
+    {
+     "id": 23087,
+     "name": "Sophia Kontrová",
+     "seed": null
+    },
+    {
+     "id": 15356,
+     "name": "Isabella Gróf",
+     "seed": null
+    },
+    {
+     "id": 18420,
+     "name": "Lucia Debnárová",
+     "seed": null
+    },
+    {
+     "id": 16159,
+     "name": "Karolína Chamillová",
+     "seed": null
+    },
+    {
+     "id": 16050,
+     "name": "Karolína Holkovičová",
+     "seed": null
+    },
+    {
+     "id": 14198,
+     "name": "Nela Hlucháňová",
+     "seed": "5-8"
+    },
+    {
+     "id": 17692,
+     "name": "Ela Mojžišová",
+     "seed": "3-4"
+    },
+    {
+     "id": 17270,
+     "name": "Mia Šramková",
+     "seed": null
+    },
+    {
+     "id": 14581,
+     "name": "Michaela Filová",
+     "seed": null
+    },
+    {
+     "id": 15669,
+     "name": "Kamila Libáková",
+     "seed": null
+    },
+    {
+     "id": 17490,
+     "name": "Isabella Shenová",
+     "seed": null
+    },
+    {
+     "id": 15362,
+     "name": "Natália Romanová",
+     "seed": null
+    },
+    {
+     "id": 19084,
+     "name": "Ema Halecká",
+     "seed": null
+    },
+    {
+     "id": 14265,
+     "name": "Viktória Terézia Bab",
+     "seed": "5-8"
+    },
+    {
+     "id": 15493,
+     "name": "Sofia Gašparíková",
+     "seed": "5-8"
+    },
+    {
+     "id": 16457,
+     "name": "Adela Ščibranová",
+     "seed": null
+    },
+    {
+     "id": 15271,
+     "name": "Nela Ščibranová",
+     "seed": null
+    },
+    {
+     "id": 18468,
+     "name": "Marína Gregušová",
+     "seed": null
+    },
+    {
+     "id": 17107,
+     "name": "Isabella Blahutiaková",
+     "seed": null
+    },
+    {
+     "id": 15766,
+     "name": "Nina Juričkovičová",
+     "seed": null
+    },
+    {
+     "id": 16723,
+     "name": "Amélia Rišková",
+     "seed": null
+    },
+    {
+     "id": 16188,
+     "name": "Diana Kadlečíková",
+     "seed": "3-4"
+    },
+    {
+     "id": 15076,
+     "name": "Sofia Baánová",
+     "seed": "5-8"
+    },
+    {
+     "id": 17078,
+     "name": "Hana Černáková",
+     "seed": null
+    },
+    {
+     "id": 16634,
+     "name": "Vera Houdek",
+     "seed": null
+    },
+    {
+     "id": 15741,
+     "name": "Timea Tara Nemec",
+     "seed": null
+    },
+    {
+     "id": 15667,
+     "name": "Terézia Slobodníková",
+     "seed": null
+    },
+    {
+     "id": 17853,
+     "name": "Paulína Demeterová",
+     "seed": null
+    },
+    {
+     "id": 17292,
+     "name": "Anabela Gažová",
+     "seed": null
+    },
+    {
+     "id": 11986,
+     "name": "Lujza Zimenová",
+     "seed": "2"
+    }
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
   "key": "11381-10",
   "kat": "dorastenky",
   "url": "https://www.etenis.sk/index.php?nav=terminovka&nav1=oficialni_detail&id_terminovka=11381&filtr_vek_kat=10"
@@ -521,7 +879,7 @@
   "class": "Halové regionálne majstrovstvá",
   "organizer": "Tenis team Nové Zámky",
   "region": "Z",
-  "status": "akceptácia",
+  "status": "vyžrebované",
   "organizer_full": "Tenis team Nové Zámky",
   "class_full": "Halové regionálne majstrovstvá",
   "surface": "Hard court",
@@ -631,14 +989,6 @@
     "year": "2012",
     "club": "Tenis team Nové Zámky",
     "sr": 81,
-    "wc": false
-   },
-   {
-    "id": 15466,
-    "name": "Gajdošová Michaela",
-    "year": "2009",
-    "club": "TK Slovan Galanta",
-    "sr": 92,
     "wc": false
    },
    {
@@ -778,6 +1128,189 @@
     "wc": true
    }
   ],
+  "draw": {
+   "size": 32,
+   "slots": [
+    {
+     "id": 13967,
+     "name": "Aaliyah Moussa",
+     "seed": "1"
+    },
+    {
+     "id": null,
+     "name": "BYE",
+     "seed": null
+    },
+    {
+     "id": 16052,
+     "name": "Eliška Švachová",
+     "seed": null
+    },
+    {
+     "id": 16928,
+     "name": "Viktória Košťálová",
+     "seed": null
+    },
+    {
+     "id": 16919,
+     "name": "Adela Górna",
+     "seed": null
+    },
+    {
+     "id": 15402,
+     "name": "Mishel Brisudová",
+     "seed": null
+    },
+    {
+     "id": 15083,
+     "name": "Natália Zemanová",
+     "seed": null
+    },
+    {
+     "id": 17987,
+     "name": "Stella Škodáček",
+     "seed": "5-8"
+    },
+    {
+     "id": 15404,
+     "name": "Monika Rožičová",
+     "seed": "3-4"
+    },
+    {
+     "id": 14327,
+     "name": "Viktória Szekérová",
+     "seed": null
+    },
+    {
+     "id": 11939,
+     "name": "Klára Klieštencová",
+     "seed": null
+    },
+    {
+     "id": 17457,
+     "name": "Nina Erbanová",
+     "seed": null
+    },
+    {
+     "id": 18460,
+     "name": "Nina Lajdová",
+     "seed": null
+    },
+    {
+     "id": 15379,
+     "name": "Tamara Holovičová",
+     "seed": null
+    },
+    {
+     "id": 15757,
+     "name": "Laura Kapráliková",
+     "seed": null
+    },
+    {
+     "id": 13639,
+     "name": "Flóra Rablánska",
+     "seed": "5-8"
+    },
+    {
+     "id": 12199,
+     "name": "Sofia Kyjaci",
+     "seed": "5-8"
+    },
+    {
+     "id": 15084,
+     "name": "Tamara Tarasovičová",
+     "seed": null
+    },
+    {
+     "id": 19533,
+     "name": "Nina Šúryová",
+     "seed": null
+    },
+    {
+     "id": 14505,
+     "name": "Nela Štefanovičová",
+     "seed": null
+    },
+    {
+     "id": 16688,
+     "name": "Viktória Valičeková",
+     "seed": null
+    },
+    {
+     "id": 20626,
+     "name": "Hana Hlubíková",
+     "seed": null
+    },
+    {
+     "id": 17984,
+     "name": "Michaela Halina Hrajnohová",
+     "seed": null
+    },
+    {
+     "id": 14679,
+     "name": "Maruschka Blaškovičová",
+     "seed": "3-4"
+    },
+    {
+     "id": 15029,
+     "name": "Sophia Riszdorferová",
+     "seed": "5-8"
+    },
+    {
+     "id": 14267,
+     "name": "Ella Szőllősy",
+     "seed": null
+    },
+    {
+     "id": 16134,
+     "name": "Nina Skřivanová",
+     "seed": null
+    },
+    {
+     "id": 16214,
+     "name": "Natália Kutejová",
+     "seed": null
+    },
+    {
+     "id": 18546,
+     "name": "Lara Petrovičová",
+     "seed": null
+    },
+    {
+     "id": 17763,
+     "name": "Victoria Škrabáková",
+     "seed": null
+    },
+    {
+     "id": null,
+     "name": "BYE",
+     "seed": null
+    },
+    {
+     "id": 13528,
+     "name": "Sofia Sedláková",
+     "seed": "2"
+    }
+   ],
+   "times": [
+    "2026-12-20 09:00",
+    "2026-12-19 09:00",
+    "2026-12-19 09:00",
+    "2026-12-19 09:00",
+    "2026-12-19 10:15",
+    "2026-12-19 10:15",
+    "2026-12-19 10:15",
+    "2026-12-19 11:30",
+    "2026-12-19 11:30",
+    "2026-12-19 11:30",
+    "2026-12-19 12:45",
+    "2026-12-19 12:45",
+    "2026-12-19 12:45",
+    "2026-12-19 14:00",
+    "2026-12-19 14:00",
+    "2026-12-20 11:30"
+   ]
+  },
   "key": "11430-10",
   "kat": "dorastenky",
   "url": "https://www.etenis.sk/index.php?nav=terminovka&nav1=oficialni_detail&id_terminovka=11430&filtr_vek_kat=10"
@@ -790,7 +1323,7 @@
   "class": "Halové regionálne majstrovstvá",
   "organizer": "Východoslovenský tenisový zväz",
   "region": "V",
-  "status": "akceptácia",
+  "status": "vyžrebované",
   "organizer_full": "Východoslovenský tenisový zväz",
   "class_full": "Halové regionálne majstrovstvá",
   "surface": "Hard court",
@@ -884,14 +1417,6 @@
     "year": "2011",
     "club": "TK Slávia UPJŠ Košice",
     "sr": 72,
-    "wc": false
-   },
-   {
-    "id": 16815,
-    "name": "Mlynarčíková Elisa",
-    "year": "2012",
-    "club": "TK DRANaM Košice",
-    "sr": 77,
     "wc": false
    },
    {
@@ -1015,6 +1540,14 @@
     "wc": true
    },
    {
+    "id": 20277,
+    "name": "Benejová Lea",
+    "year": "2012",
+    "club": "1. TC Humenné",
+    "sr": 182,
+    "wc": false
+   },
+   {
     "id": 17266,
     "name": "Volfová Lara",
     "year": "2012",
@@ -1055,6 +1588,189 @@
     "wc": true
    }
   ],
+  "draw": {
+   "size": 32,
+   "slots": [
+    {
+     "id": 12940,
+     "name": "Kristína Kužilová",
+     "seed": "1"
+    },
+    {
+     "id": 15729,
+     "name": "Olívia Erdélyi",
+     "seed": null
+    },
+    {
+     "id": 15799,
+     "name": "Soňa Kováčiková",
+     "seed": null
+    },
+    {
+     "id": 14855,
+     "name": "Emma Grigeľová",
+     "seed": null
+    },
+    {
+     "id": 16959,
+     "name": "Ema Kaľavská",
+     "seed": null
+    },
+    {
+     "id": 15276,
+     "name": "Natália Megan Minichová",
+     "seed": null
+    },
+    {
+     "id": 15491,
+     "name": "Zara Zajacová",
+     "seed": null
+    },
+    {
+     "id": 14359,
+     "name": "Sophia Laura Stanková",
+     "seed": "5-8"
+    },
+    {
+     "id": 14276,
+     "name": "Veronika Vasilisková",
+     "seed": "3-4"
+    },
+    {
+     "id": 17264,
+     "name": "Jana Keršáková",
+     "seed": null
+    },
+    {
+     "id": 15454,
+     "name": "Barbora Bérešová",
+     "seed": null
+    },
+    {
+     "id": 14605,
+     "name": "Sofia Mia Sabová",
+     "seed": null
+    },
+    {
+     "id": 14272,
+     "name": "Sofia Mihalovičová",
+     "seed": null
+    },
+    {
+     "id": 15274,
+     "name": "Vanessa Pribulová",
+     "seed": null
+    },
+    {
+     "id": 16096,
+     "name": "Sára Semanová",
+     "seed": null
+    },
+    {
+     "id": 16293,
+     "name": "Nina Skupeňová",
+     "seed": "5-8"
+    },
+    {
+     "id": 18382,
+     "name": "Alica Beličáková",
+     "seed": "5-8"
+    },
+    {
+     "id": 15440,
+     "name": "Izabela Tajtáková",
+     "seed": null
+    },
+    {
+     "id": 18015,
+     "name": "Dorothy Vasiľová",
+     "seed": null
+    },
+    {
+     "id": 18009,
+     "name": "Lenka Malegová",
+     "seed": null
+    },
+    {
+     "id": 17946,
+     "name": "Sarah Goffová",
+     "seed": null
+    },
+    {
+     "id": 15618,
+     "name": "Nella Sofie Demčáková",
+     "seed": null
+    },
+    {
+     "id": 15396,
+     "name": "Tamara Fialová",
+     "seed": null
+    },
+    {
+     "id": 13946,
+     "name": "Sarah Šteinerová",
+     "seed": "3-4"
+    },
+    {
+     "id": 14034,
+     "name": "Petra Janáčiková",
+     "seed": "5-8"
+    },
+    {
+     "id": 17266,
+     "name": "Lara Volfová",
+     "seed": null
+    },
+    {
+     "id": 14439,
+     "name": "Michaela Lopuchovská",
+     "seed": null
+    },
+    {
+     "id": 20277,
+     "name": "Lea Benejová",
+     "seed": null
+    },
+    {
+     "id": 14500,
+     "name": "Lea Olívia Tomášová",
+     "seed": null
+    },
+    {
+     "id": 15141,
+     "name": "Nina Jedináková",
+     "seed": null
+    },
+    {
+     "id": 15442,
+     "name": "Nina Lišková",
+     "seed": null
+    },
+    {
+     "id": 18851,
+     "name": "Tamara Riesová",
+     "seed": "2"
+    }
+   ],
+   "times": [
+    "2026-12-19 12:00",
+    "2026-12-19 12:00",
+    "2026-12-19 12:00",
+    "2026-12-19 12:00",
+    "2026-12-19 14:00",
+    "2026-12-19 14:00",
+    "2026-12-19 14:00",
+    "2026-12-19 14:00",
+    "2026-12-19 15:00",
+    "2026-12-19 15:00",
+    "2026-12-19 15:00",
+    "2026-12-19 15:00",
+    "2026-12-19 13:00",
+    "2026-12-19 13:00",
+    "2026-12-19 13:00",
+    "2026-12-19 13:00"
+   ]
+  },
   "key": "11663-10",
   "kat": "dorastenky",
   "url": "https://www.etenis.sk/index.php?nav=terminovka&nav1=oficialni_detail&id_terminovka=11663&filtr_vek_kat=10"

@@ -1087,7 +1087,9 @@
   "name": "Hudačeková Tamara",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "11",
+  "club": "TC Baseline Banská Bystrica"
  },
  "14347": {
   "name": "Grešová Nina",
@@ -1177,7 +1179,9 @@
   "name": "Méryová Nina",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "09",
+  "club": "JJ Tenis Trnava"
  },
  "14526": {
   "name": "Halásová Lucia",
@@ -1244,7 +1248,9 @@
   "name": "Haríková Ema",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "Lieskovský TK-LTC"
  },
  "14657": {
   "name": "Banová Kristina",
@@ -1762,7 +1768,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "10",
+  "club": "Lieskovský TK-LTC"
  },
  "15548": {
   "name": "Bugárová Hana",
@@ -1786,7 +1794,9 @@
   "name": "Jamrichová Zuzana",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "11",
+  "club": "Slávia Trnava"
  },
  "15604": {
   "name": "Kutejová Klára",
@@ -2692,7 +2702,9 @@
   "name": "Ukropová Nina",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TK Žilina"
  },
  "17756": {
   "name": "Horváthová Mária",
@@ -3035,6 +3047,14 @@
   "categories": [
    "dorastenky"
   ]
+ },
+ "19163": {
+  "name": "Barteková Zara",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "15",
+  "club": "ŠK HSC Piešťany"
  },
  "19179": {
   "name": "Boyko Viktoriia",

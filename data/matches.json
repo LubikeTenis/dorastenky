@@ -51727,6 +51727,75 @@
   "walkover": false
  },
  {
+  "key": "11289-10-QF-13393-13833",
+  "tournament": "11289-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "QF",
+  "block": 8,
+  "p1": {
+   "id": 13393,
+   "name": "Pavlovičová Dominika",
+   "seed": null
+  },
+  "p2": {
+   "id": 13833,
+   "name": "Palanová Adela",
+   "seed": null
+  },
+  "winner_id": 13833,
+  "score": "6:2 6:1",
+  "walkover": false
+ },
+ {
+  "key": "11289-10-QF-13595-13610",
+  "tournament": "11289-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "QF",
+  "block": 8,
+  "p1": {
+   "id": 13595,
+   "name": "Kubalová Lilien",
+   "seed": null
+  },
+  "p2": {
+   "id": 13610,
+   "name": "Novotná Simona",
+   "seed": null
+  },
+  "winner_id": 13595,
+  "score": "6:2 6:2",
+  "walkover": false
+ },
+ {
+  "key": "11289-10-QF-17309-13087",
+  "tournament": "11289-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "QF",
+  "block": 8,
+  "p1": {
+   "id": 17309,
+   "name": "Holecová Chiara",
+   "seed": null
+  },
+  "p2": {
+   "id": 13087,
+   "name": "Uherčíková Alena",
+   "seed": null
+  },
+  "winner_id": 13087,
+  "score": "4:3 skr",
+  "walkover": false
+ },
+ {
   "key": "11289-10-R16-12943-17309",
   "tournament": "11289-10",
   "kat": "dorastenky",
@@ -51746,6 +51815,29 @@
    "seed": null
   },
   "winner_id": 17309,
+  "score": "6:1 6:3",
+  "walkover": false
+ },
+ {
+  "key": "11289-10-R16-13393-16139",
+  "tournament": "11289-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 13393,
+   "name": "Pavlovičová Dominika",
+   "seed": null
+  },
+  "p2": {
+   "id": 16139,
+   "name": "Blašková Nikola",
+   "seed": null
+  },
+  "winner_id": 13393,
   "score": "6:1 6:3",
   "walkover": false
  },
@@ -51770,6 +51862,98 @@
   },
   "winner_id": 13595,
   "score": "6:1 6:2",
+  "walkover": false
+ },
+ {
+  "key": "11289-10-R16-14657-16144",
+  "tournament": "11289-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 14657,
+   "name": "Banová Kristina",
+   "seed": null
+  },
+  "p2": {
+   "id": 16144,
+   "name": "Kebísková Eliška",
+   "seed": null
+  },
+  "winner_id": 16144,
+  "score": "6:1 6:0",
+  "walkover": false
+ },
+ {
+  "key": "11289-10-R16-16548-13610",
+  "tournament": "11289-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 16548,
+   "name": "Ňáčiková Michaela",
+   "seed": null
+  },
+  "p2": {
+   "id": 13610,
+   "name": "Novotná Simona",
+   "seed": null
+  },
+  "winner_id": 13610,
+  "score": "6:1 1:6 6:4",
+  "walkover": false
+ },
+ {
+  "key": "11289-10-R16-16585-16638",
+  "tournament": "11289-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 16585,
+   "name": "Valentová Lea",
+   "seed": null
+  },
+  "p2": {
+   "id": 16638,
+   "name": "Novotná Nikol",
+   "seed": null
+  },
+  "winner_id": 16585,
+  "score": "6:0 6:2",
+  "walkover": false
+ },
+ {
+  "key": "11289-10-R16-16729-13833",
+  "tournament": "11289-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 16729,
+   "name": "Lukáčiková Lea",
+   "seed": null
+  },
+  "p2": {
+   "id": 13833,
+   "name": "Palanová Adela",
+   "seed": null
+  },
+  "winner_id": 13833,
+  "score": "6:0 6:0",
   "walkover": false
  },
  {
@@ -52023,6 +52207,259 @@
   },
   "winner_id": 19490,
   "score": "4:6 6:4 6:1",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-QF-14581-14265",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "QF",
+  "block": 8,
+  "p1": {
+   "id": 14581,
+   "name": "Filová Michaela",
+   "seed": null
+  },
+  "p2": {
+   "id": 14265,
+   "name": "Bab Viktória Terézia",
+   "seed": null
+  },
+  "winner_id": 14581,
+  "score": "6:1 6:1",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-QF-15265-18420",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "QF",
+  "block": 8,
+  "p1": {
+   "id": 15265,
+   "name": "Černáková Tereza",
+   "seed": null
+  },
+  "p2": {
+   "id": 18420,
+   "name": "Debnárová Lucia",
+   "seed": null
+  },
+  "winner_id": 15265,
+  "score": "6:0 6:2",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-QF-15493-15766",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "QF",
+  "block": 8,
+  "p1": {
+   "id": 15493,
+   "name": "Gašparíková Sofia",
+   "seed": null
+  },
+  "p2": {
+   "id": 15766,
+   "name": "Juričkovičová Nina",
+   "seed": null
+  },
+  "winner_id": 15766,
+  "score": "6:3 6:4",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-R16-15076-16634",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 15076,
+   "name": "Baánová Sofia",
+   "seed": null
+  },
+  "p2": {
+   "id": 16634,
+   "name": "Houdek Vera",
+   "seed": null
+  },
+  "winner_id": 16634,
+  "score": "6:3 2:6 6:4",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-R16-15265-15356",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 15265,
+   "name": "Černáková Tereza",
+   "seed": null
+  },
+  "p2": {
+   "id": 15356,
+   "name": "Gróf Isabella",
+   "seed": null
+  },
+  "winner_id": 15265,
+  "score": "6:2 6:1",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-R16-15362-14265",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 15362,
+   "name": "Romanová Natália",
+   "seed": null
+  },
+  "p2": {
+   "id": 14265,
+   "name": "Bab Viktória Terézia",
+   "seed": null
+  },
+  "winner_id": 14265,
+  "score": "6:7 (6) 6:3 6:0",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-R16-15493-18468",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 15493,
+   "name": "Gašparíková Sofia",
+   "seed": null
+  },
+  "p2": {
+   "id": 18468,
+   "name": "Gregušová Marína",
+   "seed": null
+  },
+  "winner_id": 15493,
+  "score": "6:1 6:0",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-R16-15766-16188",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 15766,
+   "name": "Juričkovičová Nina",
+   "seed": null
+  },
+  "p2": {
+   "id": 16188,
+   "name": "Kadlečíková Diana",
+   "seed": null
+  },
+  "winner_id": 15766,
+  "score": "7:6 (4) 6:2",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-R16-17692-14581",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 17692,
+   "name": "Mojžišová Ela",
+   "seed": null
+  },
+  "p2": {
+   "id": 14581,
+   "name": "Filová Michaela",
+   "seed": null
+  },
+  "winner_id": 14581,
+  "score": "6:3 6:1",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-R16-17853-11986",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 17853,
+   "name": "Demeterová Paulína",
+   "seed": null
+  },
+  "p2": {
+   "id": 11986,
+   "name": "Zimenová Lujza",
+   "seed": null
+  },
+  "winner_id": 11986,
+  "score": "6:1 2:0 skr",
+  "walkover": false
+ },
+ {
+  "key": "11381-10-R16-18420-14198",
+  "tournament": "11381-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 18420,
+   "name": "Debnárová Lucia",
+   "seed": null
+  },
+  "p2": {
+   "id": 14198,
+   "name": "Hlucháňová Nela",
+   "seed": null
+  },
+  "winner_id": 18420,
+  "score": "6:2 6:3",
   "walkover": false
  },
  {
@@ -52394,6 +52831,98 @@
   "walkover": false
  },
  {
+  "key": "11430-10-QF-12199-14679",
+  "tournament": "11430-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "QF",
+  "block": 8,
+  "p1": {
+   "id": 12199,
+   "name": "Kyjaci Sofia",
+   "seed": null
+  },
+  "p2": {
+   "id": 14679,
+   "name": "Blaškovičová Maruschka",
+   "seed": null
+  },
+  "winner_id": 14679,
+  "score": "6:3 6:3",
+  "walkover": false
+ },
+ {
+  "key": "11430-10-QF-13967-16919",
+  "tournament": "11430-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "QF",
+  "block": 8,
+  "p1": {
+   "id": 13967,
+   "name": "Moussa Aaliyah",
+   "seed": null
+  },
+  "p2": {
+   "id": 16919,
+   "name": "Górna Adela",
+   "seed": null
+  },
+  "winner_id": 13967,
+  "score": "6:3 6:7 (4) 6:0",
+  "walkover": false
+ },
+ {
+  "key": "11430-10-QF-17457-13639",
+  "tournament": "11430-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "QF",
+  "block": 8,
+  "p1": {
+   "id": 17457,
+   "name": "Erbanová Nina",
+   "seed": null
+  },
+  "p2": {
+   "id": 13639,
+   "name": "Rablánska Flóra",
+   "seed": null
+  },
+  "winner_id": 13639,
+  "score": "6:0 6:4",
+  "walkover": false
+ },
+ {
+  "key": "11430-10-R16-12199-14505",
+  "tournament": "11430-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 12199,
+   "name": "Kyjaci Sofia",
+   "seed": null
+  },
+  "p2": {
+   "id": 14505,
+   "name": "Štefanovičová Nela",
+   "seed": null
+  },
+  "winner_id": 12199,
+  "score": "6:1 6:0",
+  "walkover": false
+ },
+ {
   "key": "11430-10-R16-13967-16052",
   "tournament": "11430-10",
   "kat": "dorastenky",
@@ -52414,6 +52943,29 @@
   },
   "winner_id": 13967,
   "score": "6:0 6:0",
+  "walkover": false
+ },
+ {
+  "key": "11430-10-R16-15029-16214",
+  "tournament": "11430-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 15029,
+   "name": "Riszdorferová Sophia",
+   "seed": null
+  },
+  "p2": {
+   "id": 16214,
+   "name": "Kutejová Natália",
+   "seed": null
+  },
+  "winner_id": 16214,
+  "score": "7:5 6:3",
   "walkover": false
  },
  {
@@ -52440,6 +52992,29 @@
   "walkover": false
  },
  {
+  "key": "11430-10-R16-16688-14679",
+  "tournament": "11430-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 16688,
+   "name": "Valičeková Viktória",
+   "seed": null
+  },
+  "p2": {
+   "id": 14679,
+   "name": "Blaškovičová Maruschka",
+   "seed": null
+  },
+  "winner_id": 14679,
+  "score": "6:1 6:3",
+  "walkover": false
+ },
+ {
   "key": "11430-10-R16-16919-17987",
   "tournament": "11430-10",
   "kat": "dorastenky",
@@ -52460,6 +53035,29 @@
   },
   "winner_id": 16919,
   "score": "6:4 6:2",
+  "walkover": false
+ },
+ {
+  "key": "11430-10-R16-17763-13528",
+  "tournament": "11430-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 17763,
+   "name": "Škrabáková Victoria",
+   "seed": null
+  },
+  "p2": {
+   "id": 13528,
+   "name": "Sedláková Sofia",
+   "seed": null
+  },
+  "winner_id": 13528,
+  "score": "6:1 6:3",
   "walkover": false
  },
  {
@@ -52805,6 +53403,213 @@
   },
   "winner_id": 14505,
   "score": "6:3 6:0",
+  "walkover": false
+ },
+ {
+  "key": "11663-10-QF-12940-22031",
+  "tournament": "11663-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "QF",
+  "block": 8,
+  "p1": {
+   "id": 12940,
+   "name": "Kužilová Kristína",
+   "seed": null
+  },
+  "p2": {
+   "id": 22031,
+   "name": "Horňáková Soňa",
+   "seed": null
+  },
+  "winner_id": 12940,
+  "score": "6:0 6:0",
+  "walkover": false
+ },
+ {
+  "key": "11663-10-R16-12940-15799",
+  "tournament": "11663-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 12940,
+   "name": "Kužilová Kristína",
+   "seed": null
+  },
+  "p2": {
+   "id": 15799,
+   "name": "Kováčiková Soňa",
+   "seed": null
+  },
+  "winner_id": 12940,
+  "score": "6:1 6:0",
+  "walkover": false
+ },
+ {
+  "key": "11663-10-R16-14272-16293",
+  "tournament": "11663-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 14272,
+   "name": "Mihalovičová Sofia",
+   "seed": null
+  },
+  "p2": {
+   "id": 16293,
+   "name": "Skupeňová Nina",
+   "seed": null
+  },
+  "winner_id": 16293,
+  "score": "6:1 6:1",
+  "walkover": false
+ },
+ {
+  "key": "11663-10-R16-14276-14605",
+  "tournament": "11663-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 14276,
+   "name": "Vasilisková Veronika",
+   "seed": null
+  },
+  "p2": {
+   "id": 14605,
+   "name": "Sabová Sofia Mia",
+   "seed": null
+  },
+  "winner_id": 14276,
+  "score": "6:1 6:3",
+  "walkover": false
+ },
+ {
+  "key": "11663-10-R16-15141-18851",
+  "tournament": "11663-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 15141,
+   "name": "Jedináková Nina",
+   "seed": null
+  },
+  "p2": {
+   "id": 18851,
+   "name": "Riesová Tamara",
+   "seed": null
+  },
+  "winner_id": 18851,
+  "score": "4:6 6:1 6:2",
+  "walkover": false
+ },
+ {
+  "key": "11663-10-R16-17266-14439",
+  "tournament": "11663-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 17266,
+   "name": "Volfová Lara",
+   "seed": null
+  },
+  "p2": {
+   "id": 14439,
+   "name": "Lopuchovská Michaela",
+   "seed": null
+  },
+  "winner_id": 17266,
+  "score": "6:0 6:1",
+  "walkover": false
+ },
+ {
+  "key": "11663-10-R16-17946-13946",
+  "tournament": "11663-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 17946,
+   "name": "Goffová Sarah",
+   "seed": null
+  },
+  "p2": {
+   "id": 13946,
+   "name": "Šteinerová Sarah",
+   "seed": null
+  },
+  "winner_id": 13946,
+  "score": "6:1 6:2",
+  "walkover": false
+ },
+ {
+  "key": "11663-10-R16-18382-18009",
+  "tournament": "11663-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 18382,
+   "name": "Beličáková Alica",
+   "seed": null
+  },
+  "p2": {
+   "id": 18009,
+   "name": "Malegová Lenka",
+   "seed": null
+  },
+  "winner_id": 18382,
+  "score": "6:3 6:1",
+  "walkover": false
+ },
+ {
+  "key": "11663-10-R16-22031-14359",
+  "tournament": "11663-10",
+  "kat": "dorastenky",
+  "season": 2027,
+  "date": "2026-12-22",
+  "class": "HMR",
+  "round": "R16",
+  "block": 16,
+  "p1": {
+   "id": 22031,
+   "name": "Horňáková Soňa",
+   "seed": null
+  },
+  "p2": {
+   "id": 14359,
+   "name": "Stanková Sophia Laura",
+   "seed": null
+  },
+  "winner_id": 22031,
+  "score": "6:7 (4) 6:3 6:3",
   "walkover": false
  },
  {

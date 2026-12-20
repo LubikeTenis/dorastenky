@@ -2078,6 +2078,14 @@
     "wc": false
    },
    {
+    "id": 16723,
+    "name": "Rišková Amélia",
+    "year": "2010",
+    "club": "TK Dúbravka",
+    "sr": 52,
+    "wc": false
+   },
+   {
     "id": 18406,
     "name": "Rodinová Viktória",
     "year": "2013",
@@ -2184,6 +2192,14 @@
     "year": "2011",
     "club": "TK Slovan Bratislava",
     "sr": 43,
+    "wc": false
+   },
+   {
+    "id": 14657,
+    "name": "Banová Kristina",
+    "year": "2009",
+    "club": "TK Kysucké Nové Mesto",
+    "sr": 154,
     "wc": false
    },
    {
@@ -3572,6 +3588,14 @@
     "year": "2011",
     "club": "TK Mladosť Košice",
     "sr": 62,
+    "wc": false
+   },
+   {
+    "id": 14505,
+    "name": "Štefanovičová Nela",
+    "year": "2011",
+    "club": "Tenis team Nové Zámky",
+    "sr": 133,
     "wc": false
    },
    {

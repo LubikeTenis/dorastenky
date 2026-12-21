@@ -2443,6 +2443,14 @@
     "wc": false
    },
    {
+    "id": 22031,
+    "name": "Horňáková Soňa",
+    "year": "2011",
+    "club": "Cassovia TA Košice",
+    "sr": 208,
+    "wc": false
+   },
+   {
     "id": 16634,
     "name": "Houdek Vera",
     "year": "2012",
@@ -2704,6 +2712,14 @@
     "year": "2010",
     "club": "TA Edmund Pavlík Ban. Bystrica",
     "sr": 44,
+    "wc": false
+   },
+   {
+    "id": 14132,
+    "name": "Petrášová Diana",
+    "year": "2009",
+    "club": "ŠK HSC Piešťany",
+    "sr": 5,
     "wc": false
    },
    {
@@ -3423,6 +3439,14 @@
     "wc": false
    },
    {
+    "id": 15329,
+    "name": "Diková Kristína",
+    "year": "2011",
+    "club": "TK Slovan Bratislava",
+    "sr": 121,
+    "wc": false
+   },
+   {
     "id": 15449,
     "name": "Ferková Vanesa",
     "year": "2011",
@@ -3628,6 +3652,14 @@
     "year": "2010",
     "club": "MŠO Štúrovo",
     "sr": 146,
+    "wc": false
+   },
+   {
+    "id": 16585,
+    "name": "Valentová Lea",
+    "year": "2012",
+    "club": "Lieskovský TK-LTC",
+    "sr": 70,
     "wc": false
    }
   ],

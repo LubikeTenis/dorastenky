@@ -2376,9 +2376,9 @@
   "key": "11289-10",
   "kat": "dorastenky",
   "season": 2027,
-  "complete": false,
-  "matches": 22,
-  "champion": null,
+  "complete": true,
+  "matches": 25,
+  "champion": "Kubalová Lilien",
   "url": "https://www.etenis.sk/index.php?nav=vysledky&nav1=vysledky2&id_terminovka=11289&filtr_vek_kat=10&filtr_sezona=2027"
  },
  {
@@ -2398,9 +2398,9 @@
   "key": "11381-10",
   "kat": "dorastenky",
   "season": 2027,
-  "complete": false,
-  "matches": 30,
-  "champion": null,
+  "complete": true,
+  "matches": 31,
+  "champion": "Černáková Tereza",
   "url": "https://www.etenis.sk/index.php?nav=vysledky&nav1=vysledky2&id_terminovka=11381&filtr_vek_kat=10&filtr_sezona=2027"
  },
  {
@@ -2420,9 +2420,9 @@
   "key": "11430-10",
   "kat": "dorastenky",
   "season": 2027,
-  "complete": false,
-  "matches": 28,
-  "champion": null,
+  "complete": true,
+  "matches": 29,
+  "champion": "Rablánska Flóra",
   "url": "https://www.etenis.sk/index.php?nav=vysledky&nav1=vysledky2&id_terminovka=11430&filtr_vek_kat=10&filtr_sezona=2027"
  },
  {
@@ -2442,9 +2442,9 @@
   "key": "11663-10",
   "kat": "dorastenky",
   "season": 2027,
-  "complete": false,
-  "matches": 30,
-  "champion": null,
+  "complete": true,
+  "matches": 31,
+  "champion": "Kužilová Kristína",
   "url": "https://www.etenis.sk/index.php?nav=vysledky&nav1=vysledky2&id_terminovka=11663&filtr_vek_kat=10&filtr_sezona=2027"
  }
 ]

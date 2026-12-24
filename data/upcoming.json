@@ -294,14 +294,6 @@
     "wc": false
    },
    {
-    "id": 19099,
-    "name": "Remeníková Zara",
-    "year": "2014",
-    "club": "TK Love 4 Tennis Bratislava",
-    "sr": null,
-    "wc": false
-   },
-   {
     "id": 16723,
     "name": "Rišková Amélia",
     "year": "2010",
@@ -971,6 +963,14 @@
     "wc": false
    },
    {
+    "id": 19099,
+    "name": "Remeníková Zara",
+    "year": "2014",
+    "club": "TK Love 4 Tennis Bratislava",
+    "sr": null,
+    "wc": false
+   },
+   {
     "id": 18851,
     "name": "Riesová Tamara",
     "year": "2010",
@@ -1136,14 +1136,6 @@
     "year": "2009",
     "club": "Lieskovský TK-LTC",
     "sr": 42,
-    "wc": false
-   },
-   {
-    "id": 12981,
-    "name": "Uhrínová Simona",
-    "year": "2010",
-    "club": "TA Prešov",
-    "sr": 88,
     "wc": false
    },
    {

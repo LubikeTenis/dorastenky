@@ -56,6 +56,14 @@
   "club": "TC EMPIRE Trnava",
   "region": "Z"
  },
+ "7201": {
+  "name": "Vilhan Laura",
+  "categories": [
+   "ženy"
+  ],
+  "year": "99",
+  "club": "TK Kysucké Nové Mesto"
+ },
  "7853": {
   "name": "Okáľová Martina",
   "categories": [
@@ -296,7 +304,9 @@
   "name": "Janíčková Adriana",
   "categories": [
    "ženy"
-  ]
+  ],
+  "year": "05",
+  "club": "TK Kysucké Nové Mesto"
  },
  "11472": {
   "name": "Švorcová Klára Mária",
@@ -1339,7 +1349,9 @@
   "name": "Kadelová Aneta",
   "categories": [
    "ženy"
-  ]
+  ],
+  "year": "06",
+  "club": "TK Kysucké Nové Mesto"
  },
  "14797": {
   "name": "Humajová Aneta",
@@ -2220,6 +2232,14 @@
   "year": "13",
   "club": "TK Slávia STU Bratislava",
   "region": "B"
+ },
+ "16468": {
+  "name": "Androvicsová Petra Romana",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "14",
+  "club": "Hi-Ten TAC Dunajská Streda"
  },
  "16488": {
   "name": "Ráczová Nela",

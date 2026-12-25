@@ -32,11 +32,27 @@
     "wc": false
    },
    {
+    "id": 11436,
+    "name": "Janíčková Adriana",
+    "year": "2005",
+    "club": "TK Kysucké Nové Mesto",
+    "sr": 221,
+    "wc": false
+   },
+   {
     "id": 12004,
     "name": "Jávorková Karin",
     "year": "2006",
     "club": "Hi-Ten TAC Dunajská Streda",
     "sr": 35,
+    "wc": false
+   },
+   {
+    "id": 14796,
+    "name": "Kadelová Aneta",
+    "year": "2006",
+    "club": "TK Kysucké Nové Mesto",
+    "sr": 224,
     "wc": false
    },
    {
@@ -62,6 +78,14 @@
     "club": "TK Ružomberok",
     "sr": 224,
     "wc": false
+   },
+   {
+    "id": 7201,
+    "name": "Vilhan Laura",
+    "year": "1999",
+    "club": "TK Kysucké Nové Mesto",
+    "sr": 224,
+    "wc": false
    }
   ],
   "key": "11264-12",
@@ -85,6 +109,14 @@
   "contact": "František Nemčovič",
   "entries_kind": "prihlášky",
   "entries": [
+   {
+    "id": 16468,
+    "name": "Androvicsová Petra Romana",
+    "year": "2014",
+    "club": "Hi-Ten TAC Dunajská Streda",
+    "sr": 275,
+    "wc": false
+   },
    {
     "id": 14657,
     "name": "Banová Kristina",
@@ -267,6 +299,14 @@
     "year": "2011",
     "club": "TK Slovan Bratislava",
     "sr": 60,
+    "wc": false
+   },
+   {
+    "id": 17203,
+    "name": "Nováková Olívia",
+    "year": "2014",
+    "club": "TK Slovan Bratislava",
+    "sr": null,
     "wc": false
    },
    {

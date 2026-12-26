@@ -292,7 +292,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "08",
+  "club": "TK Senica"
  },
  "11434": {
   "name": "Chládeková Martina",
@@ -2372,6 +2374,14 @@
   "club": "ŠK Pepas Slovenská Ľupča",
   "region": "S"
  },
+ "16741": {
+  "name": "Hadidom Naomi",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "14",
+  "club": "TK Slovan Bratislava"
+ },
  "16771": {
   "name": "Kostolanská Maya",
   "categories": [
@@ -3112,7 +3122,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "11",
+  "club": "VTC Pezinok"
  },
  "19084": {
   "name": "Halecká Ema",
@@ -3504,8 +3516,11 @@
  "23975": {
   "name": "Olesová Sofia",
   "categories": [
-   "ženy"
-  ]
+   "ženy",
+   "dorastenky"
+  ],
+  "year": "11",
+  "club": "VTC Pezinok"
  },
  "24133": {
   "name": "Badžgoňová Karolína",

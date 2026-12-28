@@ -454,8 +454,8 @@
   "organizer_full": "NTC Košice",
   "class_full": "Halové MSR",
   "surface": "Hard court",
-  "referee": "Zatiaľ neurčený",
-  "contact": "Ing. Tibor Lešniak",
+  "referee": "Sedlák Vavrinec (A)",
+  "contact": "Vavrinec Sedlák",
   "entries_kind": "prihlášky",
   "entries": [
    {
@@ -1553,6 +1553,14 @@
     "wc": false
    },
    {
+    "id": 19490,
+    "name": "Pajtášová Sára",
+    "year": "2013",
+    "club": "ŠK Pepas Slovenská Ľupča",
+    "sr": 364,
+    "wc": false
+   },
+   {
     "id": 13393,
     "name": "Pavlovičová Dominika",
     "year": "2010",
@@ -1988,6 +1996,14 @@
     "year": "2010",
     "club": "MŠO Štúrovo",
     "sr": 146,
+    "wc": false
+   },
+   {
+    "id": 14371,
+    "name": "Tóthová Lenka",
+    "year": "2011",
+    "club": "TK Kúpele Piešťany",
+    "sr": 141,
     "wc": false
    },
    {

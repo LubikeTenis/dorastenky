@@ -1521,6 +1521,14 @@
     "wc": false
    },
    {
+    "id": 19304,
+    "name": "Maťošková Barbora",
+    "year": "2013",
+    "club": "TK Tvrdošín",
+    "sr": 414,
+    "wc": false
+   },
+   {
     "id": 14272,
     "name": "Mihalovičová Sofia",
     "year": "2011",
@@ -1748,6 +1756,14 @@
     "year": "2011",
     "club": "TK Slovan Bratislava",
     "sr": 43,
+    "wc": false
+   },
+   {
+    "id": 17078,
+    "name": "Černáková Hana",
+    "year": "2012",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 86,
     "wc": false
    },
    {
@@ -2060,6 +2076,14 @@
     "wc": false
    },
    {
+    "id": 17078,
+    "name": "Černáková Hana",
+    "year": "2012",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 86,
+    "wc": false
+   },
+   {
     "id": 15618,
     "name": "Demčáková Nella Sofie",
     "year": "2009",
@@ -2164,6 +2188,14 @@
     "wc": false
    },
    {
+    "id": 17919,
+    "name": "Huliaková Eva",
+    "year": "2012",
+    "club": "Lieskovský TK-LTC",
+    "sr": 200,
+    "wc": false
+   },
+   {
     "id": 15766,
     "name": "Juričkovičová Nina",
     "year": "2012",
@@ -2252,6 +2284,14 @@
     "wc": false
    },
    {
+    "id": 19304,
+    "name": "Maťošková Barbora",
+    "year": "2013",
+    "club": "TK Tvrdošín",
+    "sr": 414,
+    "wc": false
+   },
+   {
     "id": 14272,
     "name": "Mihalovičová Sofia",
     "year": "2011",
@@ -2278,6 +2318,14 @@
    {
     "id": 16550,
     "name": "Mutkovičová Amia",
+    "year": "2014",
+    "club": "TC Baseline Banská Bystrica",
+    "sr": null,
+    "wc": false
+   },
+   {
+    "id": 16548,
+    "name": "Ňáčiková Michaela",
     "year": "2014",
     "club": "TC Baseline Banská Bystrica",
     "sr": null,

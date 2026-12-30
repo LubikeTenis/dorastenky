@@ -108,69 +108,21 @@
   "class": "D",
   "organizer": "VTC Pezinok",
   "region": "B",
-  "status": "detail",
+  "status": "akceptácia",
   "organizer_full": "VTC Pezinok",
   "name": "LEGAS AUTO TOUR 26/27",
   "class_full": "Turnaje triedy \"D\"",
   "surface": "Antuka",
   "referee": "Nemčovič František (C)",
   "contact": "František Nemčovič",
-  "entries_kind": "prihlášky",
+  "entries_kind": "akceptácia",
   "entries": [
    {
-    "id": 16468,
-    "name": "Androvicsová Petra Romana",
-    "year": "2014",
-    "club": "Hi-Ten TAC Dunajská Streda",
-    "sr": 275,
-    "wc": false
-   },
-   {
-    "id": 17250,
-    "name": "Bolečková Katarína",
-    "year": "2012",
-    "club": "TK Madunice",
-    "sr": null,
-    "wc": false
-   },
-   {
-    "id": 19179,
-    "name": "Boyko Viktoriia",
-    "year": "2013",
-    "club": "TK Mladosť Košice",
-    "sr": 279,
-    "wc": false
-   },
-   {
-    "id": 18420,
-    "name": "Debnárová Lucia",
-    "year": "2012",
-    "club": "Inter Bratislava",
-    "sr": 84,
-    "wc": false
-   },
-   {
-    "id": 15329,
-    "name": "Diková Kristína",
-    "year": "2011",
-    "club": "TK Slovan Bratislava",
-    "sr": 121,
-    "wc": false
-   },
-   {
-    "id": 20405,
-    "name": "Domaracká Viktória",
-    "year": "2012",
-    "club": "LTK Leopoldov LTC",
-    "sr": 157,
-    "wc": false
-   },
-   {
-    "id": 15449,
-    "name": "Ferková Vanesa",
-    "year": "2011",
-    "club": "TK Slávia STU Bratislava",
-    "sr": 228,
+    "id": 16723,
+    "name": "Rišková Amélia",
+    "year": "2010",
+    "club": "TK Dúbravka",
+    "sr": 52,
     "wc": false
    },
    {
@@ -182,123 +134,11 @@
     "wc": false
    },
    {
-    "id": 16741,
-    "name": "Hadidom Naomi",
-    "year": "2014",
-    "club": "TK Slovan Bratislava",
-    "sr": null,
-    "wc": false
-   },
-   {
-    "id": 20626,
-    "name": "Hlubíková Hana",
-    "year": "2012",
-    "club": "TC EMPIRE Trnava",
-    "sr": 141,
-    "wc": false
-   },
-   {
-    "id": 16050,
-    "name": "Holkovičová Karolína",
-    "year": "2011",
-    "club": "VTC Pezinok",
-    "sr": 71,
-    "wc": false
-   },
-   {
-    "id": 17756,
-    "name": "Horváthová Mária",
-    "year": "2011",
-    "club": "TK Slovan Bratislava",
-    "sr": 228,
-    "wc": false
-   },
-   {
-    "id": 14797,
-    "name": "Humajová Aneta",
-    "year": "2012",
-    "club": "TC Partizánske",
-    "sr": 247,
-    "wc": false
-   },
-   {
-    "id": 16159,
-    "name": "Chamillová Karolína",
-    "year": "2012",
-    "club": "TK Slávia STU Bratislava",
-    "sr": 109,
-    "wc": false
-   },
-   {
-    "id": 14244,
-    "name": "Chrenková Eliška",
-    "year": "2011",
-    "club": "TC EMPIRE Trnava",
-    "sr": 85,
-    "wc": false
-   },
-   {
-    "id": 23177,
-    "name": "Jánošková Nela",
-    "year": "2012",
-    "club": "TK Slávia STU Bratislava",
-    "sr": 298,
-    "wc": false
-   },
-   {
-    "id": 17268,
-    "name": "Jeric Hana Tereza",
-    "year": "2011",
-    "club": "TK Slávia STU Bratislava",
-    "sr": 128,
-    "wc": false
-   },
-   {
-    "id": 20518,
-    "name": "John Michaela Diane",
-    "year": "2012",
-    "club": "TK Love 4 Tennis Bratislava",
-    "sr": 145,
-    "wc": false
-   },
-   {
-    "id": 15757,
-    "name": "Kapráliková Laura",
-    "year": "2012",
-    "club": "TK 77 Skalica",
-    "sr": 97,
-    "wc": false
-   },
-   {
-    "id": 18579,
-    "name": "Karcolová Ema",
-    "year": "2013",
-    "club": "TA Skalka Nitra",
-    "sr": 214,
-    "wc": false
-   },
-   {
-    "id": 23087,
-    "name": "Kontrová Sophia",
-    "year": "2012",
-    "club": "TK Slávia STU Bratislava",
-    "sr": 414,
-    "wc": false
-   },
-   {
-    "id": 18906,
-    "name": "Križanská Michaela",
-    "year": "2013",
-    "club": "TK Slovan Bratislava",
-    "sr": 414,
-    "wc": false
-   },
-   {
-    "id": 16259,
-    "name": "Kukučková Ema",
-    "year": "2013",
-    "club": "TK Jednotka Bratislava",
-    "sr": 381,
+    "id": 16134,
+    "name": "Skřivanová Nina",
+    "year": "2010",
+    "club": "DTŠ Nitra",
+    "sr": 58,
     "wc": false
    },
    {
@@ -310,115 +150,27 @@
     "wc": false
    },
    {
-    "id": 19077,
-    "name": "Mekelová Beáta",
+    "id": 16050,
+    "name": "Holkovičová Karolína",
     "year": "2011",
     "club": "VTC Pezinok",
-    "sr": 214,
+    "sr": 71,
     "wc": false
    },
    {
-    "id": 17203,
-    "name": "Nováková Olívia",
-    "year": "2014",
-    "club": "TK Slovan Bratislava",
-    "sr": null,
+    "id": 18420,
+    "name": "Debnárová Lucia",
+    "year": "2012",
+    "club": "Inter Bratislava",
+    "sr": 84,
     "wc": false
    },
    {
-    "id": 23975,
-    "name": "Olesová Sofia",
+    "id": 14244,
+    "name": "Chrenková Eliška",
     "year": "2011",
-    "club": "VTC Pezinok",
-    "sr": 332,
-    "wc": false
-   },
-   {
-    "id": 15758,
-    "name": "Pelikánová Emma",
-    "year": "2012",
-    "club": "TK 77 Skalica",
-    "sr": 291,
-    "wc": false
-   },
-   {
-    "id": 18546,
-    "name": "Petrovičová Lara",
-    "year": "2012",
-    "club": "TK 77 Skalica",
-    "sr": 92,
-    "wc": false
-   },
-   {
-    "id": 16502,
-    "name": "Raymonds Emily Oluchi",
-    "year": "2013",
-    "club": "TK Jednotka Bratislava",
-    "sr": 264,
-    "wc": false
-   },
-   {
-    "id": 16723,
-    "name": "Rišková Amélia",
-    "year": "2010",
-    "club": "TK Dúbravka",
-    "sr": 52,
-    "wc": false
-   },
-   {
-    "id": 18406,
-    "name": "Rodinová Viktória",
-    "year": "2013",
-    "club": "TK Slávia STU Bratislava",
-    "sr": 146,
-    "wc": false
-   },
-   {
-    "id": 16134,
-    "name": "Skřivanová Nina",
-    "year": "2010",
-    "club": "DTŠ Nitra",
-    "sr": 58,
-    "wc": false
-   },
-   {
-    "id": 15667,
-    "name": "Slobodníková Terézia",
-    "year": "2012",
-    "club": "TK Slovan Bratislava",
-    "sr": 113,
-    "wc": false
-   },
-   {
-    "id": 17270,
-    "name": "Šramková Mia",
-    "year": "2013",
-    "club": "TK Jednotka Bratislava",
-    "sr": 96,
-    "wc": false
-   },
-   {
-    "id": 18198,
-    "name": "Sulíková Daniela",
-    "year": "2014",
-    "club": "TK Slávia STU Bratislava",
-    "sr": 285,
-    "wc": false
-   },
-   {
-    "id": 17023,
-    "name": "Šullová Linda",
-    "year": "2013",
-    "club": "ŠK HSC Piešťany",
-    "sr": 414,
-    "wc": false
-   },
-   {
-    "id": 15803,
-    "name": "Turoňová Tamara",
-    "year": "2012",
-    "club": "TK Elán Veľký Krtíš",
-    "sr": 121,
+    "club": "TC EMPIRE Trnava",
+    "sr": 85,
     "wc": false
    },
    {
@@ -430,12 +182,132 @@
     "wc": false
    },
    {
+    "id": 18546,
+    "name": "Petrovičová Lara",
+    "year": "2012",
+    "club": "TK 77 Skalica",
+    "sr": 92,
+    "wc": false
+   },
+   {
+    "id": 17270,
+    "name": "Šramková Mia",
+    "year": "2013",
+    "club": "TK Jednotka Bratislava",
+    "sr": 96,
+    "wc": false
+   },
+   {
+    "id": 15757,
+    "name": "Kapráliková Laura",
+    "year": "2012",
+    "club": "TK 77 Skalica",
+    "sr": 97,
+    "wc": false
+   },
+   {
+    "id": 16159,
+    "name": "Chamillová Karolína",
+    "year": "2012",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 109,
+    "wc": false
+   },
+   {
+    "id": 15667,
+    "name": "Slobodníková Terézia",
+    "year": "2012",
+    "club": "TK Slovan Bratislava",
+    "sr": 113,
+    "wc": false
+   },
+   {
+    "id": 15329,
+    "name": "Diková Kristína",
+    "year": "2011",
+    "club": "TK Slovan Bratislava",
+    "sr": 121,
+    "wc": false
+   },
+   {
+    "id": 15803,
+    "name": "Turoňová Tamara",
+    "year": "2012",
+    "club": "TK Elán Veľký Krtíš",
+    "sr": 121,
+    "wc": false
+   },
+   {
     "id": 17298,
     "name": "Vozárová Anna",
     "year": "2012",
     "club": "TK Love 4 Tennis Bratislava",
     "sr": 123,
     "wc": false
+   },
+   {
+    "id": 17268,
+    "name": "Jeric Hana Tereza",
+    "year": "2011",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 128,
+    "wc": false
+   },
+   {
+    "id": 20626,
+    "name": "Hlubíková Hana",
+    "year": "2012",
+    "club": "TC EMPIRE Trnava",
+    "sr": 141,
+    "wc": false
+   },
+   {
+    "id": 18406,
+    "name": "Rodinová Viktória",
+    "year": "2013",
+    "club": "TK Slávia STU Bratislava",
+    "sr": 146,
+    "wc": true
+   },
+   {
+    "id": 19077,
+    "name": "Mekelová Beáta",
+    "year": "2011",
+    "club": "VTC Pezinok",
+    "sr": 214,
+    "wc": true
+   },
+   {
+    "id": 17756,
+    "name": "Horváthová Mária",
+    "year": "2011",
+    "club": "TK Slovan Bratislava",
+    "sr": 228,
+    "wc": true
+   },
+   {
+    "id": 19179,
+    "name": "Boyko Viktoriia",
+    "year": "2013",
+    "club": "TK Mladosť Košice",
+    "sr": 279,
+    "wc": true
+   },
+   {
+    "id": 23975,
+    "name": "Olesová Sofia",
+    "year": "2011",
+    "club": "VTC Pezinok",
+    "sr": 332,
+    "wc": true
+   },
+   {
+    "id": 18906,
+    "name": "Križanská Michaela",
+    "year": "2013",
+    "club": "TK Slovan Bratislava",
+    "sr": 414,
+    "wc": true
    }
   ],
   "key": "11591-10",
@@ -1759,6 +1631,14 @@
     "wc": false
    },
    {
+    "id": 17687,
+    "name": "Bajzová Sofia",
+    "year": "2013",
+    "club": "TK Žilina",
+    "sr": 143,
+    "wc": false
+   },
+   {
     "id": 17078,
     "name": "Černáková Hana",
     "year": "2012",
@@ -2340,6 +2220,14 @@
     "wc": false
    },
    {
+    "id": 19490,
+    "name": "Pajtášová Sára",
+    "year": "2013",
+    "club": "ŠK Pepas Slovenská Ľupča",
+    "sr": 364,
+    "wc": false
+   },
+   {
     "id": 13393,
     "name": "Pavlovičová Dominika",
     "year": "2010",
@@ -2582,6 +2470,14 @@
     "year": "2008",
     "club": "TK ARC Martin",
     "sr": null,
+    "wc": false
+   },
+   {
+    "id": 14795,
+    "name": "Ondrejcová Simona",
+    "year": "2009",
+    "club": "TK Nová Dubnica",
+    "sr": 53,
     "wc": false
    },
    {

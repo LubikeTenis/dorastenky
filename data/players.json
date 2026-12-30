@@ -534,7 +534,10 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "08",
+  "club": "TK Love 4 Tennis Bratislava",
+  "region": "B"
  },
  "12736": {
   "name": "Tužinská Nela",
@@ -1347,7 +1350,9 @@
   "categories": [
    "dorastenky",
    "ženy"
-  ]
+  ],
+  "year": "09",
+  "club": "TK Nová Dubnica"
  },
  "14796": {
   "name": "Kadelová Aneta",
@@ -2751,7 +2756,9 @@
   "name": "Bajzová Sofia",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "13",
+  "club": "TK Žilina"
  },
  "17692": {
   "name": "Mojžišová Ela",

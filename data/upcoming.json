@@ -1177,14 +1177,6 @@
     "wc": false
    },
    {
-    "id": 19179,
-    "name": "Boyko Viktoriia",
-    "year": "2013",
-    "club": "TK Mladosť Košice",
-    "sr": 279,
-    "wc": false
-   },
-   {
     "id": 15618,
     "name": "Demčáková Nella Sofie",
     "year": "2009",
@@ -1812,6 +1804,14 @@
     "year": "2010",
     "club": "TK Slovan Bratislava",
     "sr": 125,
+    "wc": false
+   },
+   {
+    "id": 17203,
+    "name": "Nováková Olívia",
+    "year": "2014",
+    "club": "TK Slovan Bratislava",
+    "sr": null,
     "wc": false
    },
    {

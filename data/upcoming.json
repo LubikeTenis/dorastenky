@@ -1791,6 +1791,14 @@
     "wc": false
    },
    {
+    "id": 15669,
+    "name": "Libáková Kamila",
+    "year": "2011",
+    "club": "TK Slovan Bratislava",
+    "sr": 60,
+    "wc": false
+   },
+   {
     "id": 14509,
     "name": "Méryová Nina",
     "year": "2009",
@@ -2124,6 +2132,14 @@
     "wc": false
    },
    {
+    "id": 15669,
+    "name": "Libáková Kamila",
+    "year": "2011",
+    "club": "TK Slovan Bratislava",
+    "sr": 60,
+    "wc": false
+   },
+   {
     "id": 14439,
     "name": "Lopuchovská Michaela",
     "year": "2012",
@@ -2233,6 +2249,14 @@
     "year": "2010",
     "club": "TA Edmund Pavlík Ban. Bystrica",
     "sr": 44,
+    "wc": false
+   },
+   {
+    "id": 20226,
+    "name": "Pelle Jázmyn",
+    "year": "2014",
+    "club": "TKM Betliar",
+    "sr": null,
     "wc": false
    },
    {

@@ -176,7 +176,9 @@
   "name": "Škodáčková Katarína",
   "categories": [
    "ženy"
-  ]
+  ],
+  "year": "96",
+  "club": "TC Veľké Kostoľany"
  },
  "10209": {
   "name": "Gonosová Ester",
@@ -1657,7 +1659,9 @@
   "name": "Minarovičová Lea",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "13",
+  "club": "ŠK Blava 1928 J. Bohunice"
  },
  "15396": {
   "name": "Fialová Tamara",
@@ -1796,7 +1800,9 @@
   "name": "Tokošová Vanesa",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "11",
+  "club": "1. TC Humenné"
  },
  "15521": {
   "name": "Chylová Nikola",
@@ -2568,7 +2574,9 @@
   "name": "Židková Miroslava",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TC Stupava"
  },
  "17200": {
   "name": "Čemanová Vivien",
@@ -2883,6 +2891,14 @@
   "club": "Lieskovský TK-LTC",
   "region": "S"
  },
+ "17937": {
+  "name": "Palaštová Simona",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "14",
+  "club": "1. TC Humenné"
+ },
  "17946": {
   "name": "Goffová Sarah",
   "categories": [
@@ -3195,7 +3211,9 @@
   "categories": [
    "ženy",
    "dorastenky"
-  ]
+  ],
+  "year": "14",
+  "club": "TK 1901 Spišská Nová Ves"
  },
  "19304": {
   "name": "Maťošková Barbora",
@@ -3368,7 +3386,9 @@
   "name": "Suleňová Salma",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "12",
+  "club": "TK Slávia UPJŠ Košice"
  },
  "21437": {
   "name": "Franeková Tamara",
@@ -3443,7 +3463,9 @@
   "name": "Hamadejová Carolyn",
   "categories": [
    "dorastenky"
-  ]
+  ],
+  "year": "11",
+  "club": "TJT Michalovce"
  },
  "22603": {
   "name": "Štrbová Nela",
@@ -3486,6 +3508,14 @@
    "ženy",
    "dorastenky"
   ]
+ },
+ "23276": {
+  "name": "Šugrová Nela",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "12",
+  "club": "TK Kúpele Piešťany"
  },
  "23583": {
   "name": "Lacková Lucia",
@@ -3593,5 +3623,13 @@
   "categories": [
    "dorastenky"
   ]
+ },
+ "24473": {
+  "name": "Poláková Ella",
+  "categories": [
+   "dorastenky"
+  ],
+  "year": "13",
+  "club": "TK Kúpele Piešťany"
  }
 }
